@@ -1,0 +1,1613 @@
+- generic [ref=f7e1]:
+  - generic [ref=f7e3]:
+    - generic [ref=f7e5]:
+      - link "지금 가입하고 최대 1만 2천원 할인 쿠폰 받아가세요!" [ref=f7e6] [cursor=pointer]:
+        - /url: https://event.kurly.com/lego/event/2023/0911/join/coupon#lc112b1
+      - button "배너 하루 안보기" [ref=f7e8] [cursor=pointer]
+    - generic [ref=f7e15]:
+      - generic [ref=f7e16]:
+        - generic [ref=f7e17]:
+          - generic [ref=f7e18] [cursor=pointer]: 회원가입
+          - generic [ref=f7e20] [cursor=pointer]: 로그인
+          - generic [ref=f7e22]: 고객센터
+        - generic [ref=f7e25]:
+          - generic [ref=f7e26]:
+            - link [ref=f7e27] [cursor=pointer]:
+              - /url: /main
+            - button "마켓컬리" [ref=f7e32] [cursor=pointer]
+            - button "뷰티컬리" [ref=f7e33] [cursor=pointer]
+          - generic [ref=f7e35]:
+            - textbox "검색어를 입력해주세요" [ref=f7e36]
+            - button "submit" [ref=f7e37] [cursor=pointer]
+          - generic [ref=f7e38]:
+            - button [ref=f7e39] [cursor=pointer]
+            - button [ref=f7e43] [cursor=pointer]
+            - button "0" [ref=f7e46] [cursor=pointer]
+      - generic [ref=f7e52]:
+        - button "카테고리" [ref=f7e54] [cursor=pointer]
+        - generic [ref=f7e58]:
+          - list [ref=f7e59]:
+            - listitem [ref=f7e60]:
+              - link "베스트" [ref=f7e61] [cursor=pointer]:
+                - /url: /collection-groups/market-best-category?site=MARKET
+            - listitem [ref=f7e62]:
+              - link "세일" [ref=f7e63] [cursor=pointer]:
+                - /url: /collection-groups/market-sales-group?site=MARKET
+            - listitem [ref=f7e64]:
+              - link "패션" [ref=f7e65] [cursor=pointer]:
+                - /url: /panels/fashion?site=MARKET
+            - listitem [ref=f7e66]:
+              - link "리빙" [ref=f7e67] [cursor=pointer]:
+                - /url: /panels/living?site=MARKET
+            - listitem [ref=f7e68]:
+              - link "신상" [ref=f7e69] [cursor=pointer]:
+                - /url: /collection-groups/market-newproduct?site=MARKET
+            - listitem [ref=f7e70]:
+              - link "특가/혜택" [ref=f7e71] [cursor=pointer]:
+                - /url: /market-benefit
+          - link "샛별·하루 배송안내" [ref=f7e72] [cursor=pointer]:
+            - /url: /user-guide/delivery
+            - generic [ref=f7e73]: 샛별·하루
+            - generic [ref=f7e74]: 배송안내
+    - generic [ref=f7e75]:
+      - generic [ref=f7e76]:
+        - generic [ref=f7e77]:
+          - paragraph [ref=f7e80]:
+            - link [ref=f7e81] [cursor=pointer]:
+              - /url: https://event.kurly.com/lego/event/2023/0911/join/coupon
+          - button "닫기" [ref=f7e84] [cursor=pointer]
+        - main [ref=f7e85]:
+          - generic [ref=f7e86]:
+            - generic [ref=f7e91]:
+              - generic [ref=f7e93]:
+                - link [ref=f7e96] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1019/foodbrandweek
+                  - img "9308 메인배너 이미지" [ref=f7e97]
+                - link [ref=f7e100] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1019/livingfair
+                  - img "9264 메인배너 이미지" [ref=f7e101]
+                - link [ref=f7e104] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1013/KBF2026
+                  - img "9258 메인배너 이미지" [ref=f7e105]
+                - link [ref=f7e108] [cursor=pointer]:
+                  - /url: https://www.kurly.com/collections/jangboginew
+                  - img "4730 메인배너 이미지" [ref=f7e109]
+                - link [ref=f7e112] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/0928/Butterhouse1
+                  - img "3819 메인배너 이미지" [ref=f7e113]
+                - link [ref=f7e116] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/0526/thechef3
+                  - img "8844 메인배너 이미지" [ref=f7e117]
+                - link [ref=f7e120] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1015/117interview_sana3_7
+                  - img "9240 메인배너 이미지" [ref=f7e121]
+                - link [ref=f7e124] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1012/zipbobb
+                  - img "4402 메인배너 이미지" [ref=f7e125]
+                - link [ref=f7e128] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1015/valueitem
+                  - img "9255 메인배너 이미지" [ref=f7e129]
+                - link [ref=f7e132] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/0209/delivery00
+                  - img "6666 메인배너 이미지" [ref=f7e133]
+                - link [ref=f7e136] [cursor=pointer]:
+                  - /url: https://www.kurly.com/categories/321003
+                  - img "2643 메인배너 이미지" [ref=f7e137]
+                - link [ref=f7e140] [cursor=pointer]:
+                  - /url: https://www.kurly.com/panels/fashion?isSubTab=true
+                  - img "9256 메인배너 이미지" [ref=f7e141]
+                - link [ref=f7e144] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1015/stylenote
+                  - img "9239 메인배너 이미지" [ref=f7e145]
+                - link [ref=f7e148] [cursor=pointer]:
+                  - /url: https://www.kurly.com/categories/306003
+                  - img "9233 메인배너 이미지" [ref=f7e149]
+                - link [ref=f7e152] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/0929/kurlyshinhan
+                  - img "9059 메인배너 이미지" [ref=f7e153]
+                - link [ref=f7e156] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/0930/brandfinder
+                  - img "9075 메인배너 이미지" [ref=f7e157]
+                - link [ref=f7e160] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1019/2026-livingandbeauty-lg
+                  - img "9259 메인배너 이미지" [ref=f7e161]
+                - link [ref=f7e164] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/0914/fashion
+                  - img "8926 메인배너 이미지" [ref=f7e165]
+                - link [ref=f7e168] [cursor=pointer]:
+                  - /url: https://www.kurly.com/events/member/friend
+                  - img "8940 메인배너 이미지" [ref=f7e169]
+                - link [ref=f7e172] [cursor=pointer]:
+                  - /url: https://event.kurly.com/lego/event/2026/1001/card-benefit
+                  - img "9088 메인배너 이미지" [ref=f7e173]
+              - generic:
+                - button [ref=f7e175] [cursor=pointer]
+                - button [ref=f7e181] [cursor=pointer]
+                - generic [ref=f7e187]:
+                  - button [ref=f7e188] [cursor=pointer]
+                  - button "01 20 전체보기" [ref=f7e193] [cursor=pointer]:
+                    - generic [ref=f7e194]:
+                      - generic [ref=f7e195]:
+                        - strong [ref=f7e196]: "01"
+                        - generic [ref=f7e198]: "20"
+                      - generic [ref=f7e199]: 전체보기
+            - generic [ref=f7e203]:
+              - generic [ref=f7e204] [cursor=pointer]:
+                - link [ref=f7e205]:
+                  - /url: /collections/sale231107
+                  - heading "🛒지금 가장 많이 담는 특가" [level=2] [ref=f7e206]
+                - paragraph [ref=f7e211]: 꼭 담아야 할 추천 특가템 최대 50% OFF
+              - generic [ref=f7e212]:
+                - generic [ref=f7e214]:
+                  - article [ref=f7e217] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [고기동감자옹심이] 감자옹심이&칼국수(2인분) 12,900원 23% 9,900원 Kurly Only" [ref=f7e218]:
+                      - /url: /goods/1002212730?collectionCode=sale231107
+                      - generic [ref=f7e219]:
+                        - paragraph [ref=f7e226]: +20%쿠폰
+                        - button "담기" [ref=f7e227]
+                        - generic [ref=f7e232]:
+                          - heading "[고기동감자옹심이] 감자옹심이&칼국수(2인분)" [level=4] [ref=f7e234]
+                          - generic [ref=f7e235]:
+                            - text: 12,900원
+                            - generic [ref=f7e236]:
+                              - generic [ref=f7e237]: 23%
+                              - generic [ref=f7e238]: 9,900원
+                          - generic [ref=f7e239]: Kurly Only
+                  - article [ref=f7e243] [cursor=pointer]:
+                    - link "+최대15%쿠폰 담기 [종가] 포기김치 2.3kg 25,900원 7% 23,900원" [ref=f7e244]:
+                      - /url: /goods/5005786?collectionCode=sale231107
+                      - generic [ref=f7e245]:
+                        - paragraph [ref=f7e252]: +최대15%쿠폰
+                        - button "담기" [ref=f7e253]
+                        - generic [ref=f7e258]:
+                          - heading "[종가] 포기김치 2.3kg" [level=4] [ref=f7e260]
+                          - generic [ref=f7e261]:
+                            - text: 25,900원
+                            - generic [ref=f7e262]:
+                              - generic [ref=f7e263]: 7%
+                              - generic [ref=f7e264]: 23,900원
+                  - article [ref=f7e267] [cursor=pointer]:
+                    - link "+10% 쿠폰 담기 [우물우물] 바른 진미 오징어채 12,900원 26% 9,490원" [ref=f7e268]:
+                      - /url: /goods/1000168269?collectionCode=sale231107
+                      - generic [ref=f7e269]:
+                        - paragraph [ref=f7e276]: +10% 쿠폰
+                        - button "담기" [ref=f7e277]
+                        - generic [ref=f7e282]:
+                          - heading "[우물우물] 바른 진미 오징어채" [level=4] [ref=f7e284]
+                          - generic [ref=f7e285]:
+                            - text: 12,900원
+                            - generic [ref=f7e286]:
+                              - generic [ref=f7e287]: 26%
+                              - generic [ref=f7e288]: 9,490원
+                  - article [ref=f7e291] [cursor=pointer]:
+                    - link "담기 [제스프리] 뉴질랜드 골드키위 1.1kg (8~10입) 15,900원 36% 10,090원" [ref=f7e292]:
+                      - /url: /goods/5132780?collectionCode=sale231107
+                      - generic [ref=f7e293]:
+                        - button "담기" [ref=f7e302]
+                        - generic [ref=f7e307]:
+                          - heading "[제스프리] 뉴질랜드 골드키위 1.1kg (8~10입)" [level=4] [ref=f7e309]
+                          - generic [ref=f7e310]:
+                            - text: 15,900원
+                            - generic [ref=f7e311]:
+                              - generic [ref=f7e312]: 36%
+                              - generic [ref=f7e313]: 10,090원
+                  - article [ref=f7e316] [cursor=pointer]:
+                    - link "멤버스25%쿠폰 담기 [Kurly X LG생활건강] 1450 고불소 브리즈 자스민 치약 100g 3개입 17,800원 55% 7,900원 Kurly Only" [ref=f7e317]:
+                      - /url: /goods/1002574053?collectionCode=sale231107
+                      - generic [ref=f7e318]:
+                        - paragraph [ref=f7e325]: 멤버스25%쿠폰
+                        - button "담기" [ref=f7e326]
+                        - generic [ref=f7e331]:
+                          - heading "[Kurly X LG생활건강] 1450 고불소 브리즈 자스민 치약 100g 3개입" [level=4] [ref=f7e333]
+                          - generic [ref=f7e334]:
+                            - text: 17,800원
+                            - generic [ref=f7e335]:
+                              - generic [ref=f7e336]: 55%
+                              - generic [ref=f7e337]: 7,900원
+                          - generic [ref=f7e338]: Kurly Only
+                  - article [ref=f7e342] [cursor=pointer]:
+                    - link "멤버스특가 담기 [넉넉] 듬뿍 치아바타 5종, 택1 8,200원 15% 6,970원~ Kurly Only" [ref=f7e343]:
+                      - /url: /goods/1000831954?collectionCode=sale231107
+                      - generic [ref=f7e344]:
+                        - paragraph [ref=f7e351]: 멤버스특가
+                        - button "담기" [ref=f7e352]
+                        - generic [ref=f7e357]:
+                          - heading "[넉넉] 듬뿍 치아바타 5종, 택1" [level=4] [ref=f7e359]
+                          - generic [ref=f7e360]:
+                            - text: 8,200원
+                            - generic [ref=f7e361]:
+                              - generic [ref=f7e362]: 15%
+                              - generic [ref=f7e363]: 6,970원~
+                          - generic [ref=f7e364]: Kurly Only
+                  - article [ref=f7e368] [cursor=pointer]:
+                    - link "멤버스특가 담기 [마이노멀] 알룰로스 500g 8,980원 22% 6,980원~" [ref=f7e369]:
+                      - /url: /goods/1001062798?collectionCode=sale231107
+                      - generic [ref=f7e370]:
+                        - paragraph [ref=f7e377]: 멤버스특가
+                        - button "담기" [ref=f7e378]
+                        - generic [ref=f7e383]:
+                          - heading "[마이노멀] 알룰로스 500g" [level=4] [ref=f7e385]
+                          - generic [ref=f7e386]:
+                            - text: 8,980원
+                            - generic [ref=f7e387]:
+                              - generic [ref=f7e388]: 22%
+                              - generic [ref=f7e389]: 6,980원~
+                  - article [ref=f7e392] [cursor=pointer]:
+                    - link "담기 [자임] 제주 순수 당근주스 100% 120mL*10개입 19,800원 20% 15,840원 Kurly Only" [ref=f7e393]:
+                      - /url: /goods/1002425364?collectionCode=sale231107
+                      - generic [ref=f7e394]:
+                        - button "담기" [ref=f7e400]
+                        - generic [ref=f7e405]:
+                          - heading "[자임] 제주 순수 당근주스 100% 120mL*10개입" [level=4] [ref=f7e407]
+                          - generic [ref=f7e408]:
+                            - text: 19,800원
+                            - generic [ref=f7e409]:
+                              - generic [ref=f7e410]: 20%
+                              - generic [ref=f7e411]: 15,840원
+                          - generic [ref=f7e412]: Kurly Only
+                  - article [ref=f7e416] [cursor=pointer]:
+                    - link "담기 [Chefood] 인기 치킨 4종 9,980원 50% 4,990원" [ref=f7e417]:
+                      - /url: /goods/1002596519?collectionCode=sale231107
+                      - generic [ref=f7e418]:
+                        - button "담기" [ref=f7e424]
+                        - generic [ref=f7e429]:
+                          - heading "[Chefood] 인기 치킨 4종" [level=4] [ref=f7e431]
+                          - generic [ref=f7e432]:
+                            - text: 9,980원
+                            - generic [ref=f7e433]:
+                              - generic [ref=f7e434]: 50%
+                              - generic [ref=f7e435]: 4,990원
+                  - article [ref=f7e438] [cursor=pointer]:
+                    - link "+10%쿠폰 담기 설아 복숭아 (2입) 31,900원 18% 25,900원" [ref=f7e439]:
+                      - /url: /goods/1000079721?collectionCode=sale231107
+                      - generic [ref=f7e440]:
+                        - paragraph [ref=f7e447]: +10%쿠폰
+                        - button "담기" [ref=f7e448]
+                        - generic [ref=f7e453]:
+                          - heading "설아 복숭아 (2입)" [level=4] [ref=f7e455]
+                          - generic [ref=f7e456]:
+                            - text: 31,900원
+                            - generic [ref=f7e457]:
+                              - generic [ref=f7e458]: 18%
+                              - generic [ref=f7e459]: 25,900원
+                  - article [ref=f7e462] [cursor=pointer]:
+                    - link "멤버스특가 담기 [파스키에] 슬라이스 브리오슈 500g 9,580원 20% 7,664원~" [ref=f7e463]:
+                      - /url: /goods/1000352096?collectionCode=sale231107
+                      - generic [ref=f7e464]:
+                        - paragraph [ref=f7e471]: 멤버스특가
+                        - button "담기" [ref=f7e472]
+                        - generic [ref=f7e477]:
+                          - heading "[파스키에] 슬라이스 브리오슈 500g" [level=4] [ref=f7e479]
+                          - generic [ref=f7e480]:
+                            - text: 9,580원
+                            - generic [ref=f7e481]:
+                              - generic [ref=f7e482]: 20%
+                              - generic [ref=f7e483]: 7,664원~
+                  - article [ref=f7e486] [cursor=pointer]:
+                    - link "담기 [정관장 X Kurly] 홍삼정 더 클래스 농축스틱 (50일분) (+쇼핑백 증정) 153,000원 24% 116,100원 Kurly Only" [ref=f7e487]:
+                      - /url: /goods/1001495929?collectionCode=sale231107
+                      - generic [ref=f7e488]:
+                        - button "담기" [ref=f7e497]
+                        - generic [ref=f7e502]:
+                          - heading "[정관장 X Kurly] 홍삼정 더 클래스 농축스틱 (50일분) (+쇼핑백 증정)" [level=4] [ref=f7e504]
+                          - generic [ref=f7e505]:
+                            - text: 153,000원
+                            - generic [ref=f7e506]:
+                              - generic [ref=f7e507]: 24%
+                              - generic [ref=f7e508]: 116,100원
+                          - generic [ref=f7e509]: Kurly Only
+                  - article [ref=f7e513] [cursor=pointer]:
+                    - link "멤버스특가 담기 [이스트밸리] 목초먹은 우유로 만든 모짜렐라 피자치즈 240g 7,580원 13% 6,580원~ Kurly Only" [ref=f7e514]:
+                      - /url: /goods/1000660094?collectionCode=sale231107
+                      - generic [ref=f7e515]:
+                        - paragraph [ref=f7e522]: 멤버스특가
+                        - button "담기" [ref=f7e523]
+                        - generic [ref=f7e528]:
+                          - heading "[이스트밸리] 목초먹은 우유로 만든 모짜렐라 피자치즈 240g" [level=4] [ref=f7e530]
+                          - generic [ref=f7e531]:
+                            - text: 7,580원
+                            - generic [ref=f7e532]:
+                              - generic [ref=f7e533]: 13%
+                              - generic [ref=f7e534]: 6,580원~
+                          - generic [ref=f7e535]: Kurly Only
+                  - article [ref=f7e539] [cursor=pointer]:
+                    - link "담기 [아비노] 스트레스 릴리프 바디로션 354ml 21,900원 41% 12,900원 Kurly Only" [ref=f7e540]:
+                      - /url: /goods/1000072223?collectionCode=sale231107
+                      - generic [ref=f7e541]:
+                        - button "담기" [ref=f7e547]
+                        - generic [ref=f7e552]:
+                          - heading "[아비노] 스트레스 릴리프 바디로션 354ml" [level=4] [ref=f7e554]
+                          - generic [ref=f7e555]:
+                            - text: 21,900원
+                            - generic [ref=f7e556]:
+                              - generic [ref=f7e557]: 41%
+                              - generic [ref=f7e558]: 12,900원
+                          - generic [ref=f7e559]: Kurly Only
+                  - article [ref=f7e563] [cursor=pointer]:
+                    - link "담기 [락토핏 X Kurly] 락토핏 솔루션 프라임 100억 유산균 (60일분) 36,900원 27% 26,900원 Kurly Only" [ref=f7e564]:
+                      - /url: /goods/1002299144?collectionCode=sale231107
+                      - generic [ref=f7e565]:
+                        - button "담기" [ref=f7e571]
+                        - generic [ref=f7e576]:
+                          - heading "[락토핏 X Kurly] 락토핏 솔루션 프라임 100억 유산균 (60일분)" [level=4] [ref=f7e578]
+                          - generic [ref=f7e579]:
+                            - text: 36,900원
+                            - generic [ref=f7e580]:
+                              - generic [ref=f7e581]: 27%
+                              - generic [ref=f7e582]: 26,900원
+                          - generic [ref=f7e583]: Kurly Only
+                  - article [ref=f7e587] [cursor=pointer]:
+                    - link "담기 [컬리X종가] 산호원 셰프 김치 2종 (택1) 15,900원 16% 13,300원 Kurly Only" [ref=f7e588]:
+                      - /url: /goods/1002531982?collectionCode=sale231107
+                      - generic [ref=f7e589]:
+                        - button "담기" [ref=f7e595]
+                        - generic [ref=f7e600]:
+                          - heading "[컬리X종가] 산호원 셰프 김치 2종 (택1)" [level=4] [ref=f7e602]
+                          - generic [ref=f7e603]:
+                            - text: 15,900원
+                            - generic [ref=f7e604]:
+                              - generic [ref=f7e605]: 16%
+                              - generic [ref=f7e606]: 13,300원
+                          - generic [ref=f7e607]: Kurly Only
+                  - article [ref=f7e611] [cursor=pointer]:
+                    - link "멤버스특가 담기 [담온] 논산 딸기 찹쌀떡 2종 (택1) 11,400원 14% 9,804원~ Kurly Only" [ref=f7e612]:
+                      - /url: /goods/1002501187?collectionCode=sale231107
+                      - generic [ref=f7e613]:
+                        - paragraph [ref=f7e620]: 멤버스특가
+                        - button "담기" [ref=f7e621]
+                        - generic [ref=f7e626]:
+                          - heading "[담온] 논산 딸기 찹쌀떡 2종 (택1)" [level=4] [ref=f7e628]
+                          - generic [ref=f7e629]:
+                            - text: 11,400원
+                            - generic [ref=f7e630]:
+                              - generic [ref=f7e631]: 14%
+                              - generic [ref=f7e632]: 9,804원~
+                          - generic [ref=f7e633]: Kurly Only
+                  - article [ref=f7e637] [cursor=pointer]:
+                    - link "담기 [커피빈] 프리미엄 블렌디드 돌체라떼 300mL 2종(택1) 3,280원 15% 2,780원~ Kurly Only" [ref=f7e638]:
+                      - /url: /goods/1002193325?collectionCode=sale231107
+                      - generic [ref=f7e639]:
+                        - button "담기" [ref=f7e645]
+                        - generic [ref=f7e650]:
+                          - heading "[커피빈] 프리미엄 블렌디드 돌체라떼 300mL 2종(택1)" [level=4] [ref=f7e652]
+                          - generic [ref=f7e653]:
+                            - text: 3,280원
+                            - generic [ref=f7e654]:
+                              - generic [ref=f7e655]: 15%
+                              - generic [ref=f7e656]: 2,780원~
+                          - generic [ref=f7e657]: Kurly Only
+                  - article [ref=f7e661] [cursor=pointer]:
+                    - link "+10%쿠폰 담기 취향대로 익혀먹는 아보카도 850g (4~6입) (뉴질랜드산) 12,900원 14% 10,990원 Kurly Only" [ref=f7e662]:
+                      - /url: /goods/1001501983?collectionCode=sale231107
+                      - generic [ref=f7e663]:
+                        - paragraph [ref=f7e670]: +10%쿠폰
+                        - button "담기" [ref=f7e671]
+                        - generic [ref=f7e676]:
+                          - heading "취향대로 익혀먹는 아보카도 850g (4~6입) (뉴질랜드산)" [level=4] [ref=f7e678]
+                          - generic [ref=f7e679]:
+                            - text: 12,900원
+                            - generic [ref=f7e680]:
+                              - generic [ref=f7e681]: 14%
+                              - generic [ref=f7e682]: 10,990원
+                          - generic [ref=f7e683]: Kurly Only
+                  - article [ref=f7e687] [cursor=pointer]:
+                    - link "위크특가 담기 [비비안 histore] 심리스팬티 5매입 여성팬티 29,800원 43% 16,720원" [ref=f7e688]:
+                      - /url: /goods/1001640295?collectionCode=sale231107
+                      - generic [ref=f7e689]:
+                        - paragraph [ref=f7e696]: 위크특가
+                        - button "담기" [ref=f7e697]
+                        - generic [ref=f7e702]:
+                          - heading "[비비안 histore] 심리스팬티 5매입 여성팬티" [level=4] [ref=f7e704]
+                          - generic [ref=f7e705]:
+                            - text: 29,800원
+                            - generic [ref=f7e706]:
+                              - generic [ref=f7e707]: 43%
+                              - generic [ref=f7e708]: 16,720원
+                  - link [ref=f7e710] [cursor=pointer]:
+                    - /url: /collections/sale231107
+                    - paragraph [ref=f7e715]: 전체보기
+                - button [ref=f7e717] [cursor=pointer]
+            - generic [ref=f7e721]:
+              - generic [ref=f7e722] [cursor=pointer]:
+                - link [ref=f7e723]:
+                  - /url: /collections/261019-foodweek-home
+                  - heading "🎉10월 PICK 푸드브랜드 세일" [level=2] [ref=f7e724]
+                - paragraph [ref=f7e729]: 최대 20% 쿠폰! 신세계부터 온더고까지
+              - generic [ref=f7e730]:
+                - generic [ref=f7e732]:
+                  - article [ref=f7e735] [cursor=pointer]:
+                    - link "+15%쿠폰 담기 [한팟] 치즈 부대찌개 1858g(냉장) 14,300원 7% 13,299원 9,999+ Kurly Only" [ref=f7e736]:
+                      - /url: /goods/5053932?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e737]:
+                        - paragraph [ref=f7e744]: +15%쿠폰
+                        - button "담기" [ref=f7e745]
+                        - generic [ref=f7e750]:
+                          - heading "[한팟] 치즈 부대찌개 1858g(냉장)" [level=4] [ref=f7e752]
+                          - generic [ref=f7e753]:
+                            - text: 14,300원
+                            - generic [ref=f7e754]:
+                              - generic [ref=f7e755]: 7%
+                              - generic [ref=f7e756]: 13,299원
+                          - generic [ref=f7e757]: 9,999+
+                          - generic [ref=f7e765]: Kurly Only
+                  - article [ref=f7e769] [cursor=pointer]:
+                    - link "+최대15%쿠폰 담기 [오봉집] 춘천식 닭갈비 600g 11,900원 25% 8,920원 103 Kurly Only" [ref=f7e770]:
+                      - /url: /goods/1002101131?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e771]:
+                        - paragraph [ref=f7e778]: +최대15%쿠폰
+                        - button "담기" [ref=f7e779]
+                        - generic [ref=f7e784]:
+                          - heading "[오봉집] 춘천식 닭갈비 600g" [level=4] [ref=f7e786]
+                          - generic [ref=f7e787]:
+                            - text: 11,900원
+                            - generic [ref=f7e788]:
+                              - generic [ref=f7e789]: 25%
+                              - generic [ref=f7e790]: 8,920원
+                          - generic [ref=f7e791]: "103"
+                          - generic [ref=f7e799]: Kurly Only
+                  - article [ref=f7e803] [cursor=pointer]:
+                    - link "+15%쿠폰 담기 [경자국밥] 순대국밥 10,000원 21% 7,900원 999+" [ref=f7e804]:
+                      - /url: /goods/1001623564?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e805]:
+                        - paragraph [ref=f7e812]: +15%쿠폰
+                        - button "담기" [ref=f7e813]
+                        - generic [ref=f7e818]:
+                          - heading "[경자국밥] 순대국밥" [level=4] [ref=f7e820]
+                          - generic [ref=f7e821]:
+                            - text: 10,000원
+                            - generic [ref=f7e822]:
+                              - generic [ref=f7e823]: 21%
+                              - generic [ref=f7e824]: 7,900원
+                          - generic [ref=f7e825]: 999+
+                  - article [ref=f7e835] [cursor=pointer]:
+                    - link "+10% 쿠폰 담기 [오봉집] 낙지볶음 2종, 택1 8,590원 11% 7,600원~ 9,999+ Kurly Only" [ref=f7e836]:
+                      - /url: /goods/1000568239?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e837]:
+                        - paragraph [ref=f7e844]: +10% 쿠폰
+                        - button "담기" [ref=f7e845]
+                        - generic [ref=f7e850]:
+                          - heading "[오봉집] 낙지볶음 2종, 택1" [level=4] [ref=f7e852]
+                          - generic [ref=f7e853]:
+                            - text: 8,590원
+                            - generic [ref=f7e854]:
+                              - generic [ref=f7e855]: 11%
+                              - generic [ref=f7e856]: 7,600원~
+                          - generic [ref=f7e857]: 9,999+
+                          - generic [ref=f7e865]: Kurly Only
+                  - article [ref=f7e869] [cursor=pointer]:
+                    - link "최대 15%쿠폰 담기 [온더고] 고구마 함박스테이크 정식 6,980원 15% 5,900원 999+ Kurly Only" [ref=f7e870]:
+                      - /url: /goods/1000500610?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e871]:
+                        - paragraph [ref=f7e878]: 최대 15%쿠폰
+                        - button "담기" [ref=f7e879]
+                        - generic [ref=f7e884]:
+                          - heading "[온더고] 고구마 함박스테이크 정식" [level=4] [ref=f7e886]
+                          - generic [ref=f7e887]:
+                            - text: 6,980원
+                            - generic [ref=f7e888]:
+                              - generic [ref=f7e889]: 15%
+                              - generic [ref=f7e890]: 5,900원
+                          - generic [ref=f7e891]: 999+
+                          - generic [ref=f7e899]: Kurly Only
+                  - article [ref=f7e903] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [조선호텔] 특제육수 포기김치 3kg 46,800원 10% 42,120원 999+" [ref=f7e904]:
+                      - /url: /goods/5156418?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e905]:
+                        - paragraph [ref=f7e912]: +20%쿠폰
+                        - button "담기" [ref=f7e913]
+                        - generic [ref=f7e918]:
+                          - heading "[조선호텔] 특제육수 포기김치 3kg" [level=4] [ref=f7e920]
+                          - generic [ref=f7e921]:
+                            - text: 46,800원
+                            - generic [ref=f7e922]:
+                              - generic [ref=f7e923]: 10%
+                              - generic [ref=f7e924]: 42,120원
+                          - generic [ref=f7e925]: 999+
+                  - article [ref=f7e935] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [서울마님] 바로완성 떡볶이 3종 (택1) (통통쌀/매콤/로제) 6,500원 10% 5,850원~ 60" [ref=f7e936]:
+                      - /url: /goods/1002393072?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e937]:
+                        - paragraph [ref=f7e944]: +20%쿠폰
+                        - button "담기" [ref=f7e945]
+                        - generic [ref=f7e950]:
+                          - heading "[서울마님] 바로완성 떡볶이 3종 (택1) (통통쌀/매콤/로제)" [level=4] [ref=f7e952]
+                          - generic [ref=f7e953]:
+                            - text: 6,500원
+                            - generic [ref=f7e954]:
+                              - generic [ref=f7e955]: 10%
+                              - generic [ref=f7e956]: 5,850원~
+                          - generic [ref=f7e957]: "60"
+                  - article [ref=f7e967] [cursor=pointer]:
+                    - link "+15%쿠폰 담기 [오마뎅] 풍년방앗간 떡꼬치 6,300원 20% 5,040원 999+" [ref=f7e968]:
+                      - /url: /goods/1001391366?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e969]:
+                        - paragraph [ref=f7e976]: +15%쿠폰
+                        - button "담기" [ref=f7e977]
+                        - generic [ref=f7e982]:
+                          - heading "[오마뎅] 풍년방앗간 떡꼬치" [level=4] [ref=f7e984]
+                          - generic [ref=f7e985]:
+                            - text: 6,300원
+                            - generic [ref=f7e986]:
+                              - generic [ref=f7e987]: 20%
+                              - generic [ref=f7e988]: 5,040원
+                          - generic [ref=f7e989]: 999+
+                  - article [ref=f7e999] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [올바르고 반듯한] 감자 모짜 찰핫도그 11,980원 16% 9,980원 705" [ref=f7e1000]:
+                      - /url: /goods/1000270033?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1001]:
+                        - paragraph [ref=f7e1008]: +20%쿠폰
+                        - button "담기" [ref=f7e1009]
+                        - generic [ref=f7e1014]:
+                          - heading "[올바르고 반듯한] 감자 모짜 찰핫도그" [level=4] [ref=f7e1016]
+                          - generic [ref=f7e1017]:
+                            - text: 11,980원
+                            - generic [ref=f7e1018]:
+                              - generic [ref=f7e1019]: 16%
+                              - generic [ref=f7e1020]: 9,980원
+                          - generic [ref=f7e1021]: "705"
+                  - article [ref=f7e1031] [cursor=pointer]:
+                    - link "최대 15%쿠폰 담기 [설성목장] 한우 곰탕 600g 11,900원 28% 8,560원 9,999+ Kurly Only" [ref=f7e1032]:
+                      - /url: /goods/5106623?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1033]:
+                        - paragraph [ref=f7e1040]: 최대 15%쿠폰
+                        - button "담기" [ref=f7e1041]
+                        - generic [ref=f7e1046]:
+                          - heading "[설성목장] 한우 곰탕 600g" [level=4] [ref=f7e1048]
+                          - generic [ref=f7e1049]:
+                            - text: 11,900원
+                            - generic [ref=f7e1050]:
+                              - generic [ref=f7e1051]: 28%
+                              - generic [ref=f7e1052]: 8,560원
+                          - generic [ref=f7e1053]: 9,999+
+                          - generic [ref=f7e1061]: Kurly Only
+                  - article [ref=f7e1065] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [베키아에누보] 바질토마토치즈 치아바타 샌드위치 (3입) 13,980원 20% 11,180원 9,999+" [ref=f7e1066]:
+                      - /url: /goods/1000956905?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1067]:
+                        - paragraph [ref=f7e1074]: +20%쿠폰
+                        - button "담기" [ref=f7e1075]
+                        - generic [ref=f7e1080]:
+                          - heading "[베키아에누보] 바질토마토치즈 치아바타 샌드위치 (3입)" [level=4] [ref=f7e1082]
+                          - generic [ref=f7e1083]:
+                            - text: 13,980원
+                            - generic [ref=f7e1084]:
+                              - generic [ref=f7e1085]: 20%
+                              - generic [ref=f7e1086]: 11,180원
+                          - generic [ref=f7e1087]: 9,999+
+                  - article [ref=f7e1097] [cursor=pointer]:
+                    - link "+15%쿠폰 담기 [도량] 철가방요리사 임태훈 셰프의 짬뽕 2인분 (맵기선택) 16,900원 7% 15,590원 999+ Kurly Only" [ref=f7e1098]:
+                      - /url: /goods/1001861172?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1099]:
+                        - paragraph [ref=f7e1106]: +15%쿠폰
+                        - button "담기" [ref=f7e1107]
+                        - generic [ref=f7e1112]:
+                          - heading "[도량] 철가방요리사 임태훈 셰프의 짬뽕 2인분 (맵기선택)" [level=4] [ref=f7e1114]
+                          - generic [ref=f7e1115]:
+                            - text: 16,900원
+                            - generic [ref=f7e1116]:
+                              - generic [ref=f7e1117]: 7%
+                              - generic [ref=f7e1118]: 15,590원
+                          - generic [ref=f7e1119]: 999+
+                          - generic [ref=f7e1127]: Kurly Only
+                  - article [ref=f7e1131] [cursor=pointer]:
+                    - link "최대 15%쿠폰 담기 [온더고] 간편 미식 덮밥 도시락 4종 (택1) 6,980원 25% 5,235원~ 9,999+ Kurly Only" [ref=f7e1132]:
+                      - /url: /goods/5135831?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1133]:
+                        - paragraph [ref=f7e1140]: 최대 15%쿠폰
+                        - button "담기" [ref=f7e1141]
+                        - generic [ref=f7e1146]:
+                          - heading "[온더고] 간편 미식 덮밥 도시락 4종 (택1)" [level=4] [ref=f7e1148]
+                          - generic [ref=f7e1149]:
+                            - text: 6,980원
+                            - generic [ref=f7e1150]:
+                              - generic [ref=f7e1151]: 25%
+                              - generic [ref=f7e1152]: 5,235원~
+                          - generic [ref=f7e1153]: 9,999+
+                          - generic [ref=f7e1161]: Kurly Only
+                  - article [ref=f7e1165] [cursor=pointer]:
+                    - link "+15%쿠폰 담기 [오마뎅] 진짜 부산 떡볶이 352g 7,400원 15% 6,290원 9,999+" [ref=f7e1166]:
+                      - /url: /goods/5119349?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1167]:
+                        - paragraph [ref=f7e1174]: +15%쿠폰
+                        - button "담기" [ref=f7e1175]
+                        - generic [ref=f7e1180]:
+                          - heading "[오마뎅] 진짜 부산 떡볶이 352g" [level=4] [ref=f7e1182]
+                          - generic [ref=f7e1183]:
+                            - text: 7,400원
+                            - generic [ref=f7e1184]:
+                              - generic [ref=f7e1185]: 15%
+                              - generic [ref=f7e1186]: 6,290원
+                          - generic [ref=f7e1187]: 9,999+
+                  - article [ref=f7e1197] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [풀무원] 특등급 국산콩 두부 (부침찌개 겸용) 300gx2 5,480원 9% 4,980원 9,999+" [ref=f7e1198]:
+                      - /url: /goods/5070651?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1199]:
+                        - paragraph [ref=f7e1206]: +20%쿠폰
+                        - button "담기" [ref=f7e1207]
+                        - generic [ref=f7e1212]:
+                          - heading "[풀무원] 특등급 국산콩 두부 (부침찌개 겸용) 300gx2" [level=4] [ref=f7e1214]
+                          - generic [ref=f7e1215]:
+                            - text: 5,480원
+                            - generic [ref=f7e1216]:
+                              - generic [ref=f7e1217]: 9%
+                              - generic [ref=f7e1218]: 4,980원
+                          - generic [ref=f7e1219]: 9,999+
+                  - article [ref=f7e1229] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [채선당] 샤브샤브 밀키트(2인분) 20,900원 10% 18,810원 9,999+ Kurly Only" [ref=f7e1230]:
+                      - /url: /goods/1001866269?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1231]:
+                        - paragraph [ref=f7e1238]: +20%쿠폰
+                        - button "담기" [ref=f7e1239]
+                        - generic [ref=f7e1244]:
+                          - heading "[채선당] 샤브샤브 밀키트(2인분)" [level=4] [ref=f7e1246]
+                          - generic [ref=f7e1247]:
+                            - text: 20,900원
+                            - generic [ref=f7e1248]:
+                              - generic [ref=f7e1249]: 10%
+                              - generic [ref=f7e1250]: 18,810원
+                          - generic [ref=f7e1251]: 9,999+
+                          - generic [ref=f7e1259]: Kurly Only
+                  - article [ref=f7e1263] [cursor=pointer]:
+                    - link "+15%쿠폰 담기 [경자국밥] 돼지국밥 10,000원 21% 7,900원 999+" [ref=f7e1264]:
+                      - /url: /goods/1001623562?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1265]:
+                        - paragraph [ref=f7e1272]: +15%쿠폰
+                        - button "담기" [ref=f7e1273]
+                        - generic [ref=f7e1278]:
+                          - heading "[경자국밥] 돼지국밥" [level=4] [ref=f7e1280]
+                          - generic [ref=f7e1281]:
+                            - text: 10,000원
+                            - generic [ref=f7e1282]:
+                              - generic [ref=f7e1283]: 21%
+                              - generic [ref=f7e1284]: 7,900원
+                          - generic [ref=f7e1285]: 999+
+                  - article [ref=f7e1295] [cursor=pointer]:
+                    - link "담기 [조선호텔] 특제육수 배추김치 4kg 43,800원 10% 39,420원 9,999+" [ref=f7e1296]:
+                      - /url: /goods/1000068999?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1297]:
+                        - button "담기" [ref=f7e1303]
+                        - generic [ref=f7e1308]:
+                          - heading "[조선호텔] 특제육수 배추김치 4kg" [level=4] [ref=f7e1310]
+                          - generic [ref=f7e1311]:
+                            - text: 43,800원
+                            - generic [ref=f7e1312]:
+                              - generic [ref=f7e1313]: 10%
+                              - generic [ref=f7e1314]: 39,420원
+                          - generic [ref=f7e1315]: 9,999+
+                  - article [ref=f7e1325] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [베키아에누보] 마녀스프 300g 4,480원 30% 3,130원 999+ Kurly Only" [ref=f7e1326]:
+                      - /url: /goods/1001417628?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1327]:
+                        - paragraph [ref=f7e1334]: +20%쿠폰
+                        - button "담기" [ref=f7e1335]
+                        - generic [ref=f7e1340]:
+                          - heading "[베키아에누보] 마녀스프 300g" [level=4] [ref=f7e1342]
+                          - generic [ref=f7e1343]:
+                            - text: 4,480원
+                            - generic [ref=f7e1344]:
+                              - generic [ref=f7e1345]: 30%
+                              - generic [ref=f7e1346]: 3,130원
+                          - generic [ref=f7e1347]: 999+
+                          - generic [ref=f7e1355]: Kurly Only
+                  - article [ref=f7e1359] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [풀무원] 고소한 유기농 순두부 (2개입) 3,400원 25% 2,550원 9,999+ Kurly Only" [ref=f7e1360]:
+                      - /url: /goods/1000331925?collectionCode=261019-foodweek-home
+                      - generic [ref=f7e1361]:
+                        - paragraph [ref=f7e1368]: +20%쿠폰
+                        - button "담기" [ref=f7e1369]
+                        - generic [ref=f7e1374]:
+                          - heading "[풀무원] 고소한 유기농 순두부 (2개입)" [level=4] [ref=f7e1376]
+                          - generic [ref=f7e1377]:
+                            - text: 3,400원
+                            - generic [ref=f7e1378]:
+                              - generic [ref=f7e1379]: 25%
+                              - generic [ref=f7e1380]: 2,550원
+                          - generic [ref=f7e1381]: 9,999+
+                          - generic [ref=f7e1389]: Kurly Only
+                  - link [ref=f7e1392] [cursor=pointer]:
+                    - /url: /collections/261019-foodweek-home
+                    - paragraph [ref=f7e1397]: 전체보기
+                - button [ref=f7e1399] [cursor=pointer]
+            - generic [ref=f7e1403]:
+              - generic [ref=f7e1404]:
+                - heading "🏆 실시간 인기랭킹 🏆" [level=2] [ref=f7e1405]
+                - paragraph [ref=f7e1406]: 가장 인기있는 상품만 모아보세요!
+              - generic [ref=f7e1407]:
+                - generic [ref=f7e1409]:
+                  - article [ref=f7e1411] [cursor=pointer]:
+                    - link "+최대15%쿠폰 1 [이연복의 목란] 짬뽕 2인분 (맵기선택) 10%13,050원 담기" [ref=f7e1412]:
+                      - /url: /goods/5156742?collectionCode=ranking123
+                      - generic [ref=f7e1413]:
+                        - paragraph [ref=f7e1419]: +최대15%쿠폰
+                        - generic [ref=f7e1420]:
+                          - generic [ref=f7e1421]: "1"
+                          - generic [ref=f7e1422]:
+                            - heading "[이연복의 목란] 짬뽕 2인분 (맵기선택)" [level=4] [ref=f7e1423]
+                            - text: 10%13,050원
+                        - button "담기" [ref=f7e1425]
+                  - article [ref=f7e1431] [cursor=pointer]:
+                    - link "최대 15%쿠폰 2 [온더고] 간편 미식 덮밥 도시락 4종 (택1) 25%5,235원~ 담기" [ref=f7e1432]:
+                      - /url: /goods/5135831?collectionCode=ranking123
+                      - generic [ref=f7e1433]:
+                        - paragraph [ref=f7e1439]: 최대 15%쿠폰
+                        - generic [ref=f7e1440]:
+                          - generic [ref=f7e1441]: "2"
+                          - generic [ref=f7e1442]:
+                            - heading "[온더고] 간편 미식 덮밥 도시락 4종 (택1)" [level=4] [ref=f7e1443]
+                            - text: 25%5,235원~
+                        - button "담기" [ref=f7e1445]
+                  - article [ref=f7e1451] [cursor=pointer]:
+                    - link "+20% 쿠폰 3 [귤로장생] 제주 하우스 감귤 1kg 28%9,990원 담기" [ref=f7e1452]:
+                      - /url: /goods/5034841?collectionCode=ranking123
+                      - generic [ref=f7e1453]:
+                        - paragraph [ref=f7e1459]: +20% 쿠폰
+                        - generic [ref=f7e1460]:
+                          - generic [ref=f7e1461]: "3"
+                          - generic [ref=f7e1462]:
+                            - heading "[귤로장생] 제주 하우스 감귤 1kg" [level=4] [ref=f7e1463]
+                            - text: 28%9,990원
+                        - button "담기" [ref=f7e1465]
+                  - article [ref=f7e1471] [cursor=pointer]:
+                    - link "최대 15%쿠폰 4 [신의주 찹쌀순대] 얼큰 순대국 20%6,160원 담기" [ref=f7e1472]:
+                      - /url: /goods/1000130632?collectionCode=ranking123
+                      - generic [ref=f7e1473]:
+                        - paragraph [ref=f7e1479]: 최대 15%쿠폰
+                        - generic [ref=f7e1480]:
+                          - generic [ref=f7e1481]: "4"
+                          - generic [ref=f7e1482]:
+                            - heading "[신의주 찹쌀순대] 얼큰 순대국" [level=4] [ref=f7e1483]
+                            - text: 20%6,160원
+                        - button "담기" [ref=f7e1485]
+                  - article [ref=f7e1491] [cursor=pointer]:
+                    - link "멤버스특가 5 [사리원] 소불고기 전골 20%12,720원~ 담기" [ref=f7e1492]:
+                      - /url: /goods/1000572062?collectionCode=ranking123
+                      - generic [ref=f7e1493]:
+                        - paragraph [ref=f7e1499]: 멤버스특가
+                        - generic [ref=f7e1500]:
+                          - generic [ref=f7e1501]: "5"
+                          - generic [ref=f7e1502]:
+                            - heading "[사리원] 소불고기 전골" [level=4] [ref=f7e1503]
+                            - text: 20%12,720원~
+                        - button "담기" [ref=f7e1505]
+                  - article [ref=f7e1511] [cursor=pointer]:
+                    - link "멤버스특가 6 [담온] 논산 딸기 찹쌀떡 2종 (택1) 14%9,804원~ 담기" [ref=f7e1512]:
+                      - /url: /goods/1002501187?collectionCode=ranking123
+                      - generic [ref=f7e1513]:
+                        - paragraph [ref=f7e1519]: 멤버스특가
+                        - generic [ref=f7e1520]:
+                          - generic [ref=f7e1521]: "6"
+                          - generic [ref=f7e1522]:
+                            - heading "[담온] 논산 딸기 찹쌀떡 2종 (택1)" [level=4] [ref=f7e1523]
+                            - text: 14%9,804원~
+                        - button "담기" [ref=f7e1525]
+                  - article [ref=f7e1531] [cursor=pointer]:
+                    - link "+최대15%쿠폰 7 [조선호텔] 떡갈비 345g 9,900원 담기" [ref=f7e1532]:
+                      - /url: /goods/1000261454?collectionCode=ranking123
+                      - generic [ref=f7e1533]:
+                        - paragraph [ref=f7e1539]: +최대15%쿠폰
+                        - generic [ref=f7e1540]:
+                          - generic [ref=f7e1541]: "7"
+                          - generic [ref=f7e1542]:
+                            - heading "[조선호텔] 떡갈비 345g" [level=4] [ref=f7e1543]
+                            - text: 9,900원
+                        - button "담기" [ref=f7e1545]
+                  - article [ref=f7e1551] [cursor=pointer]:
+                    - link "8 [마더푸드] 쪽갈비 2종 15,600원 담기" [ref=f7e1552]:
+                      - /url: /goods/5037259?collectionCode=ranking123
+                      - generic [ref=f7e1553]:
+                        - generic [ref=f7e1558]:
+                          - generic [ref=f7e1559]: "8"
+                          - generic [ref=f7e1560]:
+                            - heading "[마더푸드] 쪽갈비 2종" [level=4] [ref=f7e1561]
+                            - text: 15,600원
+                        - button "담기" [ref=f7e1563]
+                  - article [ref=f7e1569] [cursor=pointer]:
+                    - link "9 치밥하기 좋은 순살 바베큐치킨 12%13,990원 담기" [ref=f7e1570]:
+                      - /url: /goods/1000608637?collectionCode=ranking123
+                      - generic [ref=f7e1571]:
+                        - generic [ref=f7e1576]:
+                          - generic [ref=f7e1577]: "9"
+                          - generic [ref=f7e1578]:
+                            - heading "치밥하기 좋은 순살 바베큐치킨" [level=4] [ref=f7e1579]
+                            - text: 12%13,990원
+                        - button "담기" [ref=f7e1581]
+                  - article [ref=f7e1587] [cursor=pointer]:
+                    - link "최대 15%쿠폰 10 [비비드키친] 저당 닭가슴살 브리또 9종 2개입 (택1) 50%3,900원~ 담기" [ref=f7e1588]:
+                      - /url: /goods/1001150374?collectionCode=ranking123
+                      - generic [ref=f7e1589]:
+                        - paragraph [ref=f7e1595]: 최대 15%쿠폰
+                        - generic [ref=f7e1596]:
+                          - generic [ref=f7e1597]: "10"
+                          - generic [ref=f7e1598]:
+                            - heading "[비비드키친] 저당 닭가슴살 브리또 9종 2개입 (택1)" [level=4] [ref=f7e1599]
+                            - text: 50%3,900원~
+                        - button "담기" [ref=f7e1601]
+                  - article [ref=f7e1607] [cursor=pointer]:
+                    - link "멤버스특가 11 [Kim's butcher] 돌돌말이 대패 삼겹살 1kg(냉동) 30%11,890원~ 담기" [ref=f7e1608]:
+                      - /url: /goods/1000128745?collectionCode=ranking123
+                      - generic [ref=f7e1609]:
+                        - paragraph [ref=f7e1615]: 멤버스특가
+                        - generic [ref=f7e1616]:
+                          - generic [ref=f7e1617]: "11"
+                          - generic [ref=f7e1618]:
+                            - heading "[Kim's butcher] 돌돌말이 대패 삼겹살 1kg(냉동)" [level=4] [ref=f7e1619]
+                            - text: 30%11,890원~
+                        - button "담기" [ref=f7e1621]
+                  - article [ref=f7e1627] [cursor=pointer]:
+                    - link "멤버스특가 12 [고래사어묵] 김치 우동 전골 13%9,290원~ 담기" [ref=f7e1628]:
+                      - /url: /goods/5090388?collectionCode=ranking123
+                      - generic [ref=f7e1629]:
+                        - paragraph [ref=f7e1635]: 멤버스특가
+                        - generic [ref=f7e1636]:
+                          - generic [ref=f7e1637]: "12"
+                          - generic [ref=f7e1638]:
+                            - heading "[고래사어묵] 김치 우동 전골" [level=4] [ref=f7e1639]
+                            - text: 13%9,290원~
+                        - button "담기" [ref=f7e1641]
+                  - article [ref=f7e1647] [cursor=pointer]:
+                    - link "+최대15%쿠폰 13 [KF365] 양념 소불고기 4종 (택1) 20%12,160원~ 담기" [ref=f7e1648]:
+                      - /url: /goods/5081090?collectionCode=ranking123
+                      - generic [ref=f7e1649]:
+                        - paragraph [ref=f7e1655]: +최대15%쿠폰
+                        - generic [ref=f7e1656]:
+                          - generic [ref=f7e1657]: "13"
+                          - generic [ref=f7e1658]:
+                            - heading "[KF365] 양념 소불고기 4종 (택1)" [level=4] [ref=f7e1659]
+                            - text: 20%12,160원~
+                        - button "담기" [ref=f7e1661]
+                  - article [ref=f7e1667] [cursor=pointer]:
+                    - link "14 [남향푸드또띠아] 간편 브리또 16종 2개입 (택1) 20%5,920원 담기" [ref=f7e1668]:
+                      - /url: /goods/1000127954?collectionCode=ranking123
+                      - generic [ref=f7e1669]:
+                        - generic [ref=f7e1674]:
+                          - generic [ref=f7e1675]: "14"
+                          - generic [ref=f7e1676]:
+                            - heading "[남향푸드또띠아] 간편 브리또 16종 2개입 (택1)" [level=4] [ref=f7e1677]
+                            - text: 20%5,920원
+                        - button "담기" [ref=f7e1679]
+                  - article [ref=f7e1685] [cursor=pointer]:
+                    - link "+10%쿠폰 15 [신사동 포노 부오노] 히든 천재의 시그니처 화덕 브레드 3종, 택1 7%8,277원~ 담기" [ref=f7e1686]:
+                      - /url: /goods/1002241156?collectionCode=ranking123
+                      - generic [ref=f7e1687]:
+                        - paragraph [ref=f7e1693]: +10%쿠폰
+                        - generic [ref=f7e1694]:
+                          - generic [ref=f7e1695]: "15"
+                          - generic [ref=f7e1696]:
+                            - heading "[신사동 포노 부오노] 히든 천재의 시그니처 화덕 브레드 3종, 택1" [level=4] [ref=f7e1697]
+                            - text: 7%8,277원~
+                        - button "담기" [ref=f7e1699]
+                  - article [ref=f7e1705] [cursor=pointer]:
+                    - link "+최대15%쿠폰 16 [숭의가든] 한돈 목살 양념 구이 690g 15,990원 담기" [ref=f7e1706]:
+                      - /url: /goods/5025888?collectionCode=ranking123
+                      - generic [ref=f7e1707]:
+                        - paragraph [ref=f7e1713]: +최대15%쿠폰
+                        - generic [ref=f7e1714]:
+                          - generic [ref=f7e1715]: "16"
+                          - generic [ref=f7e1716]:
+                            - heading "[숭의가든] 한돈 목살 양념 구이 690g" [level=4] [ref=f7e1717]
+                            - text: 15,990원
+                        - button "담기" [ref=f7e1719]
+                  - article [ref=f7e1725] [cursor=pointer]:
+                    - link "+10%쿠폰 17 [차려낸] 대파 풍미를 더한 새우볶음밥 (4개입) 15%9,200원 담기" [ref=f7e1726]:
+                      - /url: /goods/1001502057?collectionCode=ranking123
+                      - generic [ref=f7e1727]:
+                        - paragraph [ref=f7e1733]: +10%쿠폰
+                        - generic [ref=f7e1734]:
+                          - generic [ref=f7e1735]: "17"
+                          - generic [ref=f7e1736]:
+                            - heading "[차려낸] 대파 풍미를 더한 새우볶음밥 (4개입)" [level=4] [ref=f7e1737]
+                            - text: 15%9,200원
+                        - button "담기" [ref=f7e1739]
+                  - article [ref=f7e1745] [cursor=pointer]:
+                    - link "최대 15%쿠폰 18 [경복궁 BLACK] 사골 도가니탕 11,000원 담기" [ref=f7e1746]:
+                      - /url: /goods/5053979?collectionCode=ranking123
+                      - generic [ref=f7e1747]:
+                        - paragraph [ref=f7e1753]: 최대 15%쿠폰
+                        - generic [ref=f7e1754]:
+                          - generic [ref=f7e1755]: "18"
+                          - generic [ref=f7e1756]:
+                            - heading "[경복궁 BLACK] 사골 도가니탕" [level=4] [ref=f7e1757]
+                            - text: 11,000원
+                        - button "담기" [ref=f7e1759]
+                  - article [ref=f7e1765] [cursor=pointer]:
+                    - link "멤버스특가 19 [한촌설렁탕] 양지 설렁탕 20%6,320원~ 담기" [ref=f7e1766]:
+                      - /url: /goods/1002194949?collectionCode=ranking123
+                      - generic [ref=f7e1767]:
+                        - paragraph [ref=f7e1773]: 멤버스특가
+                        - generic [ref=f7e1774]:
+                          - generic [ref=f7e1775]: "19"
+                          - generic [ref=f7e1776]:
+                            - heading "[한촌설렁탕] 양지 설렁탕" [level=4] [ref=f7e1777]
+                            - text: 20%6,320원~
+                        - button "담기" [ref=f7e1779]
+                  - article [ref=f7e1785] [cursor=pointer]:
+                    - link "멤버스특가 20 [일상식탁] 부산식 얼큰 낙곱새 15%16,065원 담기" [ref=f7e1786]:
+                      - /url: /goods/1000811962?collectionCode=ranking123
+                      - generic [ref=f7e1787]:
+                        - paragraph [ref=f7e1793]: 멤버스특가
+                        - generic [ref=f7e1794]:
+                          - generic [ref=f7e1795]: "20"
+                          - generic [ref=f7e1796]:
+                            - heading "[일상식탁] 부산식 얼큰 낙곱새" [level=4] [ref=f7e1797]
+                            - text: 15%16,065원
+                        - button "담기" [ref=f7e1799]
+                  - link [ref=f7e1805] [cursor=pointer]:
+                    - /url: /collections/ranking123
+                    - paragraph [ref=f7e1810]: 전체보기
+                - button [ref=f7e1812] [cursor=pointer]
+              - link "전체보기" [ref=f7e1815] [cursor=pointer]:
+                - /url: /collections/ranking123
+            - generic [ref=f7e1821]:
+              - generic [ref=f7e1822] [cursor=pointer]:
+                - link [ref=f7e1823]:
+                  - /url: /collections/10livingfair-306001
+                  - heading "🍂리빙위크 최대 3.5만원 혜택" [level=2] [ref=f7e1824]
+                - paragraph [ref=f7e1829]: 10월에 꼭 필요한 리빙 추천템을 ~78% 특가로!
+              - generic [ref=f7e1830]:
+                - generic [ref=f7e1832]:
+                  - article [ref=f7e1835] [cursor=pointer]:
+                    - link "+10% 쿠폰 담기 [오리고] 26FW NEW 플리스 블랭킷 36,000원 45% 19,521원~ 999+" [ref=f7e1836]:
+                      - /url: /goods/1001544370?collectionCode=10livingfair-306001
+                      - generic [ref=f7e1837]:
+                        - paragraph [ref=f7e1844]: +10% 쿠폰
+                        - button "담기" [ref=f7e1845]
+                        - generic [ref=f7e1850]:
+                          - heading "[오리고] 26FW NEW 플리스 블랭킷" [level=4] [ref=f7e1852]
+                          - generic [ref=f7e1853]:
+                            - text: 36,000원
+                            - generic [ref=f7e1854]:
+                              - generic [ref=f7e1855]: 45%
+                              - generic [ref=f7e1856]: 19,521원~
+                          - generic [ref=f7e1857]: 999+
+                  - article [ref=f7e1867] [cursor=pointer]:
+                    - link "멤버스5천원쿠폰 담기 [파세오] 4겹 프리미엄 디럭스 와이드 화장지 (25M X 30롤 (107mm)) 43,900원 47% 22,865원 999+ Kurly Only" [ref=f7e1868]:
+                      - /url: /goods/1001868605?collectionCode=10livingfair-306001
+                      - generic [ref=f7e1869]:
+                        - paragraph [ref=f7e1876]: 멤버스5천원쿠폰
+                        - button "담기" [ref=f7e1877]
+                        - generic [ref=f7e1882]:
+                          - heading "[파세오] 4겹 프리미엄 디럭스 와이드 화장지 (25M X 30롤 (107mm))" [level=4] [ref=f7e1884]
+                          - generic [ref=f7e1885]:
+                            - text: 43,900원
+                            - generic [ref=f7e1886]:
+                              - generic [ref=f7e1887]: 47%
+                              - generic [ref=f7e1888]: 22,865원
+                          - generic [ref=f7e1889]: 999+
+                          - generic [ref=f7e1897]: Kurly Only
+                  - article [ref=f7e1901] [cursor=pointer]:
+                    - link "담기 [프로쉬] 식기세척기 주방세제 그린레몬 미니 50개입 24,000원 34% 15,750원 999+" [ref=f7e1902]:
+                      - /url: /goods/1000861713?collectionCode=10livingfair-306001
+                      - generic [ref=f7e1903]:
+                        - button "담기" [ref=f7e1909]
+                        - generic [ref=f7e1914]:
+                          - heading "[프로쉬] 식기세척기 주방세제 그린레몬 미니 50개입" [level=4] [ref=f7e1916]
+                          - generic [ref=f7e1917]:
+                            - text: 24,000원
+                            - generic [ref=f7e1918]:
+                              - generic [ref=f7e1919]: 34%
+                              - generic [ref=f7e1920]: 15,750원
+                          - generic [ref=f7e1921]: 999+
+                  - article [ref=f7e1931] [cursor=pointer]:
+                    - link "공동구매특가 담기 [보이러] 전기요, 전기담요 모음전 89,000원 11% 79,000원~ 10" [ref=f7e1932]:
+                      - /url: /goods/1001799127?collectionCode=10livingfair-306001
+                      - generic [ref=f7e1933]:
+                        - paragraph [ref=f7e1940]: 공동구매특가
+                        - button "담기" [ref=f7e1941]
+                        - generic [ref=f7e1946]:
+                          - heading "[보이러] 전기요, 전기담요 모음전" [level=4] [ref=f7e1948]
+                          - generic [ref=f7e1949]:
+                            - text: 89,000원
+                            - generic [ref=f7e1950]:
+                              - generic [ref=f7e1951]: 11%
+                              - generic [ref=f7e1952]: 79,000원~
+                          - generic [ref=f7e1953]: "10"
+                  - article [ref=f7e1963] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [락앤락] 바로한끼 안심 도자기 밥 보관 용기 (도자기 4p) 39,000원 55% 17,520원 999+ Kurly Only" [ref=f7e1964]:
+                      - /url: /goods/1001068937?collectionCode=10livingfair-306001
+                      - generic [ref=f7e1965]:
+                        - paragraph [ref=f7e1972]: +20%쿠폰
+                        - button "담기" [ref=f7e1973]
+                        - generic [ref=f7e1978]:
+                          - heading "[락앤락] 바로한끼 안심 도자기 밥 보관 용기 (도자기 4p)" [level=4] [ref=f7e1980]
+                          - generic [ref=f7e1981]:
+                            - text: 39,000원
+                            - generic [ref=f7e1982]:
+                              - generic [ref=f7e1983]: 55%
+                              - generic [ref=f7e1984]: 17,520원
+                          - generic [ref=f7e1985]: 999+
+                          - generic [ref=f7e1993]: Kurly Only
+                  - article [ref=f7e1997] [cursor=pointer]:
+                    - link "5+10% 쿠폰 담기 [하기스](팩) 2025 팬티&밴드 기저귀 1팩단위 BEST모음 (택1) 55,500원 44% 31,050원~ 999+" [ref=f7e1998]:
+                      - /url: /goods/1001728245?collectionCode=10livingfair-306001
+                      - generic [ref=f7e1999]:
+                        - paragraph [ref=f7e2006]: 5+10% 쿠폰
+                        - button "담기" [ref=f7e2007]
+                        - generic [ref=f7e2012]:
+                          - heading "[하기스](팩) 2025 팬티&밴드 기저귀 1팩단위 BEST모음 (택1)" [level=4] [ref=f7e2014]
+                          - generic [ref=f7e2015]:
+                            - text: 55,500원
+                            - generic [ref=f7e2016]:
+                              - generic [ref=f7e2017]: 44%
+                              - generic [ref=f7e2018]: 31,050원~
+                          - generic [ref=f7e2019]: 999+
+                  - article [ref=f7e2029] [cursor=pointer]:
+                    - link "담기 [템퍼] 오리지날 베개 9종 (택1) 162,000원 28% 116,640원~ 258" [ref=f7e2030]:
+                      - /url: /goods/1001810719?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2031]:
+                        - button "담기" [ref=f7e2037]
+                        - generic [ref=f7e2042]:
+                          - heading "[템퍼] 오리지날 베개 9종 (택1)" [level=4] [ref=f7e2044]
+                          - generic [ref=f7e2045]:
+                            - text: 162,000원
+                            - generic [ref=f7e2046]:
+                              - generic [ref=f7e2047]: 28%
+                              - generic [ref=f7e2048]: 116,640원~
+                          - generic [ref=f7e2049]: "258"
+                  - article [ref=f7e2059] [cursor=pointer]:
+                    - link "시크릿특가 담기 [테리파머] 무형광 170g/180g 호텔 수건 10장 수건세트 66종 (택1) 39,000원 28% 27,810원~ 956" [ref=f7e2060]:
+                      - /url: /goods/1000222257?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2061]:
+                        - paragraph [ref=f7e2068]: 시크릿특가
+                        - button "담기" [ref=f7e2069]
+                        - generic [ref=f7e2074]:
+                          - heading "[테리파머] 무형광 170g/180g 호텔 수건 10장 수건세트 66종 (택1)" [level=4] [ref=f7e2076]
+                          - generic [ref=f7e2077]:
+                            - text: 39,000원
+                            - generic [ref=f7e2078]:
+                              - generic [ref=f7e2079]: 28%
+                              - generic [ref=f7e2080]: 27,810원~
+                          - generic [ref=f7e2081]: "956"
+                  - article [ref=f7e2091] [cursor=pointer]:
+                    - link "+20%쿠폰 담기 [프로그] 고무장갑 컴포트 퍼플 3개입 & 5개입 6종 (택1) 7,800원 49% 3,920원~ 9,999+ Kurly Only" [ref=f7e2092]:
+                      - /url: /goods/1000785514?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2093]:
+                        - paragraph [ref=f7e2100]: +20%쿠폰
+                        - button "담기" [ref=f7e2101]
+                        - generic [ref=f7e2106]:
+                          - heading "[프로그] 고무장갑 컴포트 퍼플 3개입 & 5개입 6종 (택1)" [level=4] [ref=f7e2108]
+                          - generic [ref=f7e2109]:
+                            - text: 7,800원
+                            - generic [ref=f7e2110]:
+                              - generic [ref=f7e2111]: 49%
+                              - generic [ref=f7e2112]: 3,920원~
+                          - generic [ref=f7e2113]: 9,999+
+                          - generic [ref=f7e2121]: Kurly Only
+                  - article [ref=f7e2125] [cursor=pointer]:
+                    - link "20+20%쿠폰 담기 [실리만] 컬리단독 세렌 IH 세라믹 프라이팬&웍 단품/선물세트 (택1) 28,000원 40% 16,800원~ 999+ Kurly Only" [ref=f7e2126]:
+                      - /url: /goods/1002174598?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2127]:
+                        - paragraph [ref=f7e2134]: 20+20%쿠폰
+                        - button "담기" [ref=f7e2135]
+                        - generic [ref=f7e2140]:
+                          - heading "[실리만] 컬리단독 세렌 IH 세라믹 프라이팬&웍 단품/선물세트 (택1)" [level=4] [ref=f7e2142]
+                          - generic [ref=f7e2143]:
+                            - text: 28,000원
+                            - generic [ref=f7e2144]:
+                              - generic [ref=f7e2145]: 40%
+                              - generic [ref=f7e2146]: 16,800원~
+                          - generic [ref=f7e2147]: 999+
+                          - generic [ref=f7e2155]: Kurly Only
+                  - article [ref=f7e2159] [cursor=pointer]:
+                    - link "반짝특가 담기 [카포드] 초고농축 캡슐 세탁세제 (30개입) 2종 (택1) 30,900원 42% 17,900원 999+" [ref=f7e2160]:
+                      - /url: /goods/1000639889?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2161]:
+                        - paragraph [ref=f7e2168]: 반짝특가
+                        - button "담기" [ref=f7e2169]
+                        - generic [ref=f7e2174]:
+                          - heading "[카포드] 초고농축 캡슐 세탁세제 (30개입) 2종 (택1)" [level=4] [ref=f7e2176]
+                          - generic [ref=f7e2177]:
+                            - text: 30,900원
+                            - generic [ref=f7e2178]:
+                              - generic [ref=f7e2179]: 42%
+                              - generic [ref=f7e2180]: 17,900원
+                          - generic [ref=f7e2181]: 999+
+                  - article [ref=f7e2191] [cursor=pointer]:
+                    - link "+7천원 쿠폰 담기 [디온리] 국내생산 무드등 저소음 초음파 수면 가습기 NWH903W (화이트 단품) 99,000원 61% 37,800원 27" [ref=f7e2192]:
+                      - /url: /goods/1000206160?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2193]:
+                        - paragraph [ref=f7e2200]: +7천원 쿠폰
+                        - button "담기" [ref=f7e2201]
+                        - generic [ref=f7e2206]:
+                          - heading "[디온리] 국내생산 무드등 저소음 초음파 수면 가습기 NWH903W (화이트 단품)" [level=4] [ref=f7e2208]
+                          - generic [ref=f7e2209]:
+                            - text: 99,000원
+                            - generic [ref=f7e2210]:
+                              - generic [ref=f7e2211]: 61%
+                              - generic [ref=f7e2212]: 37,800원
+                          - generic [ref=f7e2213]: "27"
+                  - article [ref=f7e2223] [cursor=pointer]:
+                    - link "담기 [보이러] 전기요 레드플라워 빨아쓰는 전기매트 온열매트 (레드플라워 1인용 UB03) 119,000원 45% 65,000원 36" [ref=f7e2224]:
+                      - /url: /goods/1001623647?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2225]:
+                        - button "담기" [ref=f7e2231]
+                        - generic [ref=f7e2236]:
+                          - heading "[보이러] 전기요 레드플라워 빨아쓰는 전기매트 온열매트 (레드플라워 1인용 UB03)" [level=4] [ref=f7e2238]
+                          - generic [ref=f7e2239]:
+                            - text: 119,000원
+                            - generic [ref=f7e2240]:
+                              - generic [ref=f7e2241]: 45%
+                              - generic [ref=f7e2242]: 65,000원
+                          - generic [ref=f7e2243]: "36"
+                  - article [ref=f7e2253] [cursor=pointer]:
+                    - link "담기 [브랜든] 이불 압축 파우치 와이드 (침대 하부장/틈새 수납) 66,000원 43% 37,000원~" [ref=f7e2254]:
+                      - /url: /goods/1002192064?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2255]:
+                        - button "담기" [ref=f7e2261]
+                        - generic [ref=f7e2266]:
+                          - heading "[브랜든] 이불 압축 파우치 와이드 (침대 하부장/틈새 수납)" [level=4] [ref=f7e2268]
+                          - generic [ref=f7e2269]:
+                            - text: 66,000원
+                            - generic [ref=f7e2270]:
+                              - generic [ref=f7e2271]: 43%
+                              - generic [ref=f7e2272]: 37,000원~
+                  - article [ref=f7e2275] [cursor=pointer]:
+                    - link "+15%쿠폰 담기 [포레몽] 베이직 온수매트 Mini, S, Q (택1) 299,000원 43% 169,150원~ 237" [ref=f7e2276]:
+                      - /url: /goods/1001721466?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2277]:
+                        - paragraph [ref=f7e2284]: +15%쿠폰
+                        - button "담기" [ref=f7e2285]
+                        - generic [ref=f7e2290]:
+                          - heading "[포레몽] 베이직 온수매트 Mini, S, Q (택1)" [level=4] [ref=f7e2292]
+                          - generic [ref=f7e2293]:
+                            - text: 299,000원
+                            - generic [ref=f7e2294]:
+                              - generic [ref=f7e2295]: 43%
+                              - generic [ref=f7e2296]: 169,150원~
+                          - generic [ref=f7e2297]: "237"
+                  - article [ref=f7e2307] [cursor=pointer]:
+                    - link "+4천원쿠폰 담기 [다이슨] 슈퍼소닉 트래블 헤어드라이어 (세라믹 핑크) (단품) 399,000원 6% 375,000원" [ref=f7e2308]:
+                      - /url: /goods/1002400486?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2309]:
+                        - paragraph [ref=f7e2316]: +4천원쿠폰
+                        - button "담기" [ref=f7e2317]
+                        - generic [ref=f7e2322]:
+                          - heading "[다이슨] 슈퍼소닉 트래블 헤어드라이어 (세라믹 핑크) (단품)" [level=4] [ref=f7e2324]
+                          - generic [ref=f7e2325]:
+                            - text: 399,000원
+                            - generic [ref=f7e2326]:
+                              - generic [ref=f7e2327]: 6%
+                              - generic [ref=f7e2328]: 375,000원
+                  - article [ref=f7e2331] [cursor=pointer]:
+                    - link "최대혜택가 483,125원~ 5+12% 쿠폰 담기 [신일] (48만원대) 팬히터 1200 화이트 등유 이동식난로 SFH-1200MG (SFH-1200MG) 799,000원 31% 549,005원" [ref=f7e2332]:
+                      - /url: /goods/1001589194?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2333]:
+                        - generic [ref=f7e2338]:
+                          - generic [ref=f7e2339]: 최대혜택가 483,125원~
+                          - paragraph [ref=f7e2342]: 5+12% 쿠폰
+                        - button "담기" [ref=f7e2343]
+                        - generic [ref=f7e2348]:
+                          - heading "[신일] (48만원대) 팬히터 1200 화이트 등유 이동식난로 SFH-1200MG (SFH-1200MG)" [level=4] [ref=f7e2350]
+                          - generic [ref=f7e2351]:
+                            - text: 799,000원
+                            - generic [ref=f7e2352]:
+                              - generic [ref=f7e2353]: 31%
+                              - generic [ref=f7e2354]: 549,005원
+                  - article [ref=f7e2357] [cursor=pointer]:
+                    - link "최대혜택가 391,666원~ 5+12% 쿠폰 담기 [신일] (39만원대) 팬히터 900 블랙 등유 이동식 난로 SFH-TH900H (SFH-TH900H) 650,000원 31% 445,075원 12" [ref=f7e2358]:
+                      - /url: /goods/1001589200?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2359]:
+                        - generic [ref=f7e2364]:
+                          - generic [ref=f7e2365]: 최대혜택가 391,666원~
+                          - paragraph [ref=f7e2368]: 5+12% 쿠폰
+                        - button "담기" [ref=f7e2369]
+                        - generic [ref=f7e2374]:
+                          - heading "[신일] (39만원대) 팬히터 900 블랙 등유 이동식 난로 SFH-TH900H (SFH-TH900H)" [level=4] [ref=f7e2376]
+                          - generic [ref=f7e2377]:
+                            - text: 650,000원
+                            - generic [ref=f7e2378]:
+                              - generic [ref=f7e2379]: 31%
+                              - generic [ref=f7e2380]: 445,075원
+                          - generic [ref=f7e2381]: "12"
+                  - article [ref=f7e2391] [cursor=pointer]:
+                    - link "20+20%쿠폰 담기 [드리울] 모달 패드일체형 올인원 누빔 매트리스커버 24종(택1) 145,000원 74% 36,720원~ 329" [ref=f7e2392]:
+                      - /url: /goods/1001324284?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2393]:
+                        - paragraph [ref=f7e2400]: 20+20%쿠폰
+                        - button "담기" [ref=f7e2401]
+                        - generic [ref=f7e2406]:
+                          - heading "[드리울] 모달 패드일체형 올인원 누빔 매트리스커버 24종(택1)" [level=4] [ref=f7e2408]
+                          - generic [ref=f7e2409]:
+                            - text: 145,000원
+                            - generic [ref=f7e2410]:
+                              - generic [ref=f7e2411]: 74%
+                              - generic [ref=f7e2412]: 36,720원~
+                          - generic [ref=f7e2413]: "329"
+                  - article [ref=f7e2423] [cursor=pointer]:
+                    - link "+10%쿠폰 담기 [더 조선호텔] 헤리 양모 침구 14종 (택1) 45,000원 14% 38,475원~" [ref=f7e2424]:
+                      - /url: /goods/1002502841?collectionCode=10livingfair-306001
+                      - generic [ref=f7e2425]:
+                        - paragraph [ref=f7e2432]: +10%쿠폰
+                        - button "담기" [ref=f7e2433]
+                        - generic [ref=f7e2438]:
+                          - heading "[더 조선호텔] 헤리 양모 침구 14종 (택1)" [level=4] [ref=f7e2440]
+                          - generic [ref=f7e2441]:
+                            - text: 45,000원
+                            - generic [ref=f7e2442]:
+                              - generic [ref=f7e2443]: 14%
+                              - generic [ref=f7e2444]: 38,475원~
+                  - link [ref=f7e2446] [cursor=pointer]:
+                    - /url: /collections/10livingfair-306001
+                    - paragraph [ref=f7e2451]: 전체보기
+                - button [ref=f7e2453] [cursor=pointer]
+            - generic [ref=f7e2457]:
+              - generic [ref=f7e2458] [cursor=pointer]:
+                - link [ref=f7e2459]:
+                  - /url: /collections/beauty-daily-market
+                  - heading "🎀지금 인기 있는, 뷰티 베스트템" [level=2] [ref=f7e2460]
+                - paragraph [ref=f7e2465]: 많은 고객들에게 선택받은 인기 아이템을 소개합니다!
+              - generic [ref=f7e2466]:
+                - generic [ref=f7e2468]:
+                  - article [ref=f7e2471] [cursor=pointer]:
+                    - link "담기 [라로슈포제] 시카플라스트 밤 B5+ 40/100ml 2종 (택1) 41,000원 5% 38,950원 999+" [ref=f7e2472]:
+                      - /url: /goods/1000050764?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2473]:
+                        - button "담기" [ref=f7e2479]
+                        - generic [ref=f7e2484]:
+                          - heading "[라로슈포제] 시카플라스트 밤 B5+ 40/100ml 2종 (택1)" [level=4] [ref=f7e2486]
+                          - generic [ref=f7e2487]:
+                            - text: 41,000원
+                            - generic [ref=f7e2488]:
+                              - generic [ref=f7e2489]: 5%
+                              - generic [ref=f7e2490]: 38,950원
+                          - generic [ref=f7e2491]: 999+
+                  - article [ref=f7e2501] [cursor=pointer]:
+                    - link "담기 [바세린] (NEW) 바디밤 젤리 스틱 15g/40g 4종, 택1 5,900원 10% 5,310원~ 347" [ref=f7e2502]:
+                      - /url: /goods/1002476101?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2503]:
+                        - button "담기" [ref=f7e2509]
+                        - generic [ref=f7e2514]:
+                          - heading "[바세린] (NEW) 바디밤 젤리 스틱 15g/40g 4종, 택1" [level=4] [ref=f7e2516]
+                          - generic [ref=f7e2517]:
+                            - text: 5,900원
+                            - generic [ref=f7e2518]:
+                              - generic [ref=f7e2519]: 10%
+                              - generic [ref=f7e2520]: 5,310원~
+                          - generic [ref=f7e2521]: "347"
+                  - article [ref=f7e2531] [cursor=pointer]:
+                    - link "멤버스특가 담기 [루치펠로] 코랄리프 양면미세모 칫솔 12개입 34,800원 49% 17,500원~ 999+" [ref=f7e2532]:
+                      - /url: /goods/1000217301?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2533]:
+                        - paragraph [ref=f7e2540]: 멤버스특가
+                        - button "담기" [ref=f7e2541]
+                        - generic [ref=f7e2546]:
+                          - heading "[루치펠로] 코랄리프 양면미세모 칫솔 12개입" [level=4] [ref=f7e2548]
+                          - generic [ref=f7e2549]:
+                            - text: 34,800원
+                            - generic [ref=f7e2550]:
+                              - generic [ref=f7e2551]: 49%
+                              - generic [ref=f7e2552]: 17,500원~
+                          - generic [ref=f7e2553]: 999+
+                  - article [ref=f7e2563] [cursor=pointer]:
+                    - link "담기 [에스트라] 아토베리어365 크림80ml 2개 세트 (+크림 30ml + 로션 30ml + 리제덤 세럼 7ml) 66,000원 20% 52,800원 999+ Kurly Only" [ref=f7e2564]:
+                      - /url: /goods/1001053095?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2565]:
+                        - button "담기" [ref=f7e2571]
+                        - generic [ref=f7e2576]:
+                          - heading "[에스트라] 아토베리어365 크림80ml 2개 세트 (+크림 30ml + 로션 30ml + 리제덤 세럼 7ml)" [level=4] [ref=f7e2578]
+                          - generic [ref=f7e2579]:
+                            - text: 66,000원
+                            - generic [ref=f7e2580]:
+                              - generic [ref=f7e2581]: 20%
+                              - generic [ref=f7e2582]: 52,800원
+                          - generic [ref=f7e2583]: 999+
+                          - generic [ref=f7e2591]: Kurly Only
+                  - article [ref=f7e2595] [cursor=pointer]:
+                    - link "담기 [헤드스파7] 비오틴 모근강화 샴트리 샴푸 740g (두피강화) 35,000원 57% 14,900원 9,999+" [ref=f7e2596]:
+                      - /url: /goods/1001084488?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2597]:
+                        - button "담기" [ref=f7e2603]
+                        - generic [ref=f7e2608]:
+                          - heading "[헤드스파7] 비오틴 모근강화 샴트리 샴푸 740g (두피강화)" [level=4] [ref=f7e2610]
+                          - generic [ref=f7e2611]:
+                            - text: 35,000원
+                            - generic [ref=f7e2612]:
+                              - generic [ref=f7e2613]: 57%
+                              - generic [ref=f7e2614]: 14,900원
+                          - generic [ref=f7e2615]: 9,999+
+                  - article [ref=f7e2625] [cursor=pointer]:
+                    - link "담기 [모로칸오일] 헤어 트리트먼트 100ml (펌핑기 포함) 67,000원 10% 60,300원 999+" [ref=f7e2626]:
+                      - /url: /goods/1000078028?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2627]:
+                        - button "담기" [ref=f7e2633]
+                        - generic [ref=f7e2638]:
+                          - heading "[모로칸오일] 헤어 트리트먼트 100ml (펌핑기 포함)" [level=4] [ref=f7e2640]
+                          - generic [ref=f7e2641]:
+                            - text: 67,000원
+                            - generic [ref=f7e2642]:
+                              - generic [ref=f7e2643]: 10%
+                              - generic [ref=f7e2644]: 60,300원
+                          - generic [ref=f7e2645]: 999+
+                  - article [ref=f7e2655] [cursor=pointer]:
+                    - link "12% 쿠폰 담기 [일리윤] 세라마이드 아토 로션 914ml 기획세트 (564+350ml) (레드이치 케어 크림 68mL 증정) 44,100원 41% 25,696원 999+ Kurly Only" [ref=f7e2656]:
+                      - /url: /goods/1000310612?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2657]:
+                        - paragraph [ref=f7e2664]: 12% 쿠폰
+                        - button "담기" [ref=f7e2665]
+                        - generic [ref=f7e2670]:
+                          - heading "[일리윤] 세라마이드 아토 로션 914ml 기획세트 (564+350ml) (레드이치 케어 크림 68mL 증정)" [level=4] [ref=f7e2672]
+                          - generic [ref=f7e2673]:
+                            - text: 44,100원
+                            - generic [ref=f7e2674]:
+                              - generic [ref=f7e2675]: 41%
+                              - generic [ref=f7e2676]: 25,696원
+                          - generic [ref=f7e2677]: 999+
+                          - generic [ref=f7e2685]: Kurly Only
+                  - article [ref=f7e2689] [cursor=pointer]:
+                    - link "멤버스특가 담기 [세타필] 모이스춰라이징 저자극 고보습 로션 2종, 택1 21,500원 53% 9,900원~ 999+" [ref=f7e2690]:
+                      - /url: /goods/1000329339?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2691]:
+                        - paragraph [ref=f7e2698]: 멤버스특가
+                        - button "담기" [ref=f7e2699]
+                        - generic [ref=f7e2704]:
+                          - heading "[세타필] 모이스춰라이징 저자극 고보습 로션 2종, 택1" [level=4] [ref=f7e2706]
+                          - generic [ref=f7e2707]:
+                            - text: 21,500원
+                            - generic [ref=f7e2708]:
+                              - generic [ref=f7e2709]: 53%
+                              - generic [ref=f7e2710]: 9,900원~
+                          - generic [ref=f7e2711]: 999+
+                  - article [ref=f7e2721] [cursor=pointer]:
+                    - link "담기 [끌레드뽀 보떼] 코렉팅 크림 베일 N 37mL 92,000원 10% 82,800원 297" [ref=f7e2722]:
+                      - /url: /goods/1000393745?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2723]:
+                        - button "담기" [ref=f7e2729]
+                        - generic [ref=f7e2734]:
+                          - heading "[끌레드뽀 보떼] 코렉팅 크림 베일 N 37mL" [level=4] [ref=f7e2736]
+                          - generic [ref=f7e2737]:
+                            - text: 92,000원
+                            - generic [ref=f7e2738]:
+                              - generic [ref=f7e2739]: 10%
+                              - generic [ref=f7e2740]: 82,800원
+                          - generic [ref=f7e2741]: "297"
+                  - article [ref=f7e2751] [cursor=pointer]:
+                    - link "멤버스특가 담기 [센소다인] 시린이 예방&완화를 위한 치약 6종 (택1) 6,500원 34% 4,280원~ 9,999+" [ref=f7e2752]:
+                      - /url: /goods/1001360284?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2753]:
+                        - paragraph [ref=f7e2760]: 멤버스특가
+                        - button "담기" [ref=f7e2761]
+                        - generic [ref=f7e2766]:
+                          - heading "[센소다인] 시린이 예방&완화를 위한 치약 6종 (택1)" [level=4] [ref=f7e2768]
+                          - generic [ref=f7e2769]:
+                            - text: 6,500원
+                            - generic [ref=f7e2770]:
+                              - generic [ref=f7e2771]: 34%
+                              - generic [ref=f7e2772]: 4,280원~
+                          - generic [ref=f7e2773]: 9,999+
+                  - article [ref=f7e2783] [cursor=pointer]:
+                    - link "담기 [켄트] 클래식/콤팩트/탄 초극세모 칫솔 4개입 세트 3종 (택1) 17,200원 25% 12,800원 9,999+ Kurly Only" [ref=f7e2784]:
+                      - /url: /goods/1000199398?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2785]:
+                        - button "담기" [ref=f7e2791]
+                        - generic [ref=f7e2796]:
+                          - heading "[켄트] 클래식/콤팩트/탄 초극세모 칫솔 4개입 세트 3종 (택1)" [level=4] [ref=f7e2798]
+                          - generic [ref=f7e2799]:
+                            - text: 17,200원
+                            - generic [ref=f7e2800]:
+                              - generic [ref=f7e2801]: 25%
+                              - generic [ref=f7e2802]: 12,800원
+                          - generic [ref=f7e2803]: 9,999+
+                          - generic [ref=f7e2811]: Kurly Only
+                  - article [ref=f7e2815] [cursor=pointer]:
+                    - link "무료배송 담기 [온더바디] 발을씻자 코튼풋샴푸/46cm 바디워시/풋필링팩 14종 (택1) 9,900원 39% 5,950원~ 9,999+" [ref=f7e2816]:
+                      - /url: /goods/5074653?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2817]:
+                        - paragraph [ref=f7e2824]: 무료배송
+                        - button "담기" [ref=f7e2825]
+                        - generic [ref=f7e2830]:
+                          - heading "[온더바디] 발을씻자 코튼풋샴푸/46cm 바디워시/풋필링팩 14종 (택1)" [level=4] [ref=f7e2832]
+                          - generic [ref=f7e2833]:
+                            - text: 9,900원
+                            - generic [ref=f7e2834]:
+                              - generic [ref=f7e2835]: 39%
+                              - generic [ref=f7e2836]: 5,950원~
+                          - generic [ref=f7e2837]: 9,999+
+                  - article [ref=f7e2847] [cursor=pointer]:
+                    - link "담기 [라부르켓] BEST 립 밤 14g 3종 (택1) 29,000원 10% 26,100원 999+" [ref=f7e2848]:
+                      - /url: /goods/1000871659?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2849]:
+                        - button "담기" [ref=f7e2855]
+                        - generic [ref=f7e2860]:
+                          - heading "[라부르켓] BEST 립 밤 14g 3종 (택1)" [level=4] [ref=f7e2862]
+                          - generic [ref=f7e2863]:
+                            - text: 29,000원
+                            - generic [ref=f7e2864]:
+                              - generic [ref=f7e2865]: 10%
+                              - generic [ref=f7e2866]: 26,100원
+                          - generic [ref=f7e2867]: 999+
+                  - article [ref=f7e2877] [cursor=pointer]:
+                    - link "담기 [헤라] New 블랙 쿠션 파운데이션 (+리필 포함) 7종 (택1) (본품 15g, 리필 15g) 74,000원 10% 66,600원 999+" [ref=f7e2878]:
+                      - /url: /goods/1000469909?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2879]:
+                        - button "담기" [ref=f7e2885]
+                        - generic [ref=f7e2890]:
+                          - heading "[헤라] New 블랙 쿠션 파운데이션 (+리필 포함) 7종 (택1) (본품 15g, 리필 15g)" [level=4] [ref=f7e2892]
+                          - generic [ref=f7e2893]:
+                            - text: 74,000원
+                            - generic [ref=f7e2894]:
+                              - generic [ref=f7e2895]: 10%
+                              - generic [ref=f7e2896]: 66,600원
+                          - generic [ref=f7e2897]: 999+
+                  - article [ref=f7e2907] [cursor=pointer]:
+                    - link "담기 [도브] 뷰티바 90g 4개입 5종 (택1, NEW 옵션 추가) 8,700원 36% 5,500원 9,999+" [ref=f7e2908]:
+                      - /url: /goods/5063595?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2909]:
+                        - button "담기" [ref=f7e2915]
+                        - generic [ref=f7e2920]:
+                          - heading "[도브] 뷰티바 90g 4개입 5종 (택1, NEW 옵션 추가)" [level=4] [ref=f7e2922]
+                          - generic [ref=f7e2923]:
+                            - text: 8,700원
+                            - generic [ref=f7e2924]:
+                              - generic [ref=f7e2925]: 36%
+                              - generic [ref=f7e2926]: 5,500원
+                          - generic [ref=f7e2927]: 9,999+
+                  - article [ref=f7e2937] [cursor=pointer]:
+                    - link "담기 [도브] 오리지널 바디워시 1000g 5종 (택1) 13,900원 35% 8,900원 999+" [ref=f7e2938]:
+                      - /url: /goods/1000969919?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2939]:
+                        - button "담기" [ref=f7e2945]
+                        - generic [ref=f7e2950]:
+                          - heading "[도브] 오리지널 바디워시 1000g 5종 (택1)" [level=4] [ref=f7e2952]
+                          - generic [ref=f7e2953]:
+                            - text: 13,900원
+                            - generic [ref=f7e2954]:
+                              - generic [ref=f7e2955]: 35%
+                              - generic [ref=f7e2956]: 8,900원
+                          - generic [ref=f7e2957]: 999+
+                  - article [ref=f7e2967] [cursor=pointer]:
+                    - link "멤버스특가 담기 [셀리맥스] 지우개 어성초 바하 필링 패드 60매 17,000원 47% 9,000원~ 999+" [ref=f7e2968]:
+                      - /url: /goods/5069678?collectionCode=beauty-daily-market
+                      - generic [ref=f7e2969]:
+                        - paragraph [ref=f7e2976]: 멤버스특가
+                        - button "담기" [ref=f7e2977]
+                        - generic [ref=f7e2982]:
+                          - heading "[셀리맥스] 지우개 어성초 바하 필링 패드 60매" [level=4] [ref=f7e2984]
+                          - generic [ref=f7e2985]:
+                            - text: 17,000원
+                            - generic [ref=f7e2986]:
+                              - generic [ref=f7e2987]: 47%
+                              - generic [ref=f7e2988]: 9,000원~
+                          - generic [ref=f7e2989]: 999+
+                  - article [ref=f7e2999] [cursor=pointer]:
+                    - link "증정+15%쿠폰 담기 [크리니크] 쏙보습크림 (핑크수분크림) 75ml (+50ml 크림 증정) 64,000원 15% 54,400원 999+" [ref=f7e3000]:
+                      - /url: /goods/1000073628?collectionCode=beauty-daily-market
+                      - generic [ref=f7e3001]:
+                        - paragraph [ref=f7e3008]: 증정+15%쿠폰
+                        - button "담기" [ref=f7e3009]
+                        - generic [ref=f7e3014]:
+                          - heading "[크리니크] 쏙보습크림 (핑크수분크림) 75ml (+50ml 크림 증정)" [level=4] [ref=f7e3016]
+                          - generic [ref=f7e3017]:
+                            - text: 64,000원
+                            - generic [ref=f7e3018]:
+                              - generic [ref=f7e3019]: 15%
+                              - generic [ref=f7e3020]: 54,400원
+                          - generic [ref=f7e3021]: 999+
+                  - article [ref=f7e3031] [cursor=pointer]:
+                    - link "담기 [말콤] 퍼퓸 모이스트필 바디워시 1000mL 2종 (택1) 32,000원 59% 12,900원 999+ Kurly Only" [ref=f7e3032]:
+                      - /url: /goods/1001471843?collectionCode=beauty-daily-market
+                      - generic [ref=f7e3033]:
+                        - button "담기" [ref=f7e3039]
+                        - generic [ref=f7e3044]:
+                          - heading "[말콤] 퍼퓸 모이스트필 바디워시 1000mL 2종 (택1)" [level=4] [ref=f7e3046]
+                          - generic [ref=f7e3047]:
+                            - text: 32,000원
+                            - generic [ref=f7e3048]:
+                              - generic [ref=f7e3049]: 59%
+                              - generic [ref=f7e3050]: 12,900원
+                          - generic [ref=f7e3051]: 999+
+                          - generic [ref=f7e3059]: Kurly Only
+                  - article [ref=f7e3063] [cursor=pointer]:
+                    - link "담기 [센카] 퍼펙트 휩 페이셜 클렌징 워시 120g+120g (총 2개입) 17,600원 21% 13,900원 999+" [ref=f7e3064]:
+                      - /url: /goods/1000324493?collectionCode=beauty-daily-market
+                      - generic [ref=f7e3065]:
+                        - button "담기" [ref=f7e3071]
+                        - generic [ref=f7e3076]:
+                          - heading "[센카] 퍼펙트 휩 페이셜 클렌징 워시 120g+120g (총 2개입)" [level=4] [ref=f7e3078]
+                          - generic [ref=f7e3079]:
+                            - text: 17,600원
+                            - generic [ref=f7e3080]:
+                              - generic [ref=f7e3081]: 21%
+                              - generic [ref=f7e3082]: 13,900원
+                          - generic [ref=f7e3083]: 999+
+                  - link [ref=f7e3092] [cursor=pointer]:
+                    - /url: /collections/beauty-daily-market
+                    - paragraph [ref=f7e3097]: 전체보기
+                - button [ref=f7e3099] [cursor=pointer]
+      - button "맨 위로 이동" [ref=f7e3104] [cursor=pointer]
+      - generic [ref=f7e3107]:
+        - link [ref=f7e3109] [cursor=pointer]:
+          - /url: /user-guide/delivery
+          - img "샛별, 하루 배송 안내" [ref=f7e3110]
+        - generic [ref=f7e3111]:
+          - link "컬리 고객 제도" [ref=f7e3112] [cursor=pointer]:
+            - /url: /events/member/vip
+          - link "컬리 큐레이터" [ref=f7e3114] [cursor=pointer]:
+            - /url: https://lounge.kurly.com/curator-program
+          - link "레시피" [ref=f7e3116] [cursor=pointer]:
+            - /url: https://www.kurly.com/recipe
+    - generic [ref=f7e3118]:
+      - generic [ref=f7e3119]:
+        - generic [ref=f7e3120]:
+          - generic [ref=f7e3121]:
+            - paragraph [ref=f7e3122]: 고객행복센터
+            - strong [ref=f7e3123]: 1644-1107월~토요일 오전 7시 - 오후 6시
+            - generic [ref=f7e3124]:
+              - generic [ref=f7e3125]:
+                - button "카카오톡 문의" [ref=f7e3126] [cursor=pointer]
+                - generic [ref=f7e3127]: 월~토요일오전 7시 - 오후 6시일/공휴일오전 7시 - 오후 1시
+              - generic [ref=f7e3130]:
+                - button "1:1 문의" [ref=f7e3131] [cursor=pointer]
+                - generic [ref=f7e3132]: 365일고객센터 운영시간에 순차적으로 답변드리겠습니다.
+              - generic [ref=f7e3133]:
+                - link "대량주문 문의" [ref=f7e3134] [cursor=pointer]:
+                  - /url: https://docs.google.com/forms/d/e/1FAIpQLScWcjRuN6eWJK-G8x3NwBfE8IyKZIOq7jhD3fUXuKSWwPqzJw/viewform
+                - generic [ref=f7e3135]: 월~금요일오전 9시 - 오후 6시점심시간낮 12시 - 오후 1시
+            - generic [ref=f7e3138]:
+              - text: "비회원 문의 :"
+              - link "help@kurlycorp.com" [ref=f7e3139] [cursor=pointer]:
+                - /url: mailto:help@kurlycorp.com
+          - generic [ref=f7e3140]:
+            - list [ref=f7e3141]:
+              - listitem [ref=f7e3142]:
+                - link "회사소개" [ref=f7e3143] [cursor=pointer]:
+                  - /url: https://newsroom.kurlycorp.com/
+              - listitem [ref=f7e3144]:
+                - link "컬리소개영상" [ref=f7e3145] [cursor=pointer]:
+                  - /url: https://www.youtube.com/embed/WEep7BcboMQ?rel=0&showinfo=0&wmode=opaque&enablejsapi=1
+              - listitem [ref=f7e3146]:
+                - link "투자정보" [ref=f7e3147] [cursor=pointer]:
+                  - /url: https://newsroom.kurlycorp.com/ir/%ec%9e%ac%eb%ac%b4%ec%a0%95%eb%b3%b4/
+              - listitem [ref=f7e3148]:
+                - link "인재채용" [ref=f7e3149] [cursor=pointer]:
+                  - /url: https://kurly.career.greetinghr.com
+              - listitem [ref=f7e3150]:
+                - link "이용약관" [ref=f7e3151] [cursor=pointer]:
+                  - /url: /user-terms/agreement
+              - listitem [ref=f7e3152]:
+                - link "개인정보처리방침" [ref=f7e3153] [cursor=pointer]:
+                  - /url: https://privacy.kurly.com/kurly/privacypolicy
+              - listitem [ref=f7e3154]:
+                - link "이용안내" [ref=f7e3155] [cursor=pointer]:
+                  - /url: /user-guide
+              - listitem [ref=f7e3156]:
+                - link "입점신청" [ref=f7e3157] [cursor=pointer]:
+                  - /url: https://docs.google.com/forms/d/e/1FAIpQLScKI_Kd1lQAp68r-SIhiOWj0J43C99IvNbgFeT7-X9YLIqteA/viewform?usp=dialog
+            - generic [ref=f7e3158]:
+              - text: "법인명 (상호) : 주식회사 컬리"
+              - generic [ref=f7e3159]: "|"
+              - text: "사업자등록번호 : 261-81-23567"
+              - link "사업자정보 확인" [ref=f7e3160] [cursor=pointer]:
+                - /url: https://www.ftc.go.kr/bizCommPop.do?wrkr_no=2618123567&apv_perm_no=
+              - text: "통신판매업 : 제 2018-서울강남-01646 호주소 : 서울특별시 강남구 테헤란로 133, 18층(역삼동)"
+              - generic [ref=f7e3161]: "|"
+              - text: "대표이사 : 김슬아채용문의 :"
+              - link "recruit@kurlycorp.com" [ref=f7e3162] [cursor=pointer]:
+                - /url: mailto:recruit@kurlycorp.com
+              - text: "팩스: 070 - 7500 - 6098"
+            - list [ref=f7e3163]:
+              - listitem [ref=f7e3164]:
+                - link [ref=f7e3165] [cursor=pointer]:
+                  - /url: https://instagram.com/marketkurly
+                  - img "컬리 인스타그램 바로가기" [ref=f7e3166]
+              - listitem [ref=f7e3167]:
+                - link [ref=f7e3168] [cursor=pointer]:
+                  - /url: https://www.facebook.com/marketkurly
+                  - img "컬리 페이스북 바로가기" [ref=f7e3169]
+              - listitem [ref=f7e3170]:
+                - link [ref=f7e3171] [cursor=pointer]:
+                  - /url: https://blog.naver.com/marketkurly
+                  - img "컬리 네이버블로그 바로가기" [ref=f7e3172]
+              - listitem [ref=f7e3173]:
+                - link [ref=f7e3174] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCfpdjL5pl-1qKT7Xp4UQzQg
+                  - img "컬리 유튜브 바로가기" [ref=f7e3175]
+        - generic [ref=f7e3176]:
+          - button [ref=f7e3177] [cursor=pointer]:
+            - img "isms 로고" [ref=f7e3178]
+            - paragraph [ref=f7e3179]: "[인증범위] 컬리 쇼핑몰 서비스 개발·운영(심사받지 않은 물리적 인프라 제외)[유효기간] 2025.01.15 ~ 2028.01.14"
+          - button [ref=f7e3180] [cursor=pointer]:
+            - img "우리은행 로고" [ref=f7e3181]
+            - paragraph [ref=f7e3182]: 고객님이 현금으로 결제한 금액에 대해 우리은행과채무지급보증 계약을 체결하여 안전거래를 보장하고있습니다.
+      - generic [ref=f7e3183]:
+        - text: 컬리에서 판매되는 상품 중에는 컬리에 입점한 개별 판매자가 판매하는 마켓플레이스(오픈마켓) 상품이 포함되어 있습니다.마켓플레이스(오픈마켓) 상품의 경우 컬리는 통신판매중개자로서 통신판매의 당사자가 아닙니다. 컬리는 해당 상품의 주문, 품질, 교환/환불 등 의무와 책임을 부담하지 않습니다.
+        - emphasis [ref=f7e3184]: © KURLY CORP. ALL RIGHTS RESERVED
+  - alert [ref=f7e3185]
