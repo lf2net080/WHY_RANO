@@ -1,0 +1,218 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: main-content
+    - generic [ref=e4]:
+      - navigation "Nav bar" [ref=e5]:
+        - link "Fonts" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [aria-hidden] [ref=e9]: font_download
+        - link "Noto" [ref=e11] [cursor=pointer]:
+          - /url: /noto
+          - img [aria-hidden] [ref=e14]: language
+        - link "Icons" [ref=e16] [cursor=pointer]:
+          - /url: /icons
+          - img [aria-hidden] [ref=e19]: interests
+        - link "Knowledge" [ref=e21] [cursor=pointer]:
+          - /url: /knowledge
+          - img [aria-hidden] [ref=e24]: school
+        - link "FAQ" [ref=e26] [cursor=pointer]:
+          - /url: /faq
+          - img [aria-hidden] [ref=e29]: help
+        - button "Switch to dark theme" [ref=e33] [cursor=pointer]:
+          - img [aria-hidden] [ref=e35]: dark_mode
+      - generic [ref=e38]:
+        - dialog "Left drawer" [ref=e40]:
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - button "Reset all filters" [disabled]:
+                - generic:
+                  - generic:
+                    - generic [aria-hidden]:
+                      - img [aria-hidden]: refresh
+                    - generic: Reset all
+              - button "Close filters drawer" [ref=e45] [cursor=pointer]:
+                - img [aria-hidden] [ref=e47]: close
+            - heading "Customize" [level=2] [ref=e51]:
+              - img [aria-hidden] [ref=e53]: tune
+              - text: Customize
+            - generic [ref=e54]:
+              - generic [ref=e56]:
+                - generic [ref=e57]:
+                  - generic [ref=e58]: Fill
+                  - button "More information about the Fill axis" [ref=e59] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e61]: info
+                - switch "Fill" [ref=e66] [cursor=pointer]
+              - generic [ref=e77]:
+                - generic [ref=e79]:
+                  - generic [ref=e80]: Weight
+                  - button "More information about the Weight axis" [ref=e81] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e83]: info
+                - generic [ref=e86] [cursor=pointer]:
+                  - slider "Weight" [ref=e87]: "400"
+                  - generic: "400"
+                - generic [ref=e88]:
+                  - generic [ref=e89]: "100"
+                  - generic [ref=e90]: "700"
+              - generic [ref=e91]:
+                - generic [ref=e93]:
+                  - generic [ref=e94]: Grade
+                  - button "More information about the Grade axis" [ref=e95] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e97]: info
+                - generic [ref=e100] [cursor=pointer]:
+                  - slider "Grade" [ref=e101]: "1"
+                  - generic: "0"
+                - generic [ref=e102]:
+                  - generic [ref=e103]: "-25 (low)"
+                  - generic [ref=e104]: 200 (high emphasis)
+              - generic [ref=e105]:
+                - generic [ref=e107]:
+                  - generic [ref=e108]: Optical Size
+                  - button "More information about the Optical Size axis" [ref=e109] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e111]: info
+                - generic [ref=e114] [cursor=pointer]:
+                  - slider "Optical Size" [ref=e115]: "1"
+                  - generic: "24"
+                - generic [ref=e116]:
+                  - generic [ref=e117]: 20px
+                  - generic [ref=e118]: 48px
+            - separator [ref=e119]
+            - heading "Filter" [level=2] [ref=e121]
+            - generic [ref=e123]:
+              - button [expanded] [ref=e124] [cursor=pointer]:
+                - generic [ref=e126]:
+                  - img [aria-hidden] [ref=e128]: apparel
+                  - text: Style
+              - region "Style" [ref=e133]:
+                - generic [ref=e134]:
+                  - combobox "Select an icon set" [ref=e140] [cursor=pointer]:
+                    - generic [ref=e141]: Material Symbols (new)
+                  - combobox "Select an icon style" [ref=e153] [cursor=pointer]:
+                    - generic [ref=e154]: Outlined
+        - generic [ref=e162]:
+          - banner [ref=e165]:
+            - generic [ref=e166]:
+              - link "Google Fonts" [ref=e168] [cursor=pointer]:
+                - /url: https://fonts.google.com/?icon.query=location_on&icon.size=24&icon.color=%23333333
+              - generic [ref=e180]:
+                - generic [ref=e181]:
+                  - generic [ref=e186]:
+                    - img [aria-hidden] [ref=e189]: search
+                    - combobox "Search icons" [ref=e191]: location_on
+                    - button "Clear search" [ref=e193] [cursor=pointer]:
+                      - img [aria-hidden] [ref=e195]: close
+                  - separator [ref=e198]
+                  - generic [ref=e204] [cursor=pointer]:
+                    - generic [ref=e205]: Sort by
+                    - combobox "Select a sort order" [ref=e206]:
+                      - generic [ref=e207]: Most popular
+                - generic [ref=e216]:
+                  - button "View selected families" [disabled]:
+                    - generic [aria-hidden]:
+                      - img [aria-hidden]: shopping_bag
+            - button "Close Filters panel" [expanded] [ref=e219]:
+              - generic [ref=e220]:
+                - img [aria-hidden] [ref=e222]: close
+                - text: Filters
+          - generic [ref=e226]:
+            - main [ref=e227]:
+              - generic [ref=e231]:
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - link "Material Design icon guidelines Learn about the latest best practices for icons" [ref=e237] [cursor=pointer]:
+                      - /url: https://m3.material.io/styles/icons/overview
+                      - generic [ref=e238]:
+                        - generic [ref=e239]:
+                          - generic [ref=e240]: Material Design icon guidelines
+                          - generic [ref=e241]: Learn about the latest best practices for icons
+                        - img [aria-hidden] [ref=e248]: material_design
+                    - link "Figma plugin Use the Material Symbols plugin on Figma" [ref=e250] [cursor=pointer]:
+                      - /url: https://www.figma.com/community/plugin/1088610476491668236/material-symbols
+                      - generic [ref=e252]:
+                        - generic [ref=e253]: Figma plugin
+                        - generic [ref=e254]: Use the Material Symbols plugin on Figma
+                    - link "GitHub repo This repository contains the binary font file served by Google Fonts" [ref=e265] [cursor=pointer]:
+                      - /url: https://github.com/google/material-design-icons
+                      - generic [ref=e266]:
+                        - generic [ref=e267]:
+                          - generic [ref=e268]: GitHub repo
+                          - generic [ref=e269]: This repository contains the binary font file served by Google Fonts
+                        - img [aria-hidden] [ref=e276]: arrow_outward
+                    - link "Apache license Material Symbols are available under the Apache License Version 2.0" [ref=e278] [cursor=pointer]:
+                      - /url: https://www.apache.org/licenses/LICENSE-2.0.html
+                      - generic [ref=e279]:
+                        - generic [ref=e280]:
+                          - generic [ref=e281]: Apache license
+                          - generic [ref=e282]: Material Symbols are available under the Apache License Version 2.0
+                        - img [aria-hidden] [ref=e289]: arrow_outward
+                    - link "Developer guide How to use Material Symbols in your projects" [ref=e291] [cursor=pointer]:
+                      - /url: https://developers.google.com/fonts/docs/material_symbols
+                      - generic [ref=e292]:
+                        - generic [ref=e293]:
+                          - generic [ref=e294]: Developer guide
+                          - generic [ref=e295]: How to use Material Symbols in your projects
+                        - img [aria-hidden] [ref=e302]: code
+                    - link "Download Material Symbols Get all Material Symbols in a single variable font file" [ref=e304] [cursor=pointer]:
+                      - /url: /download?family=Material Symbols Outlined|Material Symbols Rounded|Material Symbols Sharp
+                      - generic [ref=e305]:
+                        - generic [ref=e306]:
+                          - generic [ref=e307]: Download Material Symbols
+                          - generic [ref=e308]: Get all Material Symbols in a single variable font file
+                        - img [aria-hidden] [ref=e315]: download
+                  - button [aria-hidden] [ref=e316] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e319]: arrow_forward_ios
+                - generic:
+                  - heading "Find the icons for your project" [level=1] [ref=e322]
+                  - generic: Icons filtered
+            - contentinfo [ref=e325]:
+              - generic [ref=e326]:
+                - generic [ref=e327]:
+                  - generic "Google Fonts" [ref=e328]
+                  - generic [ref=e332]: Google Fonts makes it easy to bring personality and performance to your websites and products. Our robust catalog of open-source fonts and icons makes it easy to integrate expressive type and icons seamlessly — no matter where you are in the world.
+                - generic [ref=e335]:
+                  - list [ref=e336]:
+                    - listitem [ref=e337]:
+                      - link [ref=e339] [cursor=pointer]:
+                        - /url: /about
+                        - generic [ref=e355]:
+                          - paragraph [ref=e356]: About us
+                          - paragraph [ref=e357]: Making the web more beautiful, fast, and open through great typography & icons
+                    - listitem [ref=e358]:
+                      - link [ref=e360] [cursor=pointer]:
+                        - /url: https://github.com/google/fonts
+                        - generic [ref=e368]:
+                          - paragraph [ref=e369]: Fonts GitHub
+                          - paragraph [ref=e370]: This repository contains the binary font files served by Google Fonts
+                    - listitem [ref=e371]:
+                      - link [ref=e373] [cursor=pointer]:
+                        - /url: https://github.com/google/material-design-icons
+                        - generic [ref=e381]:
+                          - paragraph [ref=e382]: Icons GitHub
+                          - paragraph [ref=e383]: This repository contains the binary font files served by Google Icons
+                  - list [ref=e384]:
+                    - listitem [ref=e385]:
+                      - link [ref=e387] [cursor=pointer]:
+                        - /url: https://fonts.googleblog.com/
+                        - generic [ref=e393]:
+                          - paragraph [ref=e394]: Fonts blog
+                          - paragraph [ref=e395]: This blog has stories about how different fonts were designed for various languages and scripts
+                    - listitem [ref=e396]:
+                      - link [ref=e398] [cursor=pointer]:
+                        - /url: https://m3.material.io/styles/typography/overview
+                        - generic [ref=e406]:
+                          - paragraph [ref=e407]: Material Design
+                          - paragraph [ref=e408]: A cross-platform design system for creating high-quality digital experiences
+                    - listitem [ref=e409]:
+                      - link [ref=e411] [cursor=pointer]:
+                        - /url: https://design.google/tags/typography
+                        - generic [ref=e417]:
+                          - paragraph [ref=e418]: Google Design
+                          - paragraph [ref=e419]: Google Design highlights the breadth and craft of design and fonts from speculation, to work-in-progress, to finished product
+              - generic [ref=e432]:
+                - link "Privacy" [ref=e433] [cursor=pointer]:
+                  - /url: https://policies.google.com/privacy?hl=en
+                - link "Terms of service" [ref=e434] [cursor=pointer]:
+                  - /url: https://policies.google.com/terms?hl=en
+            - button "Leave feedback" [ref=e435] [cursor=pointer]:
+              - img [aria-hidden] [ref=e437]: feedback
+  - generic [ref=e442]: Material Symbols & Icons - Google Fonts

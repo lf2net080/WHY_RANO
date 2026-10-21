@@ -1,3 +1,4 @@
 {
-    "editor.fontSize": 13
+    "editor.fontSize": 13,
+    "terminal.integrated.scrollback": 10000
 }
