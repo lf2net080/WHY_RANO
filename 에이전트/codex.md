@@ -3,7 +3,6 @@ npm install -g @openai/codex
 
 
 [codex 버전]
-codex --version
 
 
 [codex update]
