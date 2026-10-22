@@ -63,7 +63,8 @@
 
 
 /* body: html자식 */
-body {font-family: 'Pretendard', sans-serif;
+body {
+font-family: 'Pretendard', sans-serif;
 }
 ul,li {
 margin: 0;
