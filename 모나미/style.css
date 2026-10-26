@@ -96,7 +96,7 @@ margin-right: auto;
 header {
 border-bottom: 1px solid #eaeaea;
 }
-/* 투명도 0.1 */
+/* 투명도 0 ~ 1 */
 .header-con {
 flex-direction: column;
 }
