@@ -1,0 +1,620 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: main-content
+    - generic [ref=e4]:
+      - navigation "Nav bar" [ref=e5]:
+        - link "Fonts" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [aria-hidden] [ref=e9]: font_download
+        - link "Noto" [ref=e11] [cursor=pointer]:
+          - /url: /noto
+          - img [aria-hidden] [ref=e14]: language
+        - link "Icons" [ref=e16] [cursor=pointer]:
+          - /url: /icons
+          - img [aria-hidden] [ref=e19]: interests
+        - link "Knowledge" [ref=e21] [cursor=pointer]:
+          - /url: /knowledge
+          - img [aria-hidden] [ref=e24]: school
+        - link "FAQ" [ref=e26] [cursor=pointer]:
+          - /url: /faq
+          - img [aria-hidden] [ref=e29]: help
+        - button "Switch to dark theme" [ref=e33] [cursor=pointer]:
+          - img [aria-hidden] [ref=e35]: dark_mode
+      - generic [ref=e38]:
+        - dialog "Left drawer" [ref=e40]:
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - button "Reset all filters" [disabled]:
+                - generic:
+                  - generic:
+                    - generic [aria-hidden]:
+                      - img [aria-hidden]: refresh
+                    - generic: Reset all
+              - button "Close filters drawer" [ref=e45] [cursor=pointer]:
+                - img [aria-hidden] [ref=e47]: close
+            - heading "Customize" [level=2] [ref=e51]:
+              - img [aria-hidden] [ref=e53]: tune
+              - text: Customize
+            - generic [ref=e54]:
+              - generic [ref=e56]:
+                - generic [ref=e57]:
+                  - generic [ref=e58]: Fill
+                  - button "More information about the Fill axis" [ref=e59] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e61]: info
+                - switch "Fill" [ref=e66] [cursor=pointer]
+              - generic [ref=e77]:
+                - generic [ref=e79]:
+                  - generic [ref=e80]: Weight
+                  - button "More information about the Weight axis" [ref=e81] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e83]: info
+                - generic [ref=e86] [cursor=pointer]:
+                  - slider "Weight" [ref=e87]: "400"
+                  - generic: "400"
+                - generic [ref=e88]:
+                  - generic [ref=e89]: "100"
+                  - generic [ref=e90]: "700"
+              - generic [ref=e91]:
+                - generic [ref=e93]:
+                  - generic [ref=e94]: Grade
+                  - button "More information about the Grade axis" [ref=e95] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e97]: info
+                - generic [ref=e100] [cursor=pointer]:
+                  - slider "Grade" [ref=e101]: "1"
+                  - generic: "0"
+                - generic [ref=e102]:
+                  - generic [ref=e103]: "-25 (low)"
+                  - generic [ref=e104]: 200 (high emphasis)
+              - generic [ref=e105]:
+                - generic [ref=e107]:
+                  - generic [ref=e108]: Optical Size
+                  - button "More information about the Optical Size axis" [ref=e109] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e111]: info
+                - generic [ref=e114] [cursor=pointer]:
+                  - slider "Optical Size" [ref=e115]: "1"
+                  - generic: "24"
+                - generic [ref=e116]:
+                  - generic [ref=e117]: 20px
+                  - generic [ref=e118]: 48px
+            - separator [ref=e119]
+            - heading "Filter" [level=2] [ref=e121]
+            - generic [ref=e123]:
+              - button [expanded] [ref=e124] [cursor=pointer]:
+                - generic [ref=e126]:
+                  - img [aria-hidden] [ref=e128]: apparel
+                  - text: Style
+              - region "Style" [ref=e133]:
+                - generic [ref=e134]:
+                  - combobox "Select an icon set" [ref=e140] [cursor=pointer]:
+                    - generic [ref=e141]: Material Symbols (new)
+                  - combobox "Select an icon style" [ref=e153] [cursor=pointer]:
+                    - generic [ref=e154]: Outlined
+            - generic [ref=e444]:
+              - button [expanded] [ref=e445] [cursor=pointer]:
+                - generic [ref=e447]:
+                  - img [aria-hidden] [ref=e449]: folder
+                  - text: Category
+              - region "Category" [ref=e454]:
+                - listbox "Filter content by tags" [ref=e457]:
+                  - option "Filter by Actions" [ref=e458] [cursor=pointer]:
+                    - generic [ref=e459]: Actions
+                  - option "Filter by Activities" [ref=e461] [cursor=pointer]:
+                    - generic [ref=e462]: Activities
+                  - option "Filter by Android" [ref=e464] [cursor=pointer]:
+                    - generic [ref=e465]: Android
+                  - option "Filter by Audio & Video" [ref=e467] [cursor=pointer]:
+                    - generic [ref=e468]: Audio & Video
+                  - option "Filter by Business" [ref=e470] [cursor=pointer]:
+                    - generic [ref=e471]: Business
+                  - option "Filter by Communicate" [ref=e473] [cursor=pointer]:
+                    - generic [ref=e474]: Communicate
+                  - option "Filter by Hardware" [ref=e476] [cursor=pointer]:
+                    - generic [ref=e477]: Hardware
+                  - option "Filter by Home" [ref=e479] [cursor=pointer]:
+                    - generic [ref=e480]: Home
+                  - option "Filter by Household" [ref=e482] [cursor=pointer]:
+                    - generic [ref=e483]: Household
+                  - option "Filter by Images" [ref=e485] [cursor=pointer]:
+                    - generic [ref=e486]: Images
+                  - option "Filter by Maps" [ref=e488] [cursor=pointer]:
+                    - generic [ref=e489]: Maps
+                  - option "Filter by Privacy" [ref=e491] [cursor=pointer]:
+                    - generic [ref=e492]: Privacy
+                  - option "Filter by Social" [ref=e494] [cursor=pointer]:
+                    - generic [ref=e495]: Social
+                  - option "Filter by Text" [ref=e497] [cursor=pointer]:
+                    - generic [ref=e498]: Text
+                  - option "Filter by Transit" [ref=e500] [cursor=pointer]:
+                    - generic [ref=e501]: Transit
+                  - option "Filter by Travel" [ref=e503] [cursor=pointer]:
+                    - generic [ref=e504]: Travel
+                  - option "Filter by UI actions" [ref=e506] [cursor=pointer]:
+                    - generic [ref=e507]: UI actions
+        - generic [ref=e162]:
+          - banner [ref=e165]:
+            - generic [ref=e166]:
+              - link "Google Fonts" [ref=e168] [cursor=pointer]:
+                - /url: https://fonts.google.com/?icon.query=menu&icon.style=Outlined&selected=Material+Symbols+Outlined:menu:FILL@0;wght@400;GRAD@0;opsz@24&icon.size=24&icon.color=%23333333
+              - generic [ref=e180]:
+                - generic [ref=e181]:
+                  - generic [ref=e186]:
+                    - img [aria-hidden] [ref=e510]: search
+                    - combobox "Search icons" [ref=e191]: menu
+                    - button "Clear search" [ref=e193] [cursor=pointer]:
+                      - img [aria-hidden] [ref=e195]: close
+                  - separator [ref=e198]
+                  - generic [ref=e204] [cursor=pointer]:
+                    - generic [ref=e205]: Sort by
+                    - combobox "Select a sort order" [ref=e206]:
+                      - generic [ref=e207]: Most popular
+                - generic [ref=e216]:
+                  - button "View selected families" [disabled]:
+                    - generic [aria-hidden]:
+                      - img [aria-hidden]: shopping_bag
+            - button "Close Filters panel" [expanded] [ref=e219]:
+              - generic [ref=e220]:
+                - img [aria-hidden] [ref=e222]: close
+                - text: Filters
+          - generic [ref=e226]:
+            - main [ref=e227]:
+              - generic [ref=e231]:
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - link "Material Design icon guidelines Learn about the latest best practices for icons" [ref=e237] [cursor=pointer]:
+                      - /url: https://m3.material.io/styles/icons/overview
+                      - generic [ref=e238]:
+                        - generic [ref=e239]:
+                          - generic [ref=e240]: Material Design icon guidelines
+                          - generic [ref=e241]: Learn about the latest best practices for icons
+                        - img [aria-hidden] [ref=e248]: material_design
+                    - link "Figma plugin Use the Material Symbols plugin on Figma" [ref=e250] [cursor=pointer]:
+                      - /url: https://www.figma.com/community/plugin/1088610476491668236/material-symbols
+                      - generic [ref=e252]:
+                        - generic [ref=e253]: Figma plugin
+                        - generic [ref=e254]: Use the Material Symbols plugin on Figma
+                    - link "GitHub repo This repository contains the binary font file served by Google Fonts" [ref=e265] [cursor=pointer]:
+                      - /url: https://github.com/google/material-design-icons
+                      - generic [ref=e266]:
+                        - generic [ref=e267]:
+                          - generic [ref=e268]: GitHub repo
+                          - generic [ref=e269]: This repository contains the binary font file served by Google Fonts
+                        - img [aria-hidden] [ref=e276]: arrow_outward
+                    - link "Apache license Material Symbols are available under the Apache License Version 2.0" [ref=e278] [cursor=pointer]:
+                      - /url: https://www.apache.org/licenses/LICENSE-2.0.html
+                      - generic [ref=e279]:
+                        - generic [ref=e280]:
+                          - generic [ref=e281]: Apache license
+                          - generic [ref=e282]: Material Symbols are available under the Apache License Version 2.0
+                        - img [aria-hidden] [ref=e289]: arrow_outward
+                    - link "Developer guide How to use Material Symbols in your projects" [ref=e291] [cursor=pointer]:
+                      - /url: https://developers.google.com/fonts/docs/material_symbols
+                      - generic [ref=e292]:
+                        - generic [ref=e293]:
+                          - generic [ref=e294]: Developer guide
+                          - generic [ref=e295]: How to use Material Symbols in your projects
+                        - img [aria-hidden] [ref=e302]: code
+                    - link "Download Material Symbols Get all Material Symbols in a single variable font file" [ref=e304] [cursor=pointer]:
+                      - /url: /download?family=Material Symbols Outlined|Material Symbols Rounded|Material Symbols Sharp
+                      - generic [ref=e305]:
+                        - generic [ref=e306]:
+                          - generic [ref=e307]: Download Material Symbols
+                          - generic [ref=e308]: Get all Material Symbols in a single variable font file
+                        - img [aria-hidden] [ref=e315]: download
+                  - button [aria-hidden] [ref=e316] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e319]: arrow_forward_ios
+                - generic [ref=e511]:
+                  - heading "Find the icons for your project" [level=1] [ref=e322]
+                  - generic "Search results" [ref=e512]:
+                    - heading "Search results icons" [level=2] [ref=e513]: Search results
+                    - listbox "Search results icons" [ref=e514]:
+                      - button [disabled] [aria-hidden] [ref=e515] [cursor=pointer]:
+                        - generic [ref=e516]: menu
+                        - generic [ref=e518]: Menu
+                      - option "Menu Icon" [selected] [ref=e520] [cursor=pointer]:
+                        - generic [ref=e521]: menu
+                        - generic [ref=e523]: Menu
+                      - option "Menu Book Icon" [ref=e525] [cursor=pointer]:
+                        - generic [ref=e526]: menu_book
+                        - generic [ref=e528]: Menu Book
+                      - option "Menu Open Icon" [ref=e530] [cursor=pointer]:
+                        - generic [ref=e531]: menu_open
+                        - generic [ref=e533]: Menu Open
+                      - option "Menu Book 2 Icon" [ref=e535] [cursor=pointer]:
+                        - generic [ref=e536]: menu_book_2
+                        - generic [ref=e538]: Menu Book 2
+                      - option "Arrow Menu Open Icon" [ref=e540] [cursor=pointer]:
+                        - generic [ref=e541]: arrow_menu_open
+                        - generic [ref=e543]: Arrow Menu Open
+                      - option "Arrow Menu Close Icon" [ref=e545] [cursor=pointer]:
+                        - generic [ref=e546]: arrow_menu_close
+                        - generic [ref=e548]: Arrow Menu Close
+                      - option "Accessible Menu Icon" [ref=e550] [cursor=pointer]:
+                        - generic [ref=e551]: accessible_menu
+                        - generic [ref=e553]: Accessible Menu
+                      - option "Widget Menu Icon" [ref=e555] [cursor=pointer]:
+                        - generic [ref=e556]: widget_menu
+                        - generic [ref=e558]: Widget Menu
+                      - option "Page Menu iOS Icon" [ref=e560] [cursor=pointer]:
+                        - generic [ref=e561]: page_menu_ios
+                        - generic [ref=e563]: Page Menu iOS
+                      - option "Dropdown Menu Icon" [ref=e565] [cursor=pointer]:
+                        - generic [ref=e566]: dropdown_menu
+                        - generic [ref=e568]: Dropdown Menu
+                      - option "Home Icon" [ref=e570] [cursor=pointer]:
+                        - generic [ref=e571]: home
+                        - generic [ref=e573]: Home
+                      - option "Chevron Right Icon" [ref=e575] [cursor=pointer]:
+                        - generic [ref=e576]: chevron_right
+                        - generic [ref=e578]: Chevron Right
+                      - option "Arrow Forward iOS Icon" [ref=e580] [cursor=pointer]:
+                        - generic [ref=e581]: arrow_forward_ios
+                        - generic [ref=e583]: Arrow Forward iOS
+                      - option "Arrow Drop Down Icon" [ref=e585] [cursor=pointer]:
+                        - generic [ref=e586]: arrow_drop_down
+                        - generic [ref=e588]: Arrow Drop Down
+                      - option "More Vert Icon" [ref=e590] [cursor=pointer]:
+                        - generic [ref=e591]: more_vert
+                        - generic [ref=e593]: More Vert
+                      - option "Language Icon" [ref=e595] [cursor=pointer]:
+                        - generic [ref=e596]: language
+                        - generic [ref=e598]: Language
+                      - option "Content Copy Icon" [ref=e600] [cursor=pointer]:
+                        - generic [ref=e601]: content_copy
+                        - generic [ref=e603]: Content Copy
+                      - option "More Horiz Icon" [ref=e605] [cursor=pointer]:
+                        - generic [ref=e606]: more_horiz
+                        - generic [ref=e608]: More Horiz
+                      - option "Apps Icon" [ref=e610] [cursor=pointer]:
+                        - generic [ref=e611]: apps
+                        - generic [ref=e613]: Apps
+                      - option "Filter List Icon" [ref=e615] [cursor=pointer]:
+                        - generic [ref=e616]: filter_list
+                        - generic [ref=e618]: Filter List
+                      - option "List Icon" [ref=e620] [cursor=pointer]:
+                        - generic [ref=e621]: list
+                        - generic [ref=e623]: List
+                      - option "Arrow Downward Icon" [ref=e625] [cursor=pointer]:
+                        - generic [ref=e626]: arrow_downward
+                        - generic [ref=e628]: Arrow Downward
+                      - option "Keyboard Arrow Down Icon" [ref=e630] [cursor=pointer]:
+                        - generic [ref=e631]: keyboard_arrow_down
+                        - generic [ref=e633]: Keyboard Arrow Down
+                      - option "List Alt Icon" [ref=e635] [cursor=pointer]:
+                        - generic [ref=e636]: list_alt
+                        - generic [ref=e638]: List Alt
+                      - option "Expand Circle Down Icon" [ref=e640] [cursor=pointer]:
+                        - generic [ref=e641]: expand_circle_down
+                        - generic [ref=e643]: Expand Circle Down
+                      - option "Drag Indicator Icon" [ref=e645] [cursor=pointer]:
+                        - generic [ref=e646]: drag_indicator
+                        - generic [ref=e648]: Drag Indicator
+                      - option "iOS Share Icon" [ref=e650] [cursor=pointer]:
+                        - generic [ref=e651]: ios_share
+                        - generic [ref=e653]: iOS Share
+                      - option "Settings Accessibility Icon" [ref=e655] [cursor=pointer]:
+                        - generic [ref=e656]: settings_accessibility
+                        - generic [ref=e658]: Settings Accessibility
+                      - option "Pending Icon" [ref=e660] [cursor=pointer]:
+                        - generic [ref=e661]: pending
+                        - generic [ref=e663]: Pending
+                      - option "Summarize Icon" [ref=e665] [cursor=pointer]:
+                        - generic [ref=e666]: summarize
+                        - generic [ref=e668]: Summarize
+                      - option "View List Icon" [ref=e670] [cursor=pointer]:
+                        - generic [ref=e671]: view_list
+                        - generic [ref=e673]: View List
+                      - option "Widgets Icon" [ref=e675] [cursor=pointer]:
+                        - generic [ref=e676]: widgets
+                        - generic [ref=e678]: Widgets
+                      - option "Keyboard Arrow Up Icon" [ref=e680] [cursor=pointer]:
+                        - generic [ref=e681]: keyboard_arrow_up
+                        - generic [ref=e683]: Keyboard Arrow Up
+                      - option "Drag Handle Icon" [ref=e685] [cursor=pointer]:
+                        - generic [ref=e686]: drag_handle
+                        - generic [ref=e688]: Drag Handle
+                      - option "Keyboard Arrow Right Icon" [ref=e690] [cursor=pointer]:
+                        - generic [ref=e691]: keyboard_arrow_right
+                        - generic [ref=e693]: Keyboard Arrow Right
+                      - option "Navigation Icon" [ref=e695] [cursor=pointer]:
+                        - generic [ref=e696]: navigation
+                        - generic [ref=e698]: Navigation
+                      - option "Arrow Drop Down Circle Icon" [ref=e700] [cursor=pointer]:
+                        - generic [ref=e701]: arrow_drop_down_circle
+                        - generic [ref=e703]: Arrow Drop Down Circle
+                      - option "Density Medium Icon" [ref=e705] [cursor=pointer]:
+                        - generic [ref=e706]: density_medium
+                        - generic [ref=e708]: Density Medium
+                      - option "Reorder Icon" [ref=e710] [cursor=pointer]:
+                        - generic [ref=e711]: reorder
+                        - generic [ref=e713]: Reorder
+                      - option "Keyboard Arrow Left Icon" [ref=e715] [cursor=pointer]:
+                        - generic [ref=e716]: keyboard_arrow_left
+                        - generic [ref=e718]: Keyboard Arrow Left
+                      - option "Liquor Icon" [ref=e720] [cursor=pointer]:
+                        - generic [ref=e721]: liquor
+                        - generic [ref=e723]: Liquor
+                      - option "Adjust Icon" [ref=e725] [cursor=pointer]:
+                        - generic [ref=e726]: adjust
+                        - generic [ref=e728]: Adjust
+                      - option "Style Icon" [ref=e730] [cursor=pointer]:
+                        - generic [ref=e731]: style
+                        - generic [ref=e733]: Style
+                      - option "More Icon" [ref=e735] [cursor=pointer]:
+                        - generic [ref=e736]: more
+                        - generic [ref=e738]: More
+                      - option "Density Small Icon" [ref=e740] [cursor=pointer]:
+                        - generic [ref=e741]: density_small
+                        - generic [ref=e743]: Density Small
+                      - option "Queue Music Icon" [ref=e745] [cursor=pointer]:
+                        - generic [ref=e746]: queue_music
+                        - generic [ref=e748]: Queue Music
+                      - option "Local Pizza Icon" [ref=e750] [cursor=pointer]:
+                        - generic [ref=e751]: local_pizza
+                        - generic [ref=e753]: Local Pizza
+                      - option "Bakery Dining Icon" [ref=e755] [cursor=pointer]:
+                        - generic [ref=e756]: bakery_dining
+                        - generic [ref=e758]: Bakery Dining
+                      - option "Unarchive Icon" [ref=e760] [cursor=pointer]:
+                        - generic [ref=e761]: unarchive
+                        - generic [ref=e763]: Unarchive
+                      - option "Toc Icon" [ref=e765] [cursor=pointer]:
+                        - generic [ref=e766]: toc
+                        - generic [ref=e768]: Toc
+                      - option "Local Dining Icon" [ref=e770] [cursor=pointer]:
+                        - generic [ref=e771]: local_dining
+                        - generic [ref=e773]: Local Dining
+                      - option "3d Rotation Icon" [ref=e775] [cursor=pointer]:
+                        - generic [ref=e776]: 3d_rotation
+                        - generic [ref=e778]: 3d Rotation
+                      - option "Icecream Icon" [ref=e780] [cursor=pointer]:
+                        - generic [ref=e781]: icecream
+                        - generic [ref=e783]: Icecream
+                      - option "Filter List Off Icon" [ref=e785] [cursor=pointer]:
+                        - generic [ref=e786]: filter_list_off
+                        - generic [ref=e788]: Filter List Off
+                      - option "Cooking Icon" [ref=e790] [cursor=pointer]:
+                        - generic [ref=e791]: cooking
+                        - generic [ref=e793]: Cooking
+                      - option "Looks 3 Icon" [ref=e795] [cursor=pointer]:
+                        - generic [ref=e796]: looks_3
+                        - generic [ref=e798]: Looks 3
+                      - option "Group Remove Icon" [ref=e800] [cursor=pointer]:
+                        - generic [ref=e801]: group_remove
+                        - generic [ref=e803]: Group Remove
+                      - option "More Up Icon" [ref=e805] [cursor=pointer]:
+                        - generic [ref=e806]: more_up
+                        - generic [ref=e808]: More Up
+                      - option "Call Split Icon" [ref=e810] [cursor=pointer]:
+                        - generic [ref=e811]: call_split
+                        - generic [ref=e813]: Call Split
+                      - option "Dinner Dining Icon" [ref=e815] [cursor=pointer]:
+                        - generic [ref=e816]: dinner_dining
+                        - generic [ref=e818]: Dinner Dining
+                      - option "Settings Power Icon" [ref=e820] [cursor=pointer]:
+                        - generic [ref=e821]: settings_power
+                        - generic [ref=e823]: Settings Power
+                      - option "Linear Scale Icon" [ref=e825] [cursor=pointer]:
+                        - generic [ref=e826]: linear_scale
+                        - generic [ref=e828]: Linear Scale
+                      - option "Legend Toggle Icon" [ref=e830] [cursor=pointer]:
+                        - generic [ref=e831]: legend_toggle
+                        - generic [ref=e833]: Legend Toggle
+                      - option "Flaky Icon" [ref=e835] [cursor=pointer]:
+                        - generic [ref=e836]: flaky
+                        - generic [ref=e838]: Flaky
+                      - option "Details Icon" [ref=e840] [cursor=pointer]:
+                        - generic [ref=e841]: details
+                        - generic [ref=e843]: Details
+                      - option "Flatware Icon" [ref=e845] [cursor=pointer]:
+                        - generic [ref=e846]: flatware
+                        - generic [ref=e848]: Flatware
+                      - option "View Sidebar Icon" [ref=e850] [cursor=pointer]:
+                        - generic [ref=e851]: view_sidebar
+                        - generic [ref=e853]: View Sidebar
+                      - option "Width Full Icon" [ref=e855] [cursor=pointer]:
+                        - generic [ref=e856]: width_full
+                        - generic [ref=e858]: Width Full
+                      - option "Dehaze Icon" [ref=e860] [cursor=pointer]:
+                        - generic [ref=e861]: dehaze
+                        - generic [ref=e863]: Dehaze
+                      - option "Egg Alt Icon" [ref=e865] [cursor=pointer]:
+                        - generic [ref=e866]: egg_alt
+                        - generic [ref=e868]: Egg Alt
+                      - option "Unfold More Double Icon" [ref=e870] [cursor=pointer]:
+                        - generic [ref=e871]: unfold_more_double
+                        - generic [ref=e873]: Unfold More Double
+                      - option "More Down Icon" [ref=e875] [cursor=pointer]:
+                        - generic [ref=e876]: more_down
+                        - generic [ref=e878]: More Down
+                      - option "Density Large Icon" [ref=e880] [cursor=pointer]:
+                        - generic [ref=e881]: density_large
+                        - generic [ref=e883]: Density Large
+                      - option "Breakfast Dining Icon" [ref=e885] [cursor=pointer]:
+                        - generic [ref=e886]: breakfast_dining
+                        - generic [ref=e888]: Breakfast Dining
+                      - option "Quick Reference All Icon" [ref=e890] [cursor=pointer]:
+                        - generic [ref=e891]: quick_reference_all
+                        - generic [ref=e893]: Quick Reference All
+                      - option "Kebab Dining Icon" [ref=e895] [cursor=pointer]:
+                        - generic [ref=e896]: kebab_dining
+                        - generic [ref=e898]: Kebab Dining
+                      - option "Arrows More Up Icon" [ref=e900] [cursor=pointer]:
+                        - generic [ref=e901]: arrows_more_up
+                        - generic [ref=e903]: Arrows More Up
+                      - option "Bento Icon" [ref=e905] [cursor=pointer]:
+                        - generic [ref=e906]: bento
+                        - generic [ref=e908]: Bento
+                      - option "Glyphs Icon" [ref=e910] [cursor=pointer]:
+                        - generic [ref=e911]: glyphs
+                        - generic [ref=e913]: Glyphs
+                      - option "List Alt Check Icon" [ref=e915] [cursor=pointer]:
+                        - generic [ref=e916]: list_alt_check
+                        - generic [ref=e918]: List Alt Check
+                - button "Return to top" [ref=e920] [cursor=pointer]:
+                  - img [aria-hidden] [ref=e923]: arrow_upward
+            - contentinfo [ref=e325]:
+              - generic [ref=e326]:
+                - generic [ref=e327]:
+                  - generic "Google Fonts" [ref=e328]
+                  - generic [ref=e332]: Google Fonts makes it easy to bring personality and performance to your websites and products. Our robust catalog of open-source fonts and icons makes it easy to integrate expressive type and icons seamlessly — no matter where you are in the world.
+                - generic [ref=e335]:
+                  - list [ref=e336]:
+                    - listitem [ref=e337]:
+                      - link [ref=e339] [cursor=pointer]:
+                        - /url: /about
+                        - generic [ref=e355]:
+                          - paragraph [ref=e356]: About us
+                          - paragraph [ref=e357]: Making the web more beautiful, fast, and open through great typography & icons
+                    - listitem [ref=e358]:
+                      - link [ref=e360] [cursor=pointer]:
+                        - /url: https://github.com/google/fonts
+                        - generic [ref=e368]:
+                          - paragraph [ref=e369]: Fonts GitHub
+                          - paragraph [ref=e370]: This repository contains the binary font files served by Google Fonts
+                    - listitem [ref=e371]:
+                      - link [ref=e373] [cursor=pointer]:
+                        - /url: https://github.com/google/material-design-icons
+                        - generic [ref=e381]:
+                          - paragraph [ref=e382]: Icons GitHub
+                          - paragraph [ref=e383]: This repository contains the binary font files served by Google Icons
+                  - list [ref=e384]:
+                    - listitem [ref=e385]:
+                      - link [ref=e387] [cursor=pointer]:
+                        - /url: https://fonts.googleblog.com/
+                        - generic [ref=e393]:
+                          - paragraph [ref=e394]: Fonts blog
+                          - paragraph [ref=e395]: This blog has stories about how different fonts were designed for various languages and scripts
+                    - listitem [ref=e396]:
+                      - link [ref=e398] [cursor=pointer]:
+                        - /url: https://m3.material.io/styles/typography/overview
+                        - generic [ref=e406]:
+                          - paragraph [ref=e407]: Material Design
+                          - paragraph [ref=e408]: A cross-platform design system for creating high-quality digital experiences
+                    - listitem [ref=e409]:
+                      - link [ref=e411] [cursor=pointer]:
+                        - /url: https://design.google/tags/typography
+                        - generic [ref=e417]:
+                          - paragraph [ref=e418]: Google Design
+                          - paragraph [ref=e419]: Google Design highlights the breadth and craft of design and fonts from speculation, to work-in-progress, to finished product
+              - generic [ref=e432]:
+                - link "Privacy" [ref=e433] [cursor=pointer]:
+                  - /url: https://policies.google.com/privacy?hl=en
+                - link "Terms of service" [ref=e434] [cursor=pointer]:
+                  - /url: https://policies.google.com/terms?hl=en
+            - button "Leave feedback" [ref=e435] [cursor=pointer]:
+              - img [aria-hidden] [ref=e437]: feedback
+        - dialog [ref=e926]:
+          - generic [ref=e930]:
+            - generic [ref=e932]:
+              - button "Share a direct link to the selected icons" [active] [ref=e934] [cursor=pointer]:
+                - img [aria-hidden] [ref=e936]: share
+              - button "close side panel" [ref=e939] [cursor=pointer]:
+                - img [aria-hidden] [ref=e941]: close
+            - generic [ref=e944]:
+              - generic [ref=e945]:
+                - heading "Menu Icon" [level=3] [ref=e946]: Menu
+                - button "Reset color and size" [ref=e947] [cursor=pointer]:
+                  - img [aria-hidden] [ref=e949]: refresh
+              - generic [ref=e952]:
+                - button "Copy icon to clipboard" [ref=e955] [cursor=pointer]:
+                  - img [aria-hidden] [ref=e957]: content_copy
+                - generic [ref=e960]:
+                  - generic [ref=e961]:
+                    - text: Size
+                    - generic [ref=e962]:
+                      - button "Decrease icon size" [ref=e963] [cursor=pointer]:
+                        - img [aria-hidden] [ref=e965]: remove
+                      - spinbutton "Icon size value" [ref=e968]: "24"
+                      - button "Increase icon size" [ref=e969] [cursor=pointer]:
+                        - img [aria-hidden] [ref=e971]: add
+                  - generic [ref=e974]:
+                    - text: Color
+                    - generic [ref=e975]:
+                      - button "Open color picker" [ref=e977] [cursor=pointer]:
+                        - img [aria-hidden] [ref=e979]: colors
+                      - textbox "Hexadecimal color value" [ref=e982]: "#333333"
+              - generic [ref=e983]:
+                - paragraph [ref=e984]: App, application, components, hamburger, interface, line, lines, menu, screen, site, ui, ux, web, website
+                - button "Show all tags" [ref=e985]:
+                  - generic [ref=e986]: Show more
+              - generic [ref=e989]:
+                - button "Download asset in SVG format for this icon" [ref=e990]:
+                  - generic [ref=e992]:
+                    - img [aria-hidden] [ref=e994]: file_download
+                    - text: SVG
+                - button "Download asset in PNG format for this icon" [ref=e997]:
+                  - generic [ref=e999]:
+                    - img [aria-hidden] [ref=e1001]: file_download
+                    - text: PNG
+            - generic "icon platform" [ref=e1006]:
+              - tablist "icon platform" [ref=e1009]:
+                - generic [ref=e1010]:
+                  - tab "Web" [selected] [ref=e1011] [cursor=pointer]
+                  - tab "Android" [ref=e1015] [cursor=pointer]
+                  - tab "Apple" [ref=e1019] [cursor=pointer]
+              - generic [ref=e1023]:
+                - tabpanel "Web" [ref=e1024]:
+                  - generic [ref=e1025]:
+                    - separator [ref=e1026]
+                    - generic [ref=e1029]:
+                      - figure [ref=e1030]:
+                        - generic [ref=e1031]:
+                          - heading "Instructions" [level=3] [ref=e1032]
+                          - paragraph [ref=e1033]:
+                            - text: Check the
+                            - link "Material Symbols guide" [ref=e1034] [cursor=pointer]:
+                              - /url: https://developers.google.com/fonts/docs/material_symbols
+                            - text: for advanced examples such as animations and font loading optimization.
+                      - figure [ref=e1035]:
+                        - generic [ref=e1036]:
+                          - heading "Variable icon font" [level=3] [ref=e1037]
+                          - paragraph [ref=e1038]: Add the variable font stylesheet request to your head tag and the current variable axes configuration to icons using CSS.
+                        - generic [ref=e1041]:
+                          - generic [ref=e1042]: <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+                          - button "Copy code for Variable icon font to clipboard, 1 of 2" [ref=e1046]:
+                            - generic [ref=e1047]:
+                              - img [aria-hidden] [ref=e1049]: content_copy
+                              - text: Copy code
+                        - generic [ref=e1054]:
+                          - generic [ref=e1055]: "<style> .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24 } </style>"
+                          - button "Copy code for Variable icon font to clipboard, 2 of 2" [ref=e1059]:
+                            - generic [ref=e1060]:
+                              - img [aria-hidden] [ref=e1062]: content_copy
+                              - text: Copy code
+                      - figure [ref=e1065]:
+                        - generic [ref=e1066]:
+                          - heading "Static icon font" [level=3] [ref=e1067]
+                          - paragraph [ref=e1068]: Alternatively, the current configuration can be loaded as a static font instead of a variable one.
+                        - generic [ref=e1071]:
+                          - generic [ref=e1072]: <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+                          - button "Copy code for Static icon font to clipboard" [ref=e1076]:
+                            - generic [ref=e1077]:
+                              - img [aria-hidden] [ref=e1079]: content_copy
+                              - text: Copy code
+                      - figure [ref=e1082]:
+                        - heading "Inserting the icon" [level=3] [ref=e1084]
+                        - generic [ref=e1087]:
+                          - generic [ref=e1088]: <span class="material-symbols-outlined"> menu </span>
+                          - button "Copy code for Inserting the icon to clipboard" [ref=e1092]:
+                            - generic [ref=e1093]:
+                              - img [aria-hidden] [ref=e1095]: content_copy
+                              - text: Copy code
+                      - figure [ref=e1098]:
+                        - heading "Code point" [level=3] [ref=e1100]
+                        - generic [ref=e1103]:
+                          - generic [ref=e1104]: e5d2
+                          - button "Copy code for Code point to clipboard" [ref=e1108]:
+                            - generic [ref=e1109]:
+                              - img [aria-hidden] [ref=e1111]: content_copy
+                              - text: Copy code
+                      - figure [ref=e1114]:
+                        - heading "Icon name" [level=3] [ref=e1116]
+                        - generic [ref=e1119]:
+                          - generic [ref=e1120]: menu
+                          - button "Copy code for Icon name to clipboard" [ref=e1124]:
+                            - generic [ref=e1125]:
+                              - img [aria-hidden] [ref=e1127]: content_copy
+                              - text: Copy code
+                - tabpanel [aria-hidden] [ref=e1130]
+                - tabpanel [aria-hidden] [ref=e1131]
+  - generic [ref=e442]: Material Symbols & Icons - Google Fonts

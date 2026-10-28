@@ -1,0 +1,681 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: main-content
+    - generic [ref=e4]:
+      - navigation "Nav bar" [ref=e5]:
+        - link "Fonts" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [aria-hidden] [ref=e9]: font_download
+        - link "Noto" [ref=e11] [cursor=pointer]:
+          - /url: /noto
+          - img [aria-hidden] [ref=e14]: language
+        - link "Icons" [ref=e16] [cursor=pointer]:
+          - /url: /icons
+          - img [aria-hidden] [ref=e19]: interests
+        - link "Knowledge" [ref=e21] [cursor=pointer]:
+          - /url: /knowledge
+          - img [aria-hidden] [ref=e24]: school
+        - link "FAQ" [ref=e26] [cursor=pointer]:
+          - /url: /faq
+          - img [aria-hidden] [ref=e29]: help
+        - button "Switch to dark theme" [ref=e33] [cursor=pointer]:
+          - img [aria-hidden] [ref=e35]: dark_mode
+      - generic [ref=e38]:
+        - dialog "Left drawer" [ref=e40]:
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - button "Reset all filters" [disabled]:
+                - generic:
+                  - generic:
+                    - generic [aria-hidden]:
+                      - img [aria-hidden]: refresh
+                    - generic: Reset all
+              - button "Close filters drawer" [ref=e45] [cursor=pointer]:
+                - img [aria-hidden] [ref=e47]: close
+            - heading "Customize" [level=2] [ref=e51]:
+              - img [aria-hidden] [ref=e53]: tune
+              - text: Customize
+            - generic [ref=e54]:
+              - generic [ref=e56]:
+                - generic [ref=e57]:
+                  - generic [ref=e58]: Fill
+                  - button "More information about the Fill axis" [ref=e59] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e61]: info
+                - switch "Fill" [ref=e66] [cursor=pointer]
+              - generic [ref=e77]:
+                - generic [ref=e79]:
+                  - generic [ref=e80]: Weight
+                  - button "More information about the Weight axis" [ref=e81] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e83]: info
+                - generic [ref=e86] [cursor=pointer]:
+                  - slider "Weight" [ref=e87]: "400"
+                  - generic: "400"
+                - generic [ref=e88]:
+                  - generic [ref=e89]: "100"
+                  - generic [ref=e90]: "700"
+              - generic [ref=e91]:
+                - generic [ref=e93]:
+                  - generic [ref=e94]: Grade
+                  - button "More information about the Grade axis" [ref=e95] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e97]: info
+                - generic [ref=e100] [cursor=pointer]:
+                  - slider "Grade" [ref=e101]: "1"
+                  - generic: "0"
+                - generic [ref=e102]:
+                  - generic [ref=e103]: "-25 (low)"
+                  - generic [ref=e104]: 200 (high emphasis)
+              - generic [ref=e105]:
+                - generic [ref=e107]:
+                  - generic [ref=e108]: Optical Size
+                  - button "More information about the Optical Size axis" [ref=e109] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e111]: info
+                - generic [ref=e114] [cursor=pointer]:
+                  - slider "Optical Size" [ref=e115]: "1"
+                  - generic: "24"
+                - generic [ref=e116]:
+                  - generic [ref=e117]: 20px
+                  - generic [ref=e118]: 48px
+            - separator [ref=e119]
+            - heading "Filter" [level=2] [ref=e121]
+            - generic [ref=e123]:
+              - button [expanded] [ref=e124] [cursor=pointer]:
+                - generic [ref=e126]:
+                  - img [aria-hidden] [ref=e128]: apparel
+                  - text: Style
+              - region "Style" [ref=e133]:
+                - generic [ref=e134]:
+                  - combobox "Select an icon set" [ref=e140] [cursor=pointer]:
+                    - generic [ref=e141]: Material Symbols (new)
+                  - combobox "Select an icon style" [ref=e153] [cursor=pointer]:
+                    - generic [ref=e154]: Outlined
+            - generic [ref=e444]:
+              - button [expanded] [ref=e445] [cursor=pointer]:
+                - generic [ref=e447]:
+                  - img [aria-hidden] [ref=e449]: folder
+                  - text: Category
+              - region "Category" [ref=e454]:
+                - listbox "Filter content by tags" [ref=e457]:
+                  - option "Filter by Actions" [ref=e458] [cursor=pointer]:
+                    - generic [ref=e459]: Actions
+                  - option "Filter by Activities" [ref=e461] [cursor=pointer]:
+                    - generic [ref=e462]: Activities
+                  - option "Filter by Android" [ref=e464] [cursor=pointer]:
+                    - generic [ref=e465]: Android
+                  - option "Filter by Audio & Video" [ref=e467] [cursor=pointer]:
+                    - generic [ref=e468]: Audio & Video
+                  - option "Filter by Business" [ref=e470] [cursor=pointer]:
+                    - generic [ref=e471]: Business
+                  - option "Filter by Communicate" [ref=e473] [cursor=pointer]:
+                    - generic [ref=e474]: Communicate
+                  - option "Filter by Hardware" [ref=e476] [cursor=pointer]:
+                    - generic [ref=e477]: Hardware
+                  - option "Filter by Home" [ref=e479] [cursor=pointer]:
+                    - generic [ref=e480]: Home
+                  - option "Filter by Household" [ref=e482] [cursor=pointer]:
+                    - generic [ref=e483]: Household
+                  - option "Filter by Images" [ref=e485] [cursor=pointer]:
+                    - generic [ref=e486]: Images
+                  - option "Filter by Maps" [ref=e488] [cursor=pointer]:
+                    - generic [ref=e489]: Maps
+                  - option "Filter by Privacy" [ref=e491] [cursor=pointer]:
+                    - generic [ref=e492]: Privacy
+                  - option "Filter by Social" [ref=e494] [cursor=pointer]:
+                    - generic [ref=e495]: Social
+                  - option "Filter by Text" [ref=e497] [cursor=pointer]:
+                    - generic [ref=e498]: Text
+                  - option "Filter by Transit" [ref=e500] [cursor=pointer]:
+                    - generic [ref=e501]: Transit
+                  - option "Filter by Travel" [ref=e503] [cursor=pointer]:
+                    - generic [ref=e504]: Travel
+                  - option "Filter by UI actions" [ref=e506] [cursor=pointer]:
+                    - generic [ref=e507]: UI actions
+        - generic [ref=e162]:
+          - banner [ref=e165]:
+            - generic [ref=e166]:
+              - link "Google Fonts" [ref=e168] [cursor=pointer]:
+                - /url: https://fonts.google.com/?icon.query=search&icon.style=Outlined&selected=Material+Symbols+Outlined:search:FILL@0;wght@400;GRAD@0;opsz@24&icon.size=24&icon.color=%23333333
+              - generic [ref=e180]:
+                - generic [ref=e181]:
+                  - generic [ref=e186]:
+                    - img [aria-hidden] [ref=e510]: search
+                    - combobox "Search icons" [ref=e191]: search
+                    - button "Clear search" [ref=e193] [cursor=pointer]:
+                      - img [aria-hidden] [ref=e195]: close
+                  - separator [ref=e198]
+                  - generic [ref=e204] [cursor=pointer]:
+                    - generic [ref=e205]: Sort by
+                    - combobox "Select a sort order" [ref=e206]:
+                      - generic [ref=e207]: Most popular
+                - generic [ref=e216]:
+                  - button "View selected families" [disabled]:
+                    - generic [aria-hidden]:
+                      - img [aria-hidden]: shopping_bag
+            - button "Close Filters panel" [expanded] [ref=e219]:
+              - generic [ref=e220]:
+                - img [aria-hidden] [ref=e222]: close
+                - text: Filters
+          - generic [ref=e226]:
+            - main [ref=e227]:
+              - generic [ref=e231]:
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - link "Material Design icon guidelines Learn about the latest best practices for icons" [ref=e237] [cursor=pointer]:
+                      - /url: https://m3.material.io/styles/icons/overview
+                      - generic [ref=e238]:
+                        - generic [ref=e239]:
+                          - generic [ref=e240]: Material Design icon guidelines
+                          - generic [ref=e241]: Learn about the latest best practices for icons
+                        - img [aria-hidden] [ref=e248]: material_design
+                    - link "Figma plugin Use the Material Symbols plugin on Figma" [ref=e250] [cursor=pointer]:
+                      - /url: https://www.figma.com/community/plugin/1088610476491668236/material-symbols
+                      - generic [ref=e252]:
+                        - generic [ref=e253]: Figma plugin
+                        - generic [ref=e254]: Use the Material Symbols plugin on Figma
+                    - link "GitHub repo This repository contains the binary font file served by Google Fonts" [ref=e265] [cursor=pointer]:
+                      - /url: https://github.com/google/material-design-icons
+                      - generic [ref=e266]:
+                        - generic [ref=e267]:
+                          - generic [ref=e268]: GitHub repo
+                          - generic [ref=e269]: This repository contains the binary font file served by Google Fonts
+                        - img [aria-hidden] [ref=e276]: arrow_outward
+                    - link "Apache license Material Symbols are available under the Apache License Version 2.0" [ref=e278] [cursor=pointer]:
+                      - /url: https://www.apache.org/licenses/LICENSE-2.0.html
+                      - generic [ref=e279]:
+                        - generic [ref=e280]:
+                          - generic [ref=e281]: Apache license
+                          - generic [ref=e282]: Material Symbols are available under the Apache License Version 2.0
+                        - img [aria-hidden] [ref=e289]: arrow_outward
+                    - link "Developer guide How to use Material Symbols in your projects" [ref=e291] [cursor=pointer]:
+                      - /url: https://developers.google.com/fonts/docs/material_symbols
+                      - generic [ref=e292]:
+                        - generic [ref=e293]:
+                          - generic [ref=e294]: Developer guide
+                          - generic [ref=e295]: How to use Material Symbols in your projects
+                        - img [aria-hidden] [ref=e302]: code
+                    - link "Download Material Symbols Get all Material Symbols in a single variable font file" [ref=e304] [cursor=pointer]:
+                      - /url: /download?family=Material Symbols Outlined|Material Symbols Rounded|Material Symbols Sharp
+                      - generic [ref=e305]:
+                        - generic [ref=e306]:
+                          - generic [ref=e307]: Download Material Symbols
+                          - generic [ref=e308]: Get all Material Symbols in a single variable font file
+                        - img [aria-hidden] [ref=e315]: download
+                  - button [aria-hidden] [ref=e316] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e319]: arrow_forward_ios
+                - generic [ref=e511]:
+                  - heading "Find the icons for your project" [level=1] [ref=e322]
+                  - generic "Search results" [ref=e512]:
+                    - heading "Search results icons" [level=2] [ref=e513]: Search results
+                    - listbox "Search results icons" [ref=e514]:
+                      - button [disabled] [aria-hidden] [ref=e515] [cursor=pointer]:
+                        - generic [ref=e516]: search
+                        - generic [ref=e518]: Search
+                      - option "Search Icon" [selected] [ref=e520] [cursor=pointer]:
+                        - generic [ref=e521]: search
+                        - generic [ref=e523]: Search
+                      - option "Search Off Icon" [ref=e525] [cursor=pointer]:
+                        - generic [ref=e526]: search_off
+                        - generic [ref=e528]: Search Off
+                      - option "Search Insights Icon" [ref=e530] [cursor=pointer]:
+                        - generic [ref=e531]: search_insights
+                        - generic [ref=e533]: Search Insights
+                      - option "Search Check Icon" [ref=e535] [cursor=pointer]:
+                        - generic [ref=e536]: search_check
+                        - generic [ref=e538]: Search Check
+                      - option "Search Check 2 Icon" [ref=e540] [cursor=pointer]:
+                        - generic [ref=e541]: search_check_2
+                        - generic [ref=e543]: Search Check 2
+                      - option "Search Activity Icon" [ref=e545] [cursor=pointer]:
+                        - generic [ref=e546]: search_activity
+                        - generic [ref=e548]: Search Activity
+                      - option "Search Hands Free Icon" [ref=e550] [cursor=pointer]:
+                        - generic [ref=e551]: search_hands_free
+                        - generic [ref=e553]: Search Hands Free
+                      - option "Search Gear Icon" [ref=e555] [cursor=pointer]:
+                        - generic [ref=e556]: search_gear
+                        - generic [ref=e558]: Search Gear
+                      - option "Manage Search Icon" [ref=e560] [cursor=pointer]:
+                        - generic [ref=e561]: manage_search
+                        - generic [ref=e563]: Manage Search
+                      - option "Person Search Icon" [ref=e565] [cursor=pointer]:
+                        - generic [ref=e566]: person_search
+                        - generic [ref=e568]: Person Search
+                      - option "Saved Search Icon" [ref=e570] [cursor=pointer]:
+                        - generic [ref=e571]: saved_search
+                        - generic [ref=e573]: Saved Search
+                      - option "Content Paste Search Icon" [ref=e575] [cursor=pointer]:
+                        - generic [ref=e576]: content_paste_search
+                        - generic [ref=e578]: Content Paste Search
+                      - option "Image Search Icon" [ref=e580] [cursor=pointer]:
+                        - generic [ref=e581]: image_search
+                        - generic [ref=e583]: Image Search
+                      - option "Screen Search Desktop Icon" [ref=e585] [cursor=pointer]:
+                        - generic [ref=e586]: screen_search_desktop
+                        - generic [ref=e588]: Screen Search Desktop
+                      - option "Document Search Icon" [ref=e590] [cursor=pointer]:
+                        - generic [ref=e591]: document_search
+                        - generic [ref=e593]: Document Search
+                      - option "Feature Search Icon" [ref=e595] [cursor=pointer]:
+                        - generic [ref=e596]: feature_search
+                        - generic [ref=e598]: Feature Search
+                      - option "Database Search Icon" [ref=e600] [cursor=pointer]:
+                        - generic [ref=e601]: database_search
+                        - generic [ref=e603]: Database Search
+                      - option "Category Search Icon" [ref=e605] [cursor=pointer]:
+                        - generic [ref=e606]: category_search
+                        - generic [ref=e608]: Category Search
+                      - option "Map Search Icon" [ref=e610] [cursor=pointer]:
+                        - generic [ref=e611]: map_search
+                        - generic [ref=e613]: Map Search
+                      - option "Group Search Icon" [ref=e615] [cursor=pointer]:
+                        - generic [ref=e616]: group_search
+                        - generic [ref=e618]: Group Search
+                      - option "Video Search Icon" [ref=e620] [cursor=pointer]:
+                        - generic [ref=e621]: video_search
+                        - generic [ref=e623]: Video Search
+                      - option "Tab Search Icon" [ref=e625] [cursor=pointer]:
+                        - generic [ref=e626]: tab_search
+                        - generic [ref=e628]: Tab Search
+                      - option "Function Search Icon" [ref=e630] [cursor=pointer]:
+                        - generic [ref=e631]: function_search
+                        - generic [ref=e633]: Function Search
+                      - option "Input Search Icon" [ref=e635] [cursor=pointer]:
+                        - generic [ref=e636]: input_search
+                        - generic [ref=e638]: Input Search
+                      - option "Location Searching Icon" [ref=e640] [cursor=pointer]:
+                        - generic [ref=e641]: location_searching
+                        - generic [ref=e643]: Location Searching
+                      - option "Youtube Searched For Icon" [ref=e645] [cursor=pointer]:
+                        - generic [ref=e646]: youtube_searched_for
+                        - generic [ref=e648]: Youtube Searched For
+                      - option "Bluetooth Searching Icon" [ref=e650] [cursor=pointer]:
+                        - generic [ref=e651]: bluetooth_searching
+                        - generic [ref=e653]: Bluetooth Searching
+                      - option "Pin Drop Icon" [ref=e655] [cursor=pointer]:
+                        - generic [ref=e656]: pin_drop
+                        - generic [ref=e658]: Pin Drop
+                      - option "Filter Alt Icon" [ref=e660] [cursor=pointer]:
+                        - generic [ref=e661]: filter_alt
+                        - generic [ref=e663]: Filter Alt
+                      - option "Query Stats Icon" [ref=e665] [cursor=pointer]:
+                        - generic [ref=e666]: query_stats
+                        - generic [ref=e668]: Query Stats
+                      - option "Explore Icon" [ref=e670] [cursor=pointer]:
+                        - generic [ref=e671]: explore
+                        - generic [ref=e673]: Explore
+                      - option "Zoom In Icon" [ref=e675] [cursor=pointer]:
+                        - generic [ref=e676]: zoom_in
+                        - generic [ref=e678]: Zoom In
+                      - option "Travel Explore Icon" [ref=e680] [cursor=pointer]:
+                        - generic [ref=e681]: travel_explore
+                        - generic [ref=e683]: Travel Explore
+                      - option "Person Pin Circle Icon" [ref=e685] [cursor=pointer]:
+                        - generic [ref=e686]: person_pin_circle
+                        - generic [ref=e688]: Person Pin Circle
+                      - option "Where To Vote Icon" [ref=e690] [cursor=pointer]:
+                        - generic [ref=e691]: where_to_vote
+                        - generic [ref=e693]: Where To Vote
+                      - option "Policy Icon" [ref=e695] [cursor=pointer]:
+                        - generic [ref=e696]: policy
+                        - generic [ref=e698]: Policy
+                      - option "Keyboard Icon" [ref=e700] [cursor=pointer]:
+                        - generic [ref=e701]: keyboard
+                        - generic [ref=e703]: Keyboard
+                      - option "Zoom Out Icon" [ref=e705] [cursor=pointer]:
+                        - generic [ref=e706]: zoom_out
+                        - generic [ref=e708]: Zoom Out
+                      - option "Navigation Icon" [ref=e710] [cursor=pointer]:
+                        - generic [ref=e711]: navigation
+                        - generic [ref=e713]: Navigation
+                      - option "Find In Page Icon" [ref=e715] [cursor=pointer]:
+                        - generic [ref=e716]: find_in_page
+                        - generic [ref=e718]: Find In Page
+                      - option "Location Away Icon" [ref=e720] [cursor=pointer]:
+                        - generic [ref=e721]: location_away
+                        - generic [ref=e723]: Location Away
+                      - option "Local Gas Station Icon" [ref=e725] [cursor=pointer]:
+                        - generic [ref=e726]: local_gas_station
+                        - generic [ref=e728]: Local Gas Station
+                      - option "Pageview Icon" [ref=e730] [cursor=pointer]:
+                        - generic [ref=e731]: pageview
+                        - generic [ref=e733]: Pageview
+                      - option "Place Item Icon" [ref=e735] [cursor=pointer]:
+                        - generic [ref=e736]: place_item
+                        - generic [ref=e738]: Place Item
+                      - option "Plagiarism Icon" [ref=e740] [cursor=pointer]:
+                        - generic [ref=e741]: plagiarism
+                        - generic [ref=e743]: Plagiarism
+                      - option "Radar Icon" [ref=e745] [cursor=pointer]:
+                        - generic [ref=e746]: radar
+                        - generic [ref=e748]: Radar
+                      - option "Not Listed Location Icon" [ref=e750] [cursor=pointer]:
+                        - generic [ref=e751]: not_listed_location
+                        - generic [ref=e753]: Not Listed Location
+                      - option "Zoom In Map Icon" [ref=e755] [cursor=pointer]:
+                        - generic [ref=e756]: zoom_in_map
+                        - generic [ref=e758]: Zoom In Map
+                      - option "Find Replace Icon" [ref=e760] [cursor=pointer]:
+                        - generic [ref=e761]: find_replace
+                        - generic [ref=e763]: Find Replace
+                      - option "Keyboard Alt Icon" [ref=e765] [cursor=pointer]:
+                        - generic [ref=e766]: keyboard_alt
+                        - generic [ref=e768]: Keyboard Alt
+                      - option "Loupe Icon" [ref=e770] [cursor=pointer]:
+                        - generic [ref=e771]: loupe
+                        - generic [ref=e773]: Loupe
+                      - option "Troubleshoot Icon" [ref=e775] [cursor=pointer]:
+                        - generic [ref=e776]: troubleshoot
+                        - generic [ref=e778]: Troubleshoot
+                      - option "Imagesearch Roller Icon" [ref=e780] [cursor=pointer]:
+                        - generic [ref=e781]: imagesearch_roller
+                        - generic [ref=e783]: Imagesearch Roller
+                      - option "Wifi Find Icon" [ref=e785] [cursor=pointer]:
+                        - generic [ref=e786]: wifi_find
+                        - generic [ref=e788]: Wifi Find
+                      - option "Looks 5 Icon" [ref=e790] [cursor=pointer]:
+                        - generic [ref=e791]: looks_5
+                        - generic [ref=e793]: Looks 5
+                      - option "Quick Reference All Icon" [ref=e795] [cursor=pointer]:
+                        - generic [ref=e796]: quick_reference_all
+                        - generic [ref=e798]: Quick Reference All
+                      - option "Scanner Icon" [ref=e800] [cursor=pointer]:
+                        - generic [ref=e801]: scanner
+                        - generic [ref=e803]: Scanner
+                      - option "Frame Inspect Icon" [ref=e805] [cursor=pointer]:
+                        - generic [ref=e806]: frame_inspect
+                        - generic [ref=e808]: Frame Inspect
+                      - option "Mystery Icon" [ref=e810] [cursor=pointer]:
+                        - generic [ref=e811]: mystery
+                        - generic [ref=e813]: Mystery
+                      - option "Dictionary Icon" [ref=e815] [cursor=pointer]:
+                        - generic [ref=e816]: dictionary
+                        - generic [ref=e818]: Dictionary
+                      - option "Data Loss Prevention Icon" [ref=e820] [cursor=pointer]:
+                        - generic [ref=e821]: data_loss_prevention
+                        - generic [ref=e823]: Data Loss Prevention
+                      - option "Clarify Icon" [ref=e825] [cursor=pointer]:
+                        - generic [ref=e826]: clarify
+                        - generic [ref=e828]: Clarify
+                      - option "Quick Reference Icon" [ref=e830] [cursor=pointer]:
+                        - generic [ref=e831]: quick_reference
+                        - generic [ref=e833]: Quick Reference
+                      - option "Action Key Icon" [ref=e835] [cursor=pointer]:
+                        - generic [ref=e836]: action_key
+                        - generic [ref=e838]: Action Key
+                      - option "Ifl Icon" [ref=e840] [cursor=pointer]:
+                        - generic [ref=e841]: ifl
+                        - generic [ref=e843]: Ifl
+                      - option "Browse Icon" [ref=e845] [cursor=pointer]:
+                        - generic [ref=e846]: browse
+                        - generic [ref=e848]: Browse
+                      - option "Filter 7 Icon" [ref=e850] [cursor=pointer]:
+                        - generic [ref=e851]: filter_7
+                        - generic [ref=e853]: Filter 7
+                      - option "Perm Scan Wifi Icon" [ref=e855] [cursor=pointer]:
+                        - generic [ref=e856]: perm_scan_wifi
+                        - generic [ref=e858]: Perm Scan Wifi
+                      - option "Policy Alert Icon" [ref=e860] [cursor=pointer]:
+                        - generic [ref=e861]: policy_alert
+                        - generic [ref=e863]: Policy Alert
+                      - option "Filter 9 Plus Icon" [ref=e865] [cursor=pointer]:
+                        - generic [ref=e866]: filter_9_plus
+                        - generic [ref=e868]: Filter 9 Plus
+                      - option "Point Scan Icon" [ref=e870] [cursor=pointer]:
+                        - generic [ref=e871]: point_scan
+                        - generic [ref=e873]: Point Scan
+                      - option "Detector Icon" [ref=e875] [cursor=pointer]:
+                        - generic [ref=e876]: detector
+                        - generic [ref=e878]: Detector
+                      - option "Globe Uk Icon" [ref=e880] [cursor=pointer]:
+                        - generic [ref=e881]: globe_uk
+                        - generic [ref=e883]: Globe Uk
+                      - option "Pan Zoom Icon" [ref=e885] [cursor=pointer]:
+                        - generic [ref=e886]: pan_zoom
+                        - generic [ref=e888]: Pan Zoom
+                      - option "Match Case Icon" [ref=e890] [cursor=pointer]:
+                        - generic [ref=e891]: match_case
+                        - generic [ref=e893]: Match Case
+                      - option "Explore Nearby Icon" [ref=e895] [cursor=pointer]:
+                        - generic [ref=e896]: explore_nearby
+                        - generic [ref=e898]: Explore Nearby
+                      - option "Conditions Icon" [ref=e900] [cursor=pointer]:
+                        - generic [ref=e901]: conditions
+                        - generic [ref=e903]: Conditions
+                      - option "Shield Question Icon" [ref=e905] [cursor=pointer]:
+                        - generic [ref=e906]: shield_question
+                        - generic [ref=e908]: Shield Question
+                      - option "All Match Icon" [ref=e910] [cursor=pointer]:
+                        - generic [ref=e911]: all_match
+                        - generic [ref=e913]: All Match
+                      - option "Scan Icon" [ref=e915] [cursor=pointer]:
+                        - generic [ref=e916]: scan
+                        - generic [ref=e918]: Scan
+                      - option "Nearby Icon" [ref=e920] [cursor=pointer]:
+                        - generic [ref=e921]: nearby
+                        - generic [ref=e923]: Nearby
+                      - option "Regular Expression Icon" [ref=e925] [cursor=pointer]:
+                        - generic [ref=e926]: regular_expression
+                        - generic [ref=e928]: Regular Expression
+                      - option "Barcode Reader Icon" [ref=e930] [cursor=pointer]:
+                        - generic [ref=e931]: barcode_reader
+                        - generic [ref=e933]: Barcode Reader
+                      - option "Folder Eye Icon" [ref=e935] [cursor=pointer]:
+                        - generic [ref=e936]: folder_eye
+                        - generic [ref=e938]: Folder Eye
+                      - option "Magnification Small Icon" [ref=e940] [cursor=pointer]:
+                        - generic [ref=e941]: magnification_small
+                        - generic [ref=e943]: Magnification Small
+                      - option "Magnification Large Icon" [ref=e945] [cursor=pointer]:
+                        - generic [ref=e946]: magnification_large
+                        - generic [ref=e948]: Magnification Large
+                      - option "Folder Match Icon" [ref=e950] [cursor=pointer]:
+                        - generic [ref=e951]: folder_match
+                        - generic [ref=e953]: Folder Match
+                      - option "Match Word Icon" [ref=e955] [cursor=pointer]:
+                        - generic [ref=e956]: match_word
+                        - generic [ref=e958]: Match Word
+                      - option "Magnify Fullscreen Icon" [ref=e960] [cursor=pointer]:
+                        - generic [ref=e961]: magnify_fullscreen
+                        - generic [ref=e963]: Magnify Fullscreen
+                      - option "Magnify Docked Icon" [ref=e965] [cursor=pointer]:
+                        - generic [ref=e966]: magnify_docked
+                        - generic [ref=e968]: Magnify Docked
+                      - option "Oncology Icon" [ref=e970] [cursor=pointer]:
+                        - generic [ref=e971]: oncology
+                        - generic [ref=e973]: Oncology
+                      - option "Shield Radar Icon" [ref=e975] [cursor=pointer]:
+                        - generic [ref=e976]: shield_radar
+                        - generic [ref=e978]: Shield Radar
+                      - option "Eyeglasses 3 Icon" [ref=e980] [cursor=pointer]:
+                        - generic [ref=e981]: eyeglasses_3
+                        - generic [ref=e983]: Eyeglasses 3
+                      - option "Match Case Off Icon" [ref=e985] [cursor=pointer]:
+                        - generic [ref=e986]: match_case_off
+                        - generic [ref=e988]: Match Case Off
+                      - option "Mobile Loupe Icon" [ref=e990] [cursor=pointer]:
+                        - generic [ref=e991]: mobile_loupe
+                        - generic [ref=e993]: Mobile Loupe
+                      - option "Filter Plus Icon" [ref=e995] [cursor=pointer]:
+                        - generic [ref=e996]: filter_plus
+                        - generic [ref=e998]: Filter Plus
+                      - option "Filter Cancel Icon" [ref=e1000] [cursor=pointer]:
+                        - generic [ref=e1001]: filter_cancel
+                        - generic [ref=e1003]: Filter Cancel
+                      - option "Price Check Icon" [ref=e1005] [cursor=pointer]:
+                        - generic [ref=e1006]: price_check
+                        - generic [ref=e1008]: Price Check
+                      - option "Explore Off Icon" [ref=e1010] [cursor=pointer]:
+                        - generic [ref=e1011]: explore_off
+                        - generic [ref=e1013]: Explore Off
+                      - option "Nearby Off Icon" [ref=e1015] [cursor=pointer]:
+                        - generic [ref=e1016]: nearby_off
+                        - generic [ref=e1018]: Nearby Off
+                      - option "Stacks Icon" [ref=e1020] [cursor=pointer]:
+                        - generic [ref=e1021]: stacks
+                        - generic [ref=e1023]: Stacks
+                      - option "Flights And Hotels Icon" [ref=e1025] [cursor=pointer]:
+                        - generic [ref=e1026]: flights_and_hotels
+                        - generic [ref=e1028]: Flights And Hotels
+            - contentinfo [ref=e325]:
+              - generic [ref=e326]:
+                - generic [ref=e327]:
+                  - generic "Google Fonts" [ref=e328]
+                  - generic [ref=e332]: Google Fonts makes it easy to bring personality and performance to your websites and products. Our robust catalog of open-source fonts and icons makes it easy to integrate expressive type and icons seamlessly — no matter where you are in the world.
+                - generic [ref=e335]:
+                  - list [ref=e336]:
+                    - listitem [ref=e337]:
+                      - link [ref=e339] [cursor=pointer]:
+                        - /url: /about
+                        - generic [ref=e355]:
+                          - paragraph [ref=e356]: About us
+                          - paragraph [ref=e357]: Making the web more beautiful, fast, and open through great typography & icons
+                    - listitem [ref=e358]:
+                      - link [ref=e360] [cursor=pointer]:
+                        - /url: https://github.com/google/fonts
+                        - generic [ref=e368]:
+                          - paragraph [ref=e369]: Fonts GitHub
+                          - paragraph [ref=e370]: This repository contains the binary font files served by Google Fonts
+                    - listitem [ref=e371]:
+                      - link [ref=e373] [cursor=pointer]:
+                        - /url: https://github.com/google/material-design-icons
+                        - generic [ref=e381]:
+                          - paragraph [ref=e382]: Icons GitHub
+                          - paragraph [ref=e383]: This repository contains the binary font files served by Google Icons
+                  - list [ref=e384]:
+                    - listitem [ref=e385]:
+                      - link [ref=e387] [cursor=pointer]:
+                        - /url: https://fonts.googleblog.com/
+                        - generic [ref=e393]:
+                          - paragraph [ref=e394]: Fonts blog
+                          - paragraph [ref=e395]: This blog has stories about how different fonts were designed for various languages and scripts
+                    - listitem [ref=e396]:
+                      - link [ref=e398] [cursor=pointer]:
+                        - /url: https://m3.material.io/styles/typography/overview
+                        - generic [ref=e406]:
+                          - paragraph [ref=e407]: Material Design
+                          - paragraph [ref=e408]: A cross-platform design system for creating high-quality digital experiences
+                    - listitem [ref=e409]:
+                      - link [ref=e411] [cursor=pointer]:
+                        - /url: https://design.google/tags/typography
+                        - generic [ref=e417]:
+                          - paragraph [ref=e418]: Google Design
+                          - paragraph [ref=e419]: Google Design highlights the breadth and craft of design and fonts from speculation, to work-in-progress, to finished product
+              - generic [ref=e432]:
+                - link "Privacy" [ref=e433] [cursor=pointer]:
+                  - /url: https://policies.google.com/privacy?hl=en
+                - link "Terms of service" [ref=e434] [cursor=pointer]:
+                  - /url: https://policies.google.com/terms?hl=en
+            - button "Leave feedback" [ref=e435] [cursor=pointer]:
+              - img [aria-hidden] [ref=e437]: feedback
+        - dialog [ref=e1029]:
+          - generic [ref=e1033]:
+            - generic [ref=e1035]:
+              - button "Share a direct link to the selected icons" [active] [ref=e1037] [cursor=pointer]:
+                - img [aria-hidden] [ref=e1039]: share
+              - button "close side panel" [ref=e1042] [cursor=pointer]:
+                - img [aria-hidden] [ref=e1044]: close
+            - generic [ref=e1047]:
+              - generic [ref=e1048]:
+                - heading "Search Icon" [level=3] [ref=e1049]: Search
+                - button "Reset color and size" [ref=e1050] [cursor=pointer]:
+                  - img [aria-hidden] [ref=e1052]: refresh
+              - generic [ref=e1055]:
+                - button "Copy icon to clipboard" [ref=e1058] [cursor=pointer]:
+                  - img [aria-hidden] [ref=e1060]: content_copy
+                - generic [ref=e1063]:
+                  - generic [ref=e1064]:
+                    - text: Size
+                    - generic [ref=e1065]:
+                      - button "Decrease icon size" [ref=e1066] [cursor=pointer]:
+                        - img [aria-hidden] [ref=e1068]: remove
+                      - spinbutton "Icon size value" [ref=e1071]: "24"
+                      - button "Increase icon size" [ref=e1072] [cursor=pointer]:
+                        - img [aria-hidden] [ref=e1074]: add
+                  - generic [ref=e1077]:
+                    - text: Color
+                    - generic [ref=e1078]:
+                      - button "Open color picker" [ref=e1080] [cursor=pointer]:
+                        - img [aria-hidden] [ref=e1082]: colors
+                      - textbox "Hexadecimal color value" [ref=e1085]: "#333333"
+              - paragraph [ref=e1087]: Filter, find, glass, look, magnify, magnifying, search, see
+              - generic [ref=e1088]:
+                - button "Download asset in SVG format for this icon" [ref=e1089]:
+                  - generic [ref=e1091]:
+                    - img [aria-hidden] [ref=e1093]: file_download
+                    - text: SVG
+                - button "Download asset in PNG format for this icon" [ref=e1096]:
+                  - generic [ref=e1098]:
+                    - img [aria-hidden] [ref=e1100]: file_download
+                    - text: PNG
+            - generic "icon platform" [ref=e1105]:
+              - tablist "icon platform" [ref=e1108]:
+                - generic [ref=e1109]:
+                  - tab "Web" [selected] [ref=e1110] [cursor=pointer]
+                  - tab "Android" [ref=e1114] [cursor=pointer]
+                  - tab "Apple" [ref=e1118] [cursor=pointer]
+              - generic [ref=e1122]:
+                - tabpanel "Web" [ref=e1123]:
+                  - generic [ref=e1124]:
+                    - separator [ref=e1125]
+                    - generic [ref=e1128]:
+                      - figure [ref=e1129]:
+                        - generic [ref=e1130]:
+                          - heading "Instructions" [level=3] [ref=e1131]
+                          - paragraph [ref=e1132]:
+                            - text: Check the
+                            - link "Material Symbols guide" [ref=e1133] [cursor=pointer]:
+                              - /url: https://developers.google.com/fonts/docs/material_symbols
+                            - text: for advanced examples such as animations and font loading optimization.
+                      - figure [ref=e1134]:
+                        - generic [ref=e1135]:
+                          - heading "Variable icon font" [level=3] [ref=e1136]
+                          - paragraph [ref=e1137]: Add the variable font stylesheet request to your head tag and the current variable axes configuration to icons using CSS.
+                        - generic [ref=e1140]:
+                          - generic [ref=e1141]: <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+                          - button "Copy code for Variable icon font to clipboard, 1 of 2" [ref=e1145]:
+                            - generic [ref=e1146]:
+                              - img [aria-hidden] [ref=e1148]: content_copy
+                              - text: Copy code
+                        - generic [ref=e1153]:
+                          - generic [ref=e1154]: "<style> .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24 } </style>"
+                          - button "Copy code for Variable icon font to clipboard, 2 of 2" [ref=e1158]:
+                            - generic [ref=e1159]:
+                              - img [aria-hidden] [ref=e1161]: content_copy
+                              - text: Copy code
+                      - figure [ref=e1164]:
+                        - generic [ref=e1165]:
+                          - heading "Static icon font" [level=3] [ref=e1166]
+                          - paragraph [ref=e1167]: Alternatively, the current configuration can be loaded as a static font instead of a variable one.
+                        - generic [ref=e1170]:
+                          - generic [ref=e1171]: <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+                          - button "Copy code for Static icon font to clipboard" [ref=e1175]:
+                            - generic [ref=e1176]:
+                              - img [aria-hidden] [ref=e1178]: content_copy
+                              - text: Copy code
+                      - figure [ref=e1181]:
+                        - heading "Inserting the icon" [level=3] [ref=e1183]
+                        - generic [ref=e1186]:
+                          - generic [ref=e1187]: <span class="material-symbols-outlined"> search </span>
+                          - button "Copy code for Inserting the icon to clipboard" [ref=e1191]:
+                            - generic [ref=e1192]:
+                              - img [aria-hidden] [ref=e1194]: content_copy
+                              - text: Copy code
+                      - figure [ref=e1197]:
+                        - heading "Code point" [level=3] [ref=e1199]
+                        - generic [ref=e1202]:
+                          - generic [ref=e1203]: e8b6
+                          - button "Copy code for Code point to clipboard" [ref=e1207]:
+                            - generic [ref=e1208]:
+                              - img [aria-hidden] [ref=e1210]: content_copy
+                              - text: Copy code
+                      - figure [ref=e1213]:
+                        - heading "Icon name" [level=3] [ref=e1215]
+                        - generic [ref=e1218]:
+                          - generic [ref=e1219]: search
+                          - button "Copy code for Icon name to clipboard" [ref=e1223]:
+                            - generic [ref=e1224]:
+                              - img [aria-hidden] [ref=e1226]: content_copy
+                              - text: Copy code
+                - tabpanel [aria-hidden] [ref=e1229]
+                - tabpanel [aria-hidden] [ref=e1230]
+  - generic [ref=e442]: Material Symbols & Icons - Google Fonts

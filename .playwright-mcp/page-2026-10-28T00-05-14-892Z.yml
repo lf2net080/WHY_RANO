@@ -1,0 +1,36 @@
+- generic [ref=f9e1]:
+  - banner [ref=f9e2]:
+    - generic [ref=f9e3]:
+      - generic [ref=f9e4]:
+        - generic [ref=f9e5]:
+          - button "KOR arrow_drop_down" [ref=f9e7]:
+            - generic [ref=f9e8]: KOR
+            - generic [ref=f9e9]: arrow_drop_down
+          - list [ref=f9e11]:
+            - listitem [ref=f9e12]:
+              - link [ref=f9e13] [cursor=pointer]:
+                - /url: https://www.facebook.com/monami1960
+                - img "facebook" [ref=f9e14]
+            - listitem [ref=f9e15]:
+              - link [ref=f9e16] [cursor=pointer]:
+                - /url: https://www.instagram.com/monami_official/
+                - img "instagram" [ref=f9e17]
+            - listitem [ref=f9e18]:
+              - link [ref=f9e19] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC7lJDw-5bYXnAGNHh1uUG3A
+                - img "youtube" [ref=f9e20]
+        - list [ref=f9e22]:
+          - listitem [ref=f9e23]:
+            - link "HOME" [ref=f9e24] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f9e25]:
+            - link "SITE MAP" [ref=f9e26] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f9e27]:
+            - link "CONTACT US" [ref=f9e28] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=f9e29]: 상단바
+  - main [ref=f9e30]:
+    - generic [ref=f9e31]: 컨텐츠
+  - contentinfo [ref=f9e32]:
+    - generic [ref=f9e33]: 하단
