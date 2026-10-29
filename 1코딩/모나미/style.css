@@ -146,6 +146,7 @@ font-size: 8px;
 .top-bar {
 border-top: 1px solid #eaeaea;
 border-bottom: 1px solid #eaeaea;
+position: relative;
 }
 .topbar-con {
 justify-content: space-between;
@@ -165,12 +166,11 @@ align-items: center;
  padding-right: 27px;
 font-size: 17px;
 color:#303030;
-position: relative;
 }
 nav>ul>li:hover{
 font-weight: 700;
 }
-nav>ul>li::after{
+/* nav>ul>li::after{
 content: "";
 position: absolute;
 width: 0; height: 2px;
@@ -180,6 +180,24 @@ transition: 0.3s;
 }
 nav>ul>li:hover::after{
 width: 100%;
+} */
+nav > ul > li::after {
+content: "";
+width: 100%; height: 2px;
+background-color: #c40f39;
+position: absolute;
+left: 0; bottom: 0;
+}
+.menu02 {
+width: 100%; height: 400px;
+background-color: orange;
+position: absolute;
+top: 100%;
+left: 0;
+}
+.menu02 ul {
+    display: flex;
+    flex-direction: column;
 }
 .header-util {
 align-self: center;
