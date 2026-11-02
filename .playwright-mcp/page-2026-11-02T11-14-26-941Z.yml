@@ -1,0 +1,643 @@
+- generic [active] [ref=f4e1]:
+  - generic:
+    - link:
+      - /url: https://brand.naver.com/osulloc
+    - link:
+      - /url: https://www.instagram.com/osulloc_official/
+    - link:
+      - /url: https://www.youtube.com/channel/UC27q_WWuOkdyNIr7M_6trvA
+  - generic [ref=f4e2]:
+    - link "본문 바로가기" [ref=f4e3] [cursor=pointer]:
+      - /url: "#container"
+    - link "주메뉴 바로가기" [ref=f4e4] [cursor=pointer]:
+      - /url: "#gnb"
+  - banner [ref=f4e5]:
+    - generic [ref=f4e6]:
+      - heading [level=1] [ref=f4e7]:
+        - link [ref=f4e8] [cursor=pointer]:
+          - /url: /kr/ko
+          - img "오설록" [ref=f4e9]
+      - navigation [ref=f4e10]:
+        - list [ref=f4e11]:
+          - listitem [ref=f4e12]:
+            - paragraph [ref=f4e13]:
+              - link "제품" [ref=f4e14] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/shop/item/list
+            - list [ref=f4e15]:
+              - listitem [ref=f4e16]:
+                - link "티 제품" [ref=f4e17] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop
+                - list [ref=f4e18]:
+                  - listitem [ref=f4e19]:
+                    - link "베스트" [ref=f4e20] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list/best/sale
+                  - listitem [ref=f4e21]:
+                    - link "티 세트" [ref=f4e22] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&line=198
+                  - listitem [ref=f4e23]:
+                    - link "녹차" [ref=f4e24] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&line=197
+                  - listitem [ref=f4e25]:
+                    - link "발효차/홍차" [ref=f4e26] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&line=249
+                  - listitem [ref=f4e27]:
+                    - link "블렌디드티" [ref=f4e28] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&line=196
+                  - listitem [ref=f4e29]:
+                    - link "허브티" [ref=f4e30] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&line=195
+                  - listitem [ref=f4e31]:
+                    - link "말차/밀크티" [ref=f4e32] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&cate=matcha_milk
+                  - listitem [ref=f4e33]:
+                    - link "콤부차/콜드브루 티" [ref=f4e34] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&cate=kom_coldbrew
+              - listitem [ref=f4e35]:
+                - link "티푸드" [ref=f4e36] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=bakery
+                - list [ref=f4e37]:
+                  - listitem [ref=f4e38]:
+                    - link "과자/초콜릿" [ref=f4e39] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=bakery&line=174
+                  - listitem [ref=f4e40]:
+                    - link "베이커리" [ref=f4e41] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=bakery&line=178
+              - listitem [ref=f4e42]:
+                - link "라이프스타일" [ref=f4e43] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=themashop
+                - list [ref=f4e44]:
+                  - listitem [ref=f4e45]:
+                    - link "티웨어" [ref=f4e46] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/teawareshop
+                  - listitem [ref=f4e47]:
+                    - link "스킨케어" [ref=f4e48] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=themashop&line=202
+                  - listitem [ref=f4e49]:
+                    - link "정기배송" [ref=f4e50] [cursor=pointer]:
+                      - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&line=228
+          - listitem [ref=f4e51]:
+            - paragraph [ref=f4e52]:
+              - link [ref=f4e53] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/life/event/view/12413
+                - strong [ref=f4e54]: 블랙프라이데이
+          - listitem [ref=f4e55]:
+            - paragraph [ref=f4e56]:
+              - link "기프트" [ref=f4e57] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/shop/item/gift_new
+          - listitem [ref=f4e58]:
+            - paragraph [ref=f4e59]:
+              - link [ref=f4e60] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/magazine
+                - strong [ref=f4e61]: 티 라이프
+            - list [ref=f4e62]:
+              - listitem [ref=f4e63]:
+                - link [ref=f4e64] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/magazine
+                  - strong [ref=f4e65]: 오설록 매거진
+              - listitem [ref=f4e66]:
+                - link "오설록 헤리티지" [ref=f4e67] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/brandstory
+              - listitem [ref=f4e68]:
+                - link "제주 티뮤지엄" [ref=f4e69] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/store-introduction/2
+              - listitem [ref=f4e70]:
+                - link "티샵과 티하우스" [ref=f4e71] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/store-introduction
+          - listitem [ref=f4e72]:
+            - paragraph [ref=f4e73]:
+              - link "단체 및 기업 구매" [ref=f4e74] [cursor=pointer]:
+                - /url: https://osulloc.biz/
+      - generic [ref=f4e75]:
+        - button "검색 열기" [ref=f4e77] [cursor=pointer]
+        - link [ref=f4e80] [cursor=pointer]:
+          - /url: https://www.osulloc.com/kr/ko/shop/cart
+        - link "이벤트" [ref=f4e81] [cursor=pointer]:
+          - /url: /kr/ko/life/event/list/ing
+        - link "로그인" [ref=f4e82] [cursor=pointer]:
+          - /url: https://www.osulloc.com/kr/ko/login?r=https://www.osulloc.com/
+  - generic [ref=f4e83]:
+    - generic [ref=f4e84]:
+      - button "검색영역 닫기" [ref=f4e85] [cursor=pointer]
+      - generic [ref=f4e87]:
+        - textbox "1년 만에 돌아온 블랙프라이데이! 매일 하루특가 45%" [ref=f4e88]
+        - button "검색하기" [ref=f4e89] [cursor=pointer]
+    - generic [ref=f4e91]:
+      - generic [ref=f4e92]:
+        - heading "인기 검색어" [level=3] [ref=f4e94]
+        - list [ref=f4e95]:
+          - listitem [ref=f4e96]: 인기 검색어가 없습니다.
+      - generic [ref=f4e97]:
+        - generic [ref=f4e98]:
+          - heading "최근 검색어" [level=3] [ref=f4e99]
+          - button "전체삭제" [ref=f4e100] [cursor=pointer]
+        - list [ref=f4e101]:
+          - listitem [ref=f4e102]: 최근 검색어가 없습니다.
+      - generic [ref=f4e103]:
+        - list
+  - complementary [ref=f4e104]:
+    - button "메뉴 닫기" [ref=f4e105] [cursor=pointer]
+    - link "로그인" [ref=f4e109] [cursor=pointer]:
+      - /url: https://www.osulloc.com/kr/ko/login?r=https://www.osulloc.com/
+    - list [ref=f4e111]:
+      - listitem [ref=f4e112]:
+        - link "제품" [ref=f4e113] [cursor=pointer]:
+          - /url: https://www.osulloc.com/kr/ko/shop/item/list
+      - listitem [ref=f4e114]:
+        - link [ref=f4e115] [cursor=pointer]:
+          - /url: https://www.osulloc.com/kr/ko/life/event/view/12413
+          - strong [ref=f4e116]: 블랙프라이데이
+      - listitem [ref=f4e117]:
+        - link "기프트" [ref=f4e118] [cursor=pointer]:
+          - /url: https://www.osulloc.com/kr/ko/shop/item/gift_new
+      - listitem [ref=f4e119]:
+        - link [ref=f4e120] [cursor=pointer]:
+          - /url: https://www.osulloc.com/kr/ko/magazine
+          - strong [ref=f4e121]: 티 라이프
+      - listitem [ref=f4e122]:
+        - link "단체 및 기업 구매" [ref=f4e123] [cursor=pointer]:
+          - /url: https://osulloc.biz/
+    - generic [ref=f4e125]:
+      - link "매장찾기" [ref=f4e127] [cursor=pointer]:
+        - /url: https://www.osulloc.com/kr/ko/store-introduction
+      - link "공지사항" [ref=f4e129] [cursor=pointer]:
+        - /url: https://www.osulloc.com/kr/ko/cs/notice
+      - link "고객센터" [ref=f4e131] [cursor=pointer]:
+        - /url: https://www.osulloc.com/kr/ko/cs
+      - link "뷰티포인트 추후 적립" [ref=f4e133] [cursor=pointer]:
+        - /url: https://www.osulloc.com/kr/ko/login?r=https://www.osulloc.com/kr/ko/beautypoint/credit
+  - main [ref=f4e134]:
+    - generic [ref=f4e136]:
+      - generic:
+        - button "Previous slide" [ref=f4e137] [cursor=pointer]:
+          - generic [ref=f4e138]: 이전 배너 보기
+        - button "Next slide" [ref=f4e139] [cursor=pointer]:
+          - generic [ref=f4e140]: 다음 배너 보기
+      - generic [ref=f4e141]:
+        - group "2 / 3" [ref=f4e148]:
+          - link "손종원 셰프와 함께한 <br>블렌디드 티 ~33% 10.15 - 11.15 손종원 셰프와 함께한 블렌디드 티 ~33% 사은품 + 쿠폰 + 뷰티포인트 + 미식 체험권까지! 자세히 보기" [ref=f4e149] [cursor=pointer]:
+            - /url: /kr/ko/life/event/view/12412
+            - generic [ref=f4e151]:
+              - img "손종원 셰프와 함께한 <br>블렌디드 티 ~33%"
+            - generic:
+              - generic:
+                - paragraph:
+                  - generic:
+                    - emphasis: 10.15 - 11.15
+                - paragraph:
+                  - generic:
+                    - emphasis: 손종원 셰프와 함께한
+                  - generic:
+                    - emphasis: 블렌디드 티 ~33%
+                - paragraph:
+                  - generic:
+                    - emphasis: 사은품 + 쿠폰 + 뷰티포인트 + 미식 체험권까지!
+            - paragraph [ref=f4e152]:
+              - generic [ref=f4e153]: 자세히 보기
+        - group "3 / 3" [ref=f4e154]:
+          - link "11월 출석체크 11.01 - 11.30 11월 출석체크 출첵만으로 얻을 수 있는 혜택! 자세히 보기" [ref=f4e155] [cursor=pointer]:
+            - /url: /kr/ko/life/event/view/12426
+            - generic [ref=f4e157]:
+              - img "11월 출석체크"
+            - generic:
+              - generic:
+                - paragraph:
+                  - generic:
+                    - emphasis: 11.01 - 11.30
+                - paragraph:
+                  - generic:
+                    - emphasis: 11월 출석체크
+                - paragraph:
+                  - generic:
+                    - emphasis: 출첵만으로 얻을 수 있는 혜택!
+            - paragraph [ref=f4e158]:
+              - generic [ref=f4e159]: 자세히 보기
+        - group "1 / 3" [ref=f4e142]:
+          - link "일 년만에 돌아온, <br>오설록 블랙 프라이데이 11.02 - 11.16 일 년만에 돌아온, 오설록 블랙 프라이데이 매일 10시, 20시 선착순 50% 쿠폰에 도전하세요 자세히 보기" [ref=f4e143] [cursor=pointer]:
+            - /url: /kr/ko/life/event/view/12413
+            - generic [ref=f4e145]:
+              - img "일 년만에 돌아온, <br>오설록 블랙 프라이데이"
+            - generic:
+              - generic:
+                - paragraph:
+                  - generic:
+                    - emphasis: 11.02 - 11.16
+                - paragraph:
+                  - generic:
+                    - emphasis: 일 년만에 돌아온,
+                  - generic:
+                    - emphasis: 오설록 블랙 프라이데이
+                - paragraph:
+                  - generic:
+                    - emphasis: 매일 10시, 20시 선착순 50% 쿠폰에 도전하세요
+            - paragraph [ref=f4e146]:
+              - generic [ref=f4e147]: 자세히 보기
+    - generic [ref=f4e160]:
+      - generic [ref=f4e161]:
+        - paragraph [ref=f4e162]: BEST & NEW
+        - link "BEST 상품 목록으로 이동 전체 보기" [ref=f4e163] [cursor=pointer]:
+          - /url: /kr/ko/shop/item/list/best/sale
+          - generic [ref=f4e164]: BEST 상품 목록으로 이동
+          - text: 전체 보기
+      - generic [ref=f4e166]:
+        - group "2 / 12" [ref=f4e277]:
+          - link [ref=f4e279] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22238
+            - img "삼다 꿀배 + 동백꽃 티 + 영귤 티" [ref=f4e280]
+          - link "삼다 꿀배 + 동백꽃 티 + 영귤 티 33,000원 -11,000원 22,000원" [ref=f4e282] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22238
+            - paragraph [ref=f4e283]: 삼다 꿀배 + 동백꽃 티 + 영귤 티
+            - generic [ref=f4e284]:
+              - deletion [ref=f4e285]: 33,000원
+              - generic [ref=f4e286]: "-11,000원"
+              - generic [ref=f4e287]: 22,000원
+        - group "3 / 12" [ref=f4e288]:
+          - link [ref=f4e290] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22237
+            - img "삼다 꿀배 + 동백꽃 티 + 피치 티" [ref=f4e291]
+          - link "삼다 꿀배 + 동백꽃 티 + 피치 티 33,000원 -11,000원 22,000원" [ref=f4e293] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22237
+            - paragraph [ref=f4e294]: 삼다 꿀배 + 동백꽃 티 + 피치 티
+            - generic [ref=f4e295]:
+              - deletion [ref=f4e296]: 33,000원
+              - generic [ref=f4e297]: "-11,000원"
+              - generic [ref=f4e298]: 22,000원
+        - group "4 / 12" [ref=f4e167]:
+          - link [ref=f4e169] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/21748
+            - img "랑드샤 베스트 티 4종 세트" [ref=f4e170]
+          - link "랑드샤 베스트 티 4종 세트 39,500원 20% 31,600원" [ref=f4e172] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/21748
+            - paragraph [ref=f4e173]: 랑드샤 베스트 티 4종 세트
+            - generic [ref=f4e174]:
+              - deletion [ref=f4e175]: 39,500원
+              - generic [ref=f4e176]: 20%
+              - generic [ref=f4e177]: 31,600원
+        - group "5 / 12" [ref=f4e178]:
+          - link [ref=f4e180] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22058
+            - img "[무카페인] 티 에디션 허브 가든 6종 24입" [ref=f4e181]
+          - link "[무카페인] 티 에디션 허브 가든 6종 24입 48,000원 20% 38,400원" [ref=f4e183] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22058
+            - paragraph [ref=f4e184]: "[무카페인] 티 에디션 허브 가든 6종 24입"
+            - generic [ref=f4e185]:
+              - deletion [ref=f4e186]: 48,000원
+              - generic [ref=f4e187]: 20%
+              - generic [ref=f4e188]: 38,400원
+        - group "6 / 12" [ref=f4e189]:
+          - link [ref=f4e191] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/21781
+            - img "[화이트 보자기] 프리미엄 티 컬렉션 10종 40입" [ref=f4e192]
+          - link "[화이트 보자기] 프리미엄 티 컬렉션 10종 40입 42,000원 22% 32,760원" [ref=f4e194] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/21781
+            - paragraph [ref=f4e195]: "[화이트 보자기] 프리미엄 티 컬렉션 10종 40입"
+            - generic [ref=f4e196]:
+              - deletion [ref=f4e197]: 42,000원
+              - generic [ref=f4e198]: 22%
+              - generic [ref=f4e199]: 32,760원
+        - group "7 / 12" [ref=f4e200]:
+          - link [ref=f4e202] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/21740
+            - img "제주 말차 밀크티" [ref=f4e203]
+          - link "제주 말차 밀크티 13,000원 -3,100원 9,900원" [ref=f4e205] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/21740
+            - paragraph [ref=f4e206]: 제주 말차 밀크티
+            - generic [ref=f4e207]:
+              - deletion [ref=f4e208]: 13,000원
+              - generic [ref=f4e209]: "-3,100원"
+              - generic [ref=f4e210]: 9,900원
+        - group "8 / 12" [ref=f4e211]:
+          - link [ref=f4e213] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/21864
+            - img "[무카페인] 피치 캐모마일" [ref=f4e214]
+          - link "[무카페인] 피치 캐모마일 11,000원 -2,200원 8,800원" [ref=f4e216] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/21864
+            - paragraph [ref=f4e217]: "[무카페인] 피치 캐모마일"
+            - generic [ref=f4e218]:
+              - deletion [ref=f4e219]: 11,000원
+              - generic [ref=f4e220]: "-2,200원"
+              - generic [ref=f4e221]: 8,800원
+        - group "9 / 12" [ref=f4e222]:
+          - link [ref=f4e224] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/17066
+            - img "동백이 피는 곶자왈 20입" [ref=f4e225]
+          - link "동백이 피는 곶자왈 20입 27,000원 -8,100원 18,900원" [ref=f4e227] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/17066
+            - paragraph [ref=f4e228]: 동백이 피는 곶자왈 20입
+            - generic [ref=f4e229]:
+              - deletion [ref=f4e230]: 27,000원
+              - generic [ref=f4e231]: "-8,100원"
+              - generic [ref=f4e232]: 18,900원
+        - group "10 / 12" [ref=f4e233]:
+          - link [ref=f4e235] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/bakery/22154
+            - img "[미피] 스윗 티 밀크 스프레드 세트" [ref=f4e236]
+          - link "[미피] 스윗 티 밀크 스프레드 세트 29,000원 32% 19,720원" [ref=f4e238] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/bakery/22154
+            - paragraph [ref=f4e239]: "[미피] 스윗 티 밀크 스프레드 세트"
+            - generic [ref=f4e240]:
+              - deletion [ref=f4e241]: 29,000원
+              - generic [ref=f4e242]: 32%
+              - generic [ref=f4e243]: 19,720원
+        - group "11 / 12" [ref=f4e244]:
+          - link [ref=f4e246] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22175
+            - img "[미피] 랑드샤 티타임 세트" [ref=f4e247]
+          - link "[미피] 랑드샤 티타임 세트 114,000원 30% 79,800원" [ref=f4e249] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22175
+            - paragraph [ref=f4e250]: "[미피] 랑드샤 티타임 세트"
+            - generic [ref=f4e251]:
+              - deletion [ref=f4e252]: 114,000원
+              - generic [ref=f4e253]: 30%
+              - generic [ref=f4e254]: 79,800원
+        - group "12 / 12" [ref=f4e255]:
+          - link [ref=f4e257] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22239
+            - img "찬물 3종 + 보틀 기획 세트" [ref=f4e258]
+          - link "찬물 3종 + 보틀 기획 세트 28,500원 31% 19,665원" [ref=f4e260] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/teashop/22239
+            - paragraph [ref=f4e261]: 찬물 3종 + 보틀 기획 세트
+            - generic [ref=f4e262]:
+              - deletion [ref=f4e263]: 28,500원
+              - generic [ref=f4e264]: 31%
+              - generic [ref=f4e265]: 19,665원
+        - group "1 / 12" [ref=f4e266]:
+          - generic [ref=f4e267]:
+            - link [ref=f4e268] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/bakery/22253
+              - img "말차 소금빵 칩" [ref=f4e269]
+            - generic [ref=f4e270]: NEW
+          - link "말차 소금빵 칩 7,500원" [ref=f4e273] [cursor=pointer]:
+            - /url: /kr/ko/shop/item/bakery/22253
+            - paragraph [ref=f4e274]: 말차 소금빵 칩
+            - generic [ref=f4e275]: 7,500원
+    - generic [ref=f4e299]:
+      - paragraph [ref=f4e301]: 화제의 SNS 냉침 블랙티 밀크티!🥛
+      - generic [ref=f4e302]:
+        - link [ref=f4e303] [cursor=pointer]:
+          - /url: https://www.osulloc.com/kr/ko/shop/item/list?category=teashop&line=249
+          - img "화제의 SNS 냉침 블랙티 밀크티!🥛" [ref=f4e305]
+        - list [ref=f4e307]:
+          - group "1 / 8" [ref=f4e308]:
+            - link [ref=f4e311] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21665
+              - img "티 베리에이션 오 6종 36입" [ref=f4e312]
+            - link "티 베리에이션 오 6종 36입 30,000원 15% 25,500원" [ref=f4e315] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21665
+              - paragraph [ref=f4e316]: 티 베리에이션 오 6종 36입
+              - generic [ref=f4e317]:
+                - deletion [ref=f4e318]: 30,000원
+                - generic [ref=f4e319]: 15%
+                - generic [ref=f4e320]: 25,500원
+          - group "2 / 8" [ref=f4e321]:
+            - link [ref=f4e324] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/22206
+              - img "딜라이트 컬렉션 오" [ref=f4e325]
+            - link "딜라이트 컬렉션 오 38,000원 20% 30,400원" [ref=f4e328] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/22206
+              - paragraph [ref=f4e329]: 딜라이트 컬렉션 오
+              - generic [ref=f4e330]:
+                - deletion [ref=f4e331]: 38,000원
+                - generic [ref=f4e332]: 20%
+                - generic [ref=f4e333]: 30,400원
+          - group "3 / 8" [ref=f4e334]:
+            - link [ref=f4e337] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/15244
+              - img "피치 블랙티" [ref=f4e338]
+            - link "피치 블랙티 11,000원 20% 8,800원" [ref=f4e341] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/15244
+              - paragraph [ref=f4e342]: 피치 블랙티
+              - generic [ref=f4e343]:
+                - deletion [ref=f4e344]: 11,000원
+                - generic [ref=f4e345]: 20%
+                - generic [ref=f4e346]: 8,800원
+          - group "4 / 8" [ref=f4e347]:
+            - link [ref=f4e350] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21729
+              - img "마롱 글라세 블랙티" [ref=f4e351]
+            - link "마롱 글라세 블랙티 11,000원 20% 8,800원" [ref=f4e354] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21729
+              - paragraph [ref=f4e355]: 마롱 글라세 블랙티
+              - generic [ref=f4e356]:
+                - deletion [ref=f4e357]: 11,000원
+                - generic [ref=f4e358]: 20%
+                - generic [ref=f4e359]: 8,800원
+          - group "5 / 8" [ref=f4e360]:
+            - link [ref=f4e363] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21884
+              - img "베리 바닐라 그린티" [ref=f4e364]
+            - link "베리 바닐라 그린티 11,000원 20% 8,800원" [ref=f4e367] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21884
+              - paragraph [ref=f4e368]: 베리 바닐라 그린티
+              - generic [ref=f4e369]:
+                - deletion [ref=f4e370]: 11,000원
+                - generic [ref=f4e371]: 20%
+                - generic [ref=f4e372]: 8,800원
+          - group "6 / 8" [ref=f4e373]:
+            - link [ref=f4e376] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21931
+              - img "마롱 크림 블랙티 20입" [ref=f4e377]
+            - link "마롱 크림 블랙티 20입 27,000원 50% 13,500원" [ref=f4e380] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21931
+              - paragraph [ref=f4e381]: 마롱 크림 블랙티 20입
+              - generic [ref=f4e382]:
+                - deletion [ref=f4e383]: 27,000원
+                - generic [ref=f4e384]: 50%
+                - generic [ref=f4e385]: 13,500원
+          - group "7 / 8" [ref=f4e386]:
+            - link [ref=f4e389] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21933
+              - img "무화과 애플 블랙티 20입" [ref=f4e390]
+            - link "무화과 애플 블랙티 20입 27,000원 -8,100원 18,900원" [ref=f4e393] [cursor=pointer]:
+              - /url: /kr/ko/shop/item/teashop/21933
+              - paragraph [ref=f4e394]: 무화과 애플 블랙티 20입
+              - generic [ref=f4e395]:
+                - deletion [ref=f4e396]: 27,000원
+                - generic [ref=f4e397]: "-8,100원"
+                - generic [ref=f4e398]: 18,900원
+          - group "8 / 8" [ref=f4e399]
+    - generic [ref=f4e403]:
+      - generic [ref=f4e404]:
+        - heading "WEEKLY ISSUE PICK" [level=3] [ref=f4e406]
+        - link "오늘만 이 가격 귀여움에 달콤함을 더할 시간 미피와 함께하는 기분 좋은 하루 [미피] 스윗 티 밀크 스프레드 세트 29,000원 32% 19,720원" [ref=f4e407] [cursor=pointer]:
+          - /url: /kr/ko/shop/item/bakery/22154
+          - img "오늘만 이 가격" [ref=f4e410]
+          - generic [ref=f4e412]:
+            - heading "귀여움에 달콤함을 더할 시간 미피와 함께하는 기분 좋은 하루" [level=3] [ref=f4e414]
+            - generic [ref=f4e415]:
+              - paragraph [ref=f4e416]: "[미피] 스윗 티 밀크 스프레드 세트"
+              - generic [ref=f4e417]:
+                - deletion [ref=f4e418]: 29,000원
+                - generic [ref=f4e419]: 32%
+                - generic [ref=f4e420]: 19,720원
+      - generic [ref=f4e421]:
+        - heading "OSULLOC NOW" [level=3] [ref=f4e423]
+        - link [ref=f4e424] [cursor=pointer]:
+          - /url: https://www.osulloc.com/kr/ko/shop/item/bakery/17804
+          - img "OSULLOC NOW" [ref=f4e427]
+          - generic [ref=f4e429]:
+            - heading "이달의 베스트 리뷰" [level=3] [ref=f4e431]
+            - paragraph [ref=f4e433]: 시그니처 비스킷
+    - generic [ref=f4e434]:
+      - generic [ref=f4e435]:
+        - paragraph [ref=f4e436]: EXPLORE OUR STORES
+        - link "오설록 매장 소개 목록 페이지로 이동 전체 보기" [ref=f4e437] [cursor=pointer]:
+          - /url: /kr/ko/store-introduction
+          - generic [ref=f4e438]: 오설록 매장 소개 목록 페이지로 이동
+          - text: 전체 보기
+      - generic [ref=f4e440]:
+        - group "8 / 8" [ref=f4e445] [cursor=pointer]:
+          - generic:
+            - generic:
+              - img "티하우스 인천공항점 (신세계면세점)"
+          - paragraph [ref=f4e446]: 티하우스 인천공항점 (신세계면세점)
+        - group "1 / 8" [ref=f4e447] [cursor=pointer]:
+          - img "오설록 1979" [ref=f4e450]
+          - paragraph [ref=f4e451]: 오설록 1979
+        - group "2 / 8" [ref=f4e452] [cursor=pointer]:
+          - img "제주 오설록 티뮤지엄" [ref=f4e455]
+          - paragraph [ref=f4e456]: 제주 오설록 티뮤지엄
+        - group "3 / 8" [ref=f4e457] [cursor=pointer]:
+          - img "티하우스 북촌점" [ref=f4e460]
+          - paragraph [ref=f4e461]: 티하우스 북촌점
+        - group "4 / 8" [ref=f4e462] [cursor=pointer]:
+          - img "티하우스 용산파크점" [ref=f4e465]
+          - paragraph [ref=f4e466]: 티하우스 용산파크점
+        - group "5 / 8" [ref=f4e467] [cursor=pointer]:
+          - generic:
+            - generic:
+              - img "티하우스 MMCA"
+          - paragraph [ref=f4e468]: 티하우스 MMCA
+        - group "6 / 8" [ref=f4e441] [cursor=pointer]:
+          - generic:
+            - generic:
+              - img "티하우스 해운대점"
+          - paragraph [ref=f4e442]: 티하우스 해운대점
+        - group "7 / 8" [ref=f4e443] [cursor=pointer]:
+          - generic:
+            - generic:
+              - img "티하우스 김포공항점"
+          - paragraph [ref=f4e444]: 티하우스 김포공항점
+    - generic [ref=f4e471]:
+      - paragraph [ref=f4e473]: BRAND STORY
+      - link "TEA FROM JEJU ISLAND TEA FROM JEJU ISLAND":
+        - /url: /kr/ko/brandstory
+        - generic:
+          - img "TEA FROM JEJU ISLAND"
+        - paragraph: TEA FROM JEJU ISLAND
+  - button "페이지 위로 가기" [ref=f4e474] [cursor=pointer]
+  - contentinfo [ref=f4e476]:
+    - generic [ref=f4e477]:
+      - generic [ref=f4e478]:
+        - img "오설록" [ref=f4e480]
+        - navigation [ref=f4e481]:
+          - generic [ref=f4e482]:
+            - heading "고객 상담 센터/주문배송 문의" [level=2] [ref=f4e483]
+            - list [ref=f4e484]:
+              - listitem [ref=f4e485]: 080-805-5555
+              - listitem [ref=f4e486]:
+                - link "help@osulloc.com" [ref=f4e487] [cursor=pointer]:
+                  - /url: mailto:help@osulloc.com
+              - listitem [ref=f4e488]: 평일 09:00 - 18:00
+              - listitem [ref=f4e489]: 점심 (12:00 - 13:00)
+          - generic [ref=f4e490]:
+            - heading "특판 및 대량구매" [level=2] [ref=f4e491]
+            - list [ref=f4e492]:
+              - listitem [ref=f4e493]:
+                - link "mall@osulloc.com" [ref=f4e494] [cursor=pointer]:
+                  - /url: mailto:mall@osulloc.com
+              - listitem [ref=f4e495]: "카카오톡 ID : osullocmall"
+              - listitem [ref=f4e496]: 평일 09:30 - 17:00
+              - listitem [ref=f4e497]: 점심 (11:30 - 13:00)
+          - generic [ref=f4e498]:
+            - heading "회원 혜택" [level=2] [ref=f4e499]
+            - list [ref=f4e500]:
+              - listitem [ref=f4e501]:
+                - link "1:1 문의" [ref=f4e502] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/mypage/qna
+              - listitem [ref=f4e503]:
+                - link "오설록 멤버십 혜택" [ref=f4e504] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/cs/member/benefit
+              - listitem [ref=f4e505]:
+                - link "뷰티포인트 추후적립" [ref=f4e506] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko/beautypoint/credit
+          - generic [ref=f4e507]:
+            - heading "소셜미디어" [level=2] [ref=f4e508]
+            - list [ref=f4e509]:
+              - listitem [ref=f4e510]:
+                - link "카카오톡 플러스친구" [ref=f4e511] [cursor=pointer]:
+                  - /url: https://pf.kakao.com/_iAIau
+              - listitem [ref=f4e512]:
+                - link "인스타그램" [ref=f4e513] [cursor=pointer]:
+                  - /url: https://www.instagram.com/osulloc_official/
+              - listitem [ref=f4e514]:
+                - link "유튜브" [ref=f4e515] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UC27q_WWuOkdyNIr7M_6trvA
+              - listitem [ref=f4e516]:
+                - link "틱톡" [ref=f4e517] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@osulloc_official
+              - listitem [ref=f4e518]:
+                - link "X(구 트위터)" [ref=f4e519] [cursor=pointer]:
+                  - /url: https://twitter.com/osullocofficial
+          - generic [ref=f4e520]:
+            - heading "LANGUAGE" [level=2] [ref=f4e521]
+            - list [ref=f4e522]:
+              - listitem [ref=f4e523]:
+                - link "KOREAN" [ref=f4e524] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/ko
+              - listitem [ref=f4e525]:
+                - link "ENGLISH" [ref=f4e526] [cursor=pointer]:
+                  - /url: https://us.osulloc.com
+              - listitem [ref=f4e527]:
+                - link "CHINESE(中文)" [ref=f4e528] [cursor=pointer]:
+                  - /url: https://www.osulloc.com/kr/zh
+        - generic [ref=f4e529]:
+          - heading "공지사항" [level=2] [ref=f4e530]
+          - list [ref=f4e531]:
+            - listitem [ref=f4e532]:
+              - link "[공지] 반품 배송비 정책 변경 안내" [ref=f4e533] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/cs/notice/news/6375
+            - listitem [ref=f4e534]:
+              - link "오설록 일부 케이크 소비자가 조정 안내" [ref=f4e535] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/cs/notice/news/6374
+            - listitem [ref=f4e536]:
+              - link "오설록 개인정보처리방침 변경 안내(26.09.04)" [ref=f4e537] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/cs/notice/news/6373
+          - link "더 보기" [ref=f4e538] [cursor=pointer]:
+            - /url: https://www.osulloc.com/kr/ko/cs/notice
+      - generic [ref=f4e539]:
+        - navigation [ref=f4e540]:
+          - list [ref=f4e541]:
+            - listitem [ref=f4e542]:
+              - link "회사소개" [ref=f4e543] [cursor=pointer]:
+                - /url: https://www.apgroup.com/int/ko
+            - listitem [ref=f4e544]:
+              - link "서비스 이용약관" [ref=f4e545] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/misc/terms
+            - listitem [ref=f4e546]:
+              - link "개인정보 처리방침" [ref=f4e547] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/misc/statement
+            - listitem [ref=f4e548]:
+              - link "영상정보 처리방침" [ref=f4e549] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/misc/procedures
+            - listitem [ref=f4e550]:
+              - link "전자공고" [ref=f4e551] [cursor=pointer]:
+                - /url: https://www.osulloc.com/kr/ko/cs/notice/announce
+            - listitem [ref=f4e552]:
+              - link "AP & 제휴사 임직원 인증" [ref=f4e553] [cursor=pointer]:
+                - /url: javascript:void(0);
+          - generic [ref=f4e554]:
+            - paragraph [ref=f4e555]: (주)오설록
+            - paragraph [ref=f4e556]: "대표이사: 서혁제"
+            - paragraph [ref=f4e557]: "주소: 제주특별자치도 서귀포시 안덕면 신화역사로 15 (오설록 티뮤지엄)"
+            - paragraph [ref=f4e558]: "사업자등록번호: 390-87-01499"
+            - paragraph [ref=f4e559]: "통신판매업신고번호: 2024-제주안덕-0075"
+            - paragraph [ref=f4e560]: "호스팅제공자: (주)오설록"
+            - paragraph [ref=f4e561]:
+              - link "사업자 정보 확인 >" [ref=f4e562] [cursor=pointer]:
+                - /url: https://www.ftc.go.kr/info/bizinfo/communicationViewPopup.jsp?wrkr_no=3908701499
+          - paragraph [ref=f4e563]: (주)오설록은 오설록 브랜드를 제외한 입점 브랜드에 대해서는 통신판매중개자이며 통신판매의 당사자가 아닙니다. 따라서 입점판매자가 등록한 상품정보 및 거래에 대해서는 책임을 지지 않습니다.
+        - generic [ref=f4e564]:
+          - heading "NHN KCP 구매안전(에스크로)서비스" [level=3] [ref=f4e565]
+          - generic [ref=f4e566] [cursor=pointer]:
+            - img "에스크로 가입사실 확인" [ref=f4e567]
+            - paragraph [ref=f4e568]: 고객님의 안전거래를 위해 현금 등으로 결제 시 저희 쇼핑몰에 가입한 NHN KCP의 구매안전서비스를 이용하실 수 있습니다.

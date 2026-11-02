@@ -1,0 +1,13 @@
+[     976ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s610a19cewf693d529pf324840bm6169d9b4m.js:0
+[     997ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[     999ms] [LOG] index 0 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    1000ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    1000ms] [LOG] index 1 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    1000ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    1000ms] [LOG] index 2 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    1002ms] [LOG] {loop: true} @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    1025ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s610a19cewf693d529pf324840bm6169d9b4m.js:0
+[    1131ms] [LOG] bootstap @ https://cdn.shopify.com/extensions/01a19c08-1274-7fd7-9bc0-e2bf8221ecbe/gift-box-builder-1-505/assets/easy-bundle-min.js:0
+[    1182ms] [LOG] ChannelIO script loaded with plugin key: 4a7023e0-203e-430b-bd7e-cf76617bfc5d @ https://kr.bluebottlecoffee.com/:5599
+[    3415ms] [INFO] pageView naver @ https://kr.bluebottlecoffee.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-38568189@25/sandbox/modern/:32
+[    3418ms] [INFO] pageView @ https://kr.bluebottlecoffee.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-36733181@2/sandbox/modern/:24

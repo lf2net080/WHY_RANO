@@ -1,0 +1,28 @@
+[    7307ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-cR-KgeoKbD0MD0ajUOTaVQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:'. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked. @ https://www.google.com/search?gs_ssp=eJzj4tLP1TcwLjA0KkxRYDRgdGDw4nm9Y8rrxSteb97ytrsBAJNEDIo&q=%EB%B8%94%EB%A3%A8%EB%B3%B4%ED%8B%80&oq=%EB%B8%94%EB%A3%A8%EB%B3%B4%ED%8B%80&gs_lcrp=EgZjaHJvbWUqEwgBEC4YgwEYxwEYsQMY0QMYgAQyEAgAEAAYgwEY4wIYsQMYgAQyEwgBEC4YgwEYxwEYsQMY0QMYgAQyBwgCEAAYgAQyBwgDEAAYgAQyBwgEEAAYgAQyBwgFEAAYgAQyBggGEEUYPTIGCAcQRRg90gEIMzg3NWowajKoAgCwAgE&sourceid=chrome&ie=UTF-8:0
+[    9533ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    9533ms] [LOG] index 0 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    9533ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    9533ms] [LOG] index 1 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    9533ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    9533ms] [LOG] index 2 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    9536ms] [LOG] {loop: true} @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    9686ms] [LOG] bootstap @ https://cdn.shopify.com/extensions/01a19c08-1274-7fd7-9bc0-e2bf8221ecbe/gift-box-builder-1-505/assets/easy-bundle-min.js:0
+[    9749ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s610a19cewf693d529pf324840bm6169d9b4m.js:0
+[    9775ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s610a19cewf693d529pf324840bm6169d9b4m.js:0
+[    9806ms] [LOG] ChannelIO script loaded with plugin key: 4a7023e0-203e-430b-bd7e-cf76617bfc5d @ https://kr.bluebottlecoffee.com/?srsltid=AYCX9vLTDHKX6giDBMZtTt-QG8c-aMI2o_55okcLSbJuk6jSvU4cjY3p:5599
+[   11336ms] [INFO] pageView naver @ https://kr.bluebottlecoffee.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-38568189@25/sandbox/modern/?srsltid=AYCX9vLTDHKX6giDBMZtTt-QG8c-aMI2o_55okcLSbJuk6jSvU4cjY3p:32
+[   11343ms] [INFO] pageView @ https://kr.bluebottlecoffee.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-36733181@2/sandbox/modern/?srsltid=AYCX9vLTDHKX6giDBMZtTt-QG8c-aMI2o_55okcLSbJuk6jSvU4cjY3p:24
+[   14526ms] [WARNING] Failed parsing 'srcset' attribute value since its 'w' descriptor is invalid. @ :0
+[   14527ms] [WARNING] Dropped srcset candidate "//kr.bluebottlecoffee.com/cdn/shop/files/M1_Ceramics_Collection_Page_Mobile6.jpg?v=1792651499" @ :0
+[   14527ms] [WARNING] Failed parsing 'srcset' attribute value since its 'w' descriptor is invalid. @ :0
+[   14527ms] [WARNING] Dropped srcset candidate "//kr.bluebottlecoffee.com/cdn/shop/files/M1_Ceramics_Collection_Page_Mobile6.jpg?v=1792651499" @ :0
+[   14527ms] [WARNING] Failed parsing 'srcset' attribute value since its 'w' descriptor is invalid. @ :0
+[   14527ms] [WARNING] Dropped srcset candidate "//kr.bluebottlecoffee.com/cdn/shop/files/M1_Ceramics_Collection_Page_Mobile6.jpg?v=1792651499" @ :0
+[   14596ms] [LOG] 2 @ https://kr.bluebottlecoffee.com/collections/2026-bluebottle-holiday-collection:5091
+[   14901ms] [LOG] Gift Box Builder @ https://cdn.shopify.com/extensions/01a19bed-34b0-7584-aac9-99cea902a469/gift-box-builder-1-504/assets/easy-bundle-min.js:34
+[   14908ms] [LOG] bootstap @ https://cdn.shopify.com/extensions/01a19bed-34b0-7584-aac9-99cea902a469/gift-box-builder-1-504/assets/easy-bundle-min.js:0
+[   14956ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s610a19cewf693d529pf324840bm6169d9b4m.js:0
+[   15089ms] [LOG] ChannelIO script loaded with plugin key: 4a7023e0-203e-430b-bd7e-cf76617bfc5d @ https://kr.bluebottlecoffee.com/collections/2026-bluebottle-holiday-collection:5708
+[   15442ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s610a19cewf693d529pf324840bm6169d9b4m.js:0
+[   16706ms] [INFO] pageView @ https://kr.bluebottlecoffee.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-36733181@2/sandbox/modern/collections/2026-bluebottle-holiday-collection:24
+[   16845ms] [INFO] pageView naver @ https://kr.bluebottlecoffee.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-38568189@25/sandbox/modern/collections/2026-bluebottle-holiday-collection:32

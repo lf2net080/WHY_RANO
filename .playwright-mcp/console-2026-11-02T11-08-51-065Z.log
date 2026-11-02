@@ -1,0 +1,11 @@
+[   24797ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-wgYrfAQuByHj0_DWY5YlIQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:'. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked. @ https://www.google.com/search?q=%EC%98%A4%EC%84%A4%EB%A1%9D&oq=%EC%98%A4%EC%84%A4%EB%A1%9D&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCDI5MTlqMGoyqAIAsAIB&sourceid=chrome&ie=UTF-8:0
+[   30158ms] [LOG] IMQAMpmAgent javascript init @ https://image.osulloc.com/kr/ko/static_renew/js/webview-agent.js:0
+[   30158ms] [LOG] [IMQA Bridge] cannot connect @ https://image.osulloc.com/kr/ko/static_renew/js/webview-agent.js:0
+[   31148ms] [ERROR] Framing 'https://t1.kakaocdn.net/' violates the following Content Security Policy directive: "frame-src 'self' https://postcode.map.kakao.com https://www.facebook.com *.iamport.kr *.osulloc.com https://kn.acrosspf.com https://kn.acrosspf.com *.doubleclick.net *.criteo.com https://t1.daumcdn.net https://www.googletagmanager.com player.vimeo.com". The request has been blocked.
+ @ https://t1.daumcdn.net/:0
+[   34166ms] [ERROR] Framing 'https://act.ds.kakao.com/' violates the following Content Security Policy directive: "frame-src 'self' https://postcode.map.kakao.com https://www.facebook.com *.iamport.kr *.osulloc.com https://kn.acrosspf.com https://kn.acrosspf.com *.doubleclick.net *.criteo.com https://t1.daumcdn.net https://www.googletagmanager.com player.vimeo.com". The request has been blocked.
+ @ https://cdn.megadata.co.kr/:0
+[   34345ms] [ERROR] Framing 'https://google.mediacategory.com/' violates the following Content Security Policy directive: "frame-src 'self' https://postcode.map.kakao.com https://www.facebook.com *.iamport.kr *.osulloc.com https://kn.acrosspf.com https://kn.acrosspf.com *.doubleclick.net *.criteo.com https://t1.daumcdn.net https://www.googletagmanager.com player.vimeo.com". The request has been blocked.
+ @ https://cdn.megadata.co.kr/:0
+[   34365ms] ReferenceError: ga is not defined
+    at window.onload (https://www.osulloc.com/?srsltid=AYCX9vLtWwWMgFMBDhMhMcgI3dT_T6C7ZRPcp6HecOMmZXXLb6MrHZTt:1657:14)

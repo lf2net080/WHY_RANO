@@ -1,0 +1,13 @@
+[    1200ms] [WARNING] Failed parsing 'srcset' attribute value since its 'w' descriptor is invalid. @ :0
+[    1200ms] [WARNING] Dropped srcset candidate "//kr.bluebottlecoffee.com/cdn/shop/files/M1_Ceramics_Collection_Page_Mobile6.jpg?v=1792651499" @ :0
+[    1200ms] [WARNING] Failed parsing 'srcset' attribute value since its 'w' descriptor is invalid. @ :0
+[    1200ms] [WARNING] Dropped srcset candidate "//kr.bluebottlecoffee.com/cdn/shop/files/M1_Ceramics_Collection_Page_Mobile6.jpg?v=1792651499" @ :0
+[    1200ms] [WARNING] Failed parsing 'srcset' attribute value since its 'w' descriptor is invalid. @ :0
+[    1200ms] [WARNING] Dropped srcset candidate "//kr.bluebottlecoffee.com/cdn/shop/files/M1_Ceramics_Collection_Page_Mobile6.jpg?v=1792651499" @ :0
+[    1393ms] [LOG] 2 @ https://kr.bluebottlecoffee.com/collections/2026-bluebottle-holiday-collection:5091
+[    1707ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s610a19cewf693d529pf324840bm6169d9b4m.js:0
+[    1791ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s610a19cewf693d529pf324840bm6169d9b4m.js:0
+[    1835ms] [LOG] bootstap @ https://cdn.shopify.com/extensions/01a19bed-34b0-7584-aac9-99cea902a469/gift-box-builder-1-504/assets/easy-bundle-min.js:0
+[    2020ms] [LOG] ChannelIO script loaded with plugin key: 4a7023e0-203e-430b-bd7e-cf76617bfc5d @ https://kr.bluebottlecoffee.com/collections/2026-bluebottle-holiday-collection:5708
+[    3521ms] [INFO] pageView @ https://kr.bluebottlecoffee.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-36733181@2/sandbox/modern/collections/2026-bluebottle-holiday-collection:24
+[    3532ms] [INFO] pageView naver @ https://kr.bluebottlecoffee.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-38568189@25/sandbox/modern/collections/2026-bluebottle-holiday-collection:32
