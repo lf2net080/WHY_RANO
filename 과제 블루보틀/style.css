@@ -149,3 +149,38 @@ img {
 .hero-link:hover {
   color:#00a1df;
 }
+/* 3차 과제 */
+.collection {
+  padding: 72px 0;
+}
+.collection-con {
+  display: block;
+}
+.collection-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:0 0 28px;
+}
+.collection-heading h2 {
+  font-size:26px;
+  font-weight:500;
+}
+.collection-row {
+  display:flex;
+  gap:25px;
+}
+.collection-card {
+  width:450px;
+}
+.collection-card img {
+  width:450px;
+}
+.collection-card h3 {
+  font-size:19px;
+  margin:22px 0 9px;
+}
+.collection-card p {
+  font-size:13px;
+  color:#777777;
+}
