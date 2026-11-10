@@ -151,10 +151,10 @@ img {
 }
 /* 3차 과제 */
 .collection {
-  padding: 72px 0;
+  padding:72px 0;
 }
 .collection-con {
-  display: block;
+  display:block;
 }
 .collection-heading {
   display:flex;
@@ -165,6 +165,10 @@ img {
 .collection-heading h2 {
   font-size:26px;
   font-weight:500;
+}
+.collection-heading span {
+  font-size:11px;
+  color:#777777;
 }
 .collection-row {
   display:flex;
