@@ -1,0 +1,16 @@
+
+ /* 문제: 박스 3개를 가로로 정렬하세요. */
+
+.container {
+            background-color: #eeeeee;
+            padding: 20px;
+
+            위에 들어갈 코드 작성 ↑
+        }
+
+        .box {
+            width: 80px;
+            height: 80px;
+            background-color: lightblue;
+            border: 1px solid #333333;
+        }

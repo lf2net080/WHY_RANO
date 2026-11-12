@@ -1,0 +1,15 @@
+flex-direction은 Flexbox에서 자식 요소가 배치되는 방향을 결정하는 속성입니다.
+
+기본값은 row이며, 자식 요소들이 왼쪽에서 오른쪽으로 나란히 배치됩니다.
+
+flex-direction: column;을 사용하면 배치 방향이 세로로 변경되어 자식 요소들이 위에서 아래로 쌓입니다.
+
+
+css 정답
+.container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background-color: #eeeeee;
+            padding: 20px;
+        }

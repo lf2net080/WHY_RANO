@@ -1,0 +1,15 @@
+
+justify-content는 Flexbox에서 주축 방향의 정렬을 설정하는 CSS 속성입니다.
+
+flex-direction의 기본값은 row이므로 주축은 가로 방향입니다.
+
+이때 justify-content: center;를 사용하면 자식 요소들이 가로 가운데로 정렬됩니다.
+
+
+css 정답
+.container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            background-color: #eeeeee;
+            padding: 20px;
