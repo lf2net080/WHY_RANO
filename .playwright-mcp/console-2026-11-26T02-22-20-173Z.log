@@ -1,0 +1,165 @@
+[      21ms] Unexpected token '{'
+[  121033ms] missing ) after argument list
+[  126679ms] Unexpected token '{'
+[  188389ms] Unexpected end of input
+[  319903ms] ReferenceError: fu is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:19
+[  328626ms] Unexpected token ')'
+[  336467ms] Unexpected token ';'
+[  339711ms] missing ) after argument list
+[  341086ms] missing ) after argument list
+[  345038ms] missing ) after argument list
+[  348199ms] missing ) after argument list
+[  351408ms] missing ) after argument list
+[  354769ms] missing ) after argument list
+[  357868ms] missing ) after argument list
+[  362184ms] missing ) after argument list
+[  379642ms] missing ) after argument list
+[  381218ms] missing ) after argument list
+[  390633ms] [LOG] 제이쿼리 실행 확인 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7
+[  493335ms] [LOG] 제이쿼리 실행 확인 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6
+[  601583ms] [WARNING] jQuery.Deferred exception ReferenceError: bu is not defined
+    at HTMLDocument.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:7)
+    at l (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:24854)
+    at c (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:25173) undefined @ https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2
+[  601585ms] Uncaught ReferenceError: bu is not defined
+    at <anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:7)
+    at l (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:24854)
+    at c (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:25173)
+[  607963ms] [WARNING] jQuery.Deferred exception ReferenceError: GamepadButto is not defined
+    at HTMLDocument.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:7)
+    at l (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:24854)
+    at c (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:25173) undefined @ https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2
+[  607966ms] Uncaught ReferenceError: GamepadButto is not defined
+    at <anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:7)
+    at l (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:24854)
+    at c (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:25173)
+[  612533ms] [WARNING] jQuery.Deferred exception ReferenceError: button is not defined
+    at HTMLDocument.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:7)
+    at l (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:24854)
+    at c (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:25173) undefined @ https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2
+[  612536ms] Uncaught ReferenceError: button is not defined
+    at <anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:7)
+    at l (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:24854)
+    at c (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:25173)
+[  616659ms] missing ) after argument list
+[  623732ms] [WARNING] jQuery.Deferred exception ReferenceError: fu is not defined
+    at HTMLDocument.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:23)
+    at l (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:24854)
+    at c (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:25173) undefined @ https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2
+[  623733ms] Uncaught ReferenceError: fu is not defined
+    at <anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:23)
+    at l (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:24854)
+    at c (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:25173)
+[  626579ms] Unexpected token ')'
+[  631326ms] Unexpected token ')'
+[  638987ms] Unexpected token ';'
+[  640921ms] missing ) after argument list
+[  643660ms] Unexpected end of input
+[  654369ms] Unexpected end of input
+[  659637ms] Unexpected end of input
+[  662099ms] Unexpected end of input
+[  664744ms] Unexpected end of input
+[  669638ms] Unexpected end of input
+[  671344ms] Unexpected end of input
+[  675448ms] Unexpected end of input
+[  677156ms] Unexpected end of input
+[  679909ms] Unexpected end of input
+[  682498ms] Unexpected end of input
+[  687002ms] Unexpected end of input
+[  688734ms] Unexpected end of input
+[  690110ms] Unexpected end of input
+[  691591ms] Unexpected end of input
+[  695985ms] Unexpected end of input
+[  703418ms] Unexpected end of input
+[  705860ms] missing ) after argument list
+[  817657ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  818182ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  818703ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  819616ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  820115ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  821105ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  821436ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  821851ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  838615ms] Unexpected identifier '$'
+[  840329ms] missing ) after argument list
+[  844230ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  883262ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  883859ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  884415ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  884735ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  885146ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  886644ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  886894ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  887055ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  887235ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  887403ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  887552ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  887705ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)
+[  887841ms] TypeError: $(...).addclass is not a function
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:7:18)
+    at HTMLButtonElement.dispatch (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:37893)
+    at v.handle (https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js:2:35841)

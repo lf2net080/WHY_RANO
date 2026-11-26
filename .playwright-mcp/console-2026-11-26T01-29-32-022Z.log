@@ -1,0 +1,188 @@
+[      16ms] [LOG] Live reload enabled. @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/index.html:40
+[      18ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5501/favicon.ico:1
+[  123484ms] Unexpected token ':'
+[  136155ms] [LOG]  @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[  141033ms] [LOG] js @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[  143110ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2094136ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2097888ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2097886ms] ReferenceError: con is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2:1
+[ 2101522ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2103925ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2106387ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2107637ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2107637ms] [LOG] 2 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2108811ms] Unexpected token ')'
+[ 2111154ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2111154ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2113520ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2113520ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2137105ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2137105ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2138547ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2138547ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2138545ms] ReferenceError: co is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3:1
+[ 2140804ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2140804ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2140804ms] ReferenceError: l is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3:9
+[ 2145788ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2145788ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2145787ms] ReferenceError: lo is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3:9
+[ 2147569ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2147569ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2147568ms] ReferenceError: log is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3:9
+[ 2149197ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2149197ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2149195ms] ReferenceError: log is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3:9
+[ 2155114ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2155114ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2157362ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2157362ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2159797ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2159797ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2159798ms] [LOG] 1 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2164395ms] Unexpected token ')'
+[ 2167682ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2167683ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2167683ms] [LOG] 1 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2170426ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2170426ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2170427ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2176486ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2176486ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2176486ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2179131ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2179131ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2179131ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2297428ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2297428ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2297428ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2299588ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2299588ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2299588ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2306352ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2306352ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2306352ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2313737ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2313737ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2313737ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2318010ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2318010ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2318010ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2322769ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2322769ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2322769ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2331643ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2331643ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2331643ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2340211ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2340211ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2340211ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2344752ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2344752ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2344752ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2411081ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2411082ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2411082ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2413862ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2413862ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2413862ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2413862ms] ReferenceError: con is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4:1
+[ 2416619ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2416619ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2416619ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2419321ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2419321ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2419321ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2425812ms] missing ) after argument list
+[ 2427999ms] missing ) after argument list
+[ 2432951ms] missing ) after argument list
+[ 2436480ms] missing ) after argument list
+[ 2442287ms] missing ) after argument list
+[ 2444206ms] missing ) after argument list
+[ 2449555ms] missing ) after argument list
+[ 2452859ms] missing ) after argument list
+[ 2464548ms] missing ) after argument list
+[ 2466427ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2466427ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2466427ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2466427ms] [LOG] 오늘 날짜는일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2470933ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2470933ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2470933ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2470933ms] [LOG] 오늘 날짜는일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2472650ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2472650ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2472650ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2472650ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2719801ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2719801ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2719801ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2719801ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2742997ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2742998ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2742998ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2742998ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2747357ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2747357ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2747357ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2747357ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2751169ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2751169ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2751169ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2751169ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2754512ms] Unexpected token '<'
+[ 2754512ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2754513ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2754513ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2754513ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2760991ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2760991ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2760991ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2760991ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2805039ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2805039ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2805039ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2805039ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2807857ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2807858ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2807858ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2807858ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2810114ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2810114ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2810114ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2810114ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2878480ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2878480ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2878480ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2878480ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2881677ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2881677ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2881677ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2881677ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2883344ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2883344ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2883345ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2883345ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2886885ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2886885ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2886885ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2886885ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 2894950ms] [LOG] js연결 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:1
+[ 2894951ms] [LOG] 5 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:2
+[ 2894951ms] [LOG] 11 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:3
+[ 2894951ms] [LOG] 오늘 날짜는30일입니다 @ http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:4
+[ 3048595ms] ReferenceError: d is not defined
+    at http://127.0.0.1:5501/1%EC%BD%94%EB%94%A9/JS/script.js:6:3
+[ 3049744ms] Unexpected token 'do'
+[ 3053477ms] Unexpected end of input
+[ 3066052ms] Unexpected token '{'
+[ 3068853ms] Unexpected token '{'
+[ 3073817ms] Unexpected token '{'
