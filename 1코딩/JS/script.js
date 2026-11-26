@@ -7,3 +7,8 @@ $(document).ready(function() {
      $("button").addClass("active");
     });
   });
+$(document).ready(function() {
+  $("button").click(function() {
+    $(".box").addClass("active");
+  });
+});
