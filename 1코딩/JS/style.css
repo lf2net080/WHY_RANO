@@ -1,13 +1,3 @@
 button.active {
 color: blue;
 }
-.box {
-    width: 150px;
-    height: 150px;
-    background-color: #ddd;
-    margin-bottom: 20px;
-}
-.box.active {
-    background-color: pink;
-    border-radius: 50%;
-}
