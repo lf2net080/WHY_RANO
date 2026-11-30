@@ -226,7 +226,20 @@ button { font: inherit; }
   height: 660px;
   margin: 0;
   overflow: hidden;
+  position: relative;
 }
+.back{
+  /* 기존 실습값: border: 1pw solid red; (1pw는 잘못된 단위) */
+  /* 기존 배경: background-color: rgba(0, 0, 0, 0.5); */
+  background-color: #777;
+  position: absolute;
+  z-index: 2;
+  left: 0; top: 0; right: 0; bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.back button.active { color: #d00; }
 .project-card--first { background: linear-gradient(203.259deg, rgba(213, 213, 213, .8) 32.225%, rgba(111, 111, 111, .8) 75.827%); }
 .project-card--second { background: linear-gradient(206.823deg, rgba(237, 237, 237, .8) 28.499%, rgba(135, 135, 135, .8) 83.242%); }
 .project-card--third { background: linear-gradient(212.038deg, rgba(255, 255, 255, .8) 30.553%, rgba(153, 153, 153, .8) 79.451%); }
