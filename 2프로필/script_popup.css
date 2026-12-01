@@ -5,33 +5,29 @@
   display: none;
   align-items: center;
   justify-content: center;
-  padding: 24px;
-  background: rgba(0, 0, 0, 0.6);
+  padding: 16px;
 }
 
 .popup.active { display: flex; }
 
 .popup__panel {
   position: relative;
-  width: min(100%, 480px);
-  padding: 48px 32px 32px;
-  border-radius: 12px;
+  width: min(1440px, 100%);
+  height: min(1000px, calc(100vh - 32px));
+  border: 1px solid #333;
   background: #fff;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
-  text-align: center;
 }
-
-.popup__panel h2 { margin: 0 0 12px; }
-.popup__panel p { margin: 0; }
 
 .popup__close {
   position: absolute;
-  top: 12px;
-  right: 16px;
+  top: 19px;
+  right: 20px;
+  width: 49px;
+  height: 49px;
+  padding: 0;
   border: 0;
   background: transparent;
-  color: #252025;
-  font-size: 30px;
-  line-height: 1;
   cursor: pointer;
 }
+.popup__close img { display: block; width: 49px; height: 49px; }
+.popup__close:focus-visible { outline: 2px solid #1c1b1f; outline-offset: 2px; }

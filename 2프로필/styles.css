@@ -7,7 +7,16 @@
 
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 320px; }
-button { font: inherit; }
+button {
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -229,17 +238,52 @@ button { font: inherit; }
   position: relative;
 }
 .back{
-  /* 기존 실습값: border: 1pw solid red; (1pw는 잘못된 단위) */
-  /* 기존 배경: background-color: rgba(0, 0, 0, 0.5); */
   background-color: #777;
   position: absolute;
   z-index: 2;
   left: 0; top: 0; right: 0; bottom: 0;
-  display: flex;
-  justify-content: space-between;
+  display: flex; gap: 24px;
+  justify-content: center ;
   align-items: flex-end;
+  padding-top: 70px;
+  padding-bottom: 70px;
 }
-.back button.active { color: #d00; }
+.back-btn{
+ display: flex;
+ padding: 10px 32px;
+ justify-content: center;
+ border-radius: 8px;
+ border: 1px solid rgba(255, 255, 255, 0.80);
+ background: rgba(255, 255, 255, 0);
+ color: #FFF;
+ font-size: 16px;
+ font-weight: 400;
+}
+.back-btn:hover{
+ background: rgba(255, 255, 255, 0.30);
+ transform: 0.3s;
+}
+.project-card--first .back { background-color: transparent; }
+.back .back-btn {
+  font: 400 16px/1.5 Roboto, sans-serif;
+  letter-spacing: -.01em;
+  cursor: pointer;
+}
+.back .web-btn { background: rgba(255, 255, 255, .3); }
+.back .back-btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.project-popup {
+ display: flex;
+width: 1440px;
+height: 1000px;
+justify-content: flex-end;
+border: 1px solid #333;
+background: #fff;
+position: absolute;
+position: fixed;
+top: 0;
+}
+.back button.active,
+.project-card__button.active { color: #d00; }
 .project-card--first { background: linear-gradient(203.259deg, rgba(213, 213, 213, .8) 32.225%, rgba(111, 111, 111, .8) 75.827%); }
 .project-card--second { background: linear-gradient(206.823deg, rgba(237, 237, 237, .8) 28.499%, rgba(135, 135, 135, .8) 83.242%); }
 .project-card--third { background: linear-gradient(212.038deg, rgba(255, 255, 255, .8) 30.553%, rgba(153, 153, 153, .8) 79.451%); }
@@ -250,7 +294,7 @@ button { font: inherit; }
   max-width: none;
   pointer-events: none;
 }
-.project-card--first .project-card__image { top: 132px; left: 96px; width: 1009px; height: 673px; }
+.project-card--first .project-card__image { top: 0; left: 50%; width: auto; height: 100%; transform: translateX(-50%); }
 .project-card--second .project-card__image { top: 0; left: 86px; width: 989px; height: 660px; }
 .project-card--third .project-card__image { top: 0; left: 67px; width: 1026px; height: 684px; }
 .project-card__actions {
@@ -386,7 +430,7 @@ button { font: inherit; }
     aspect-ratio: 1160 / 660;
     scroll-snap-align: start;
   }
-  .project-card--first .project-card__image { top: 20%; left: 8.28%; width: 86.98%; height: 101.97%; }
+  .project-card--first .project-card__image { top: 0; left: 50%; width: auto; height: 100%; }
   .project-card--second .project-card__image { top: 0; left: 7.41%; width: 85.26%; height: 100%; }
   .project-card--third .project-card__image { top: 0; left: 5.78%; width: 88.45%; height: 103.64%; }
   .project-card__actions { bottom: 6%; gap: clamp(4px, 1.3vw, 12px); }

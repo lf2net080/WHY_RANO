@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="data:," />
     <title>홍석경 | Web Designer Portfolio</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=close&display=block">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&family=Roboto:wght@400&display=swap" rel="stylesheet" />
@@ -89,66 +90,47 @@
           <div class="projects__track">
             <figure class="project-card project-card--first" aria-label="첫 번째 프로젝트 목업">
               <div class="back">
-                <!-- 실습 전 버튼 코드
-                <button type="button" class="web-btn">WEBSITE</button>
-                <button type="button" class="pro-btn">PROCESS</button>
-                <button type="button" class="pdf-btn">PDF</button>
-                -->
-                <button type="button" class="web-btn" data-popup-target="website-popup" aria-haspopup="dialog" aria-controls="website-popup">WEBSITE</button>
-                <button type="button" class="pro-btn" data-popup-target="process-popup" aria-haspopup="dialog" aria-controls="process-popup">PROCESS</button>
-                <button type="button" class="pdf-btn" data-popup-target="pdf-popup" aria-haspopup="dialog" aria-controls="pdf-popup">PDF</button>
+                <button type="button" class="back-btn web-btn" data-popup-target="website-popup" aria-haspopup="dialog" aria-controls="website-popup">WEBSITE</button>
+                <button type="button" class="back-btn pro-btn" data-popup-target="process-popup" aria-haspopup="dialog" aria-controls="process-popup">PROCESS</button>
+                <button type="button" class="back-btn pdf-btn" data-popup-target="pdf-popup" aria-haspopup="dialog" aria-controls="pdf-popup">PDF</button>
               </div>
-              <!-- 기존 목업 이미지와 버튼은 실습이 끝나면 다시 사용할 수 있도록 남겨둠.
-              <img class="project-card__image" src="assets/project-1-v3.png" alt="앞면과 뒷면이 겹쳐진 은색 스마트폰 목업" />
-              <figcaption class="project-card__actions" aria-label="첫 번째 프로젝트 자료">
-                <button class="project-card__button" type="button" data-project-action="웹사이트" aria-label="첫 번째 프로젝트 웹사이트 보기">WEDSITE</button>
-                <button class="project-card__button" type="button" data-project-action="작업 과정" aria-label="첫 번째 프로젝트 작업 과정 보기">PROCESS</button>
-                <button class="project-card__button" type="button" data-project-action="PDF" aria-label="첫 번째 프로젝트 PDF 보기">PDF</button>
-              </figcaption>
-              <p class="project-card__notice" role="status" hidden></p>
-              -->
+              <div class="project-image">
+                <img class="project-card__image" src="assets/project-1-v3.png" alt="앞면과 뒷면이 겹쳐진 은색 스마트폰 목업" />
+              </div>
             </figure>
             <figure class="project-card project-card--second" aria-label="두 번째 프로젝트 목업">
               <img class="project-card__image" src="assets/project-2-v3.png" alt="오른쪽을 향해 놓인 은색 스마트폰 목업" />
               <figcaption class="project-card__actions" aria-label="두 번째 프로젝트 자료">
-                <button class="project-card__button" type="button" data-project-action="웹사이트" aria-label="두 번째 프로젝트 웹사이트 보기">WEDSITE</button>
-                <button class="project-card__button" type="button" data-project-action="작업 과정" aria-label="두 번째 프로젝트 작업 과정 보기">PROCESS</button>
-                <button class="project-card__button" type="button" data-project-action="PDF" aria-label="두 번째 프로젝트 PDF 보기">PDF</button>
+                <button class="project-card__button" type="button" data-project-action="웹사이트" data-popup-target="website-popup" aria-haspopup="dialog" aria-controls="website-popup" aria-label="두 번째 프로젝트 웹사이트 보기">WEDSITE</button>
+                <button class="project-card__button" type="button" data-project-action="작업 과정" data-popup-target="process-popup" aria-haspopup="dialog" aria-controls="process-popup" aria-label="두 번째 프로젝트 작업 과정 보기">PROCESS</button>
+                <button class="project-card__button" type="button" data-project-action="PDF" data-popup-target="pdf-popup" aria-haspopup="dialog" aria-controls="pdf-popup" aria-label="두 번째 프로젝트 PDF 보기">PDF</button>
               </figcaption>
-              <p class="project-card__notice" role="status" hidden></p>
             </figure>
             <figure class="project-card project-card--third" aria-label="세 번째 프로젝트 목업">
               <img class="project-card__image" src="assets/project-3-v3.png" alt="뒷면이 보이는 은색 스마트폰 목업" />
               <figcaption class="project-card__actions" aria-label="세 번째 프로젝트 자료">
-                <button class="project-card__button" type="button" data-project-action="웹사이트" aria-label="세 번째 프로젝트 웹사이트 보기">WEDSITE</button>
-                <button class="project-card__button" type="button" data-project-action="작업 과정" aria-label="세 번째 프로젝트 작업 과정 보기">PROCESS</button>
-                <button class="project-card__button" type="button" data-project-action="PDF" aria-label="세 번째 프로젝트 PDF 보기">PDF</button>
+                <button class="project-card__button" type="button" data-project-action="웹사이트" data-popup-target="website-popup" aria-haspopup="dialog" aria-controls="website-popup" aria-label="세 번째 프로젝트 웹사이트 보기">WEDSITE</button>
+                <button class="project-card__button" type="button" data-project-action="작업 과정" data-popup-target="process-popup" aria-haspopup="dialog" aria-controls="process-popup" aria-label="세 번째 프로젝트 작업 과정 보기">PROCESS</button>
+                <button class="project-card__button" type="button" data-project-action="PDF" data-popup-target="pdf-popup" aria-haspopup="dialog" aria-controls="pdf-popup" aria-label="세 번째 프로젝트 PDF 보기">PDF</button>
               </figcaption>
-              <p class="project-card__notice" role="status" hidden></p>
             </figure>
           </div>
         </div>
       </section>
 
-      <div class="popup" id="website-popup" role="dialog" aria-modal="true" aria-labelledby="website-popup-title" aria-hidden="true">
+      <div class="popup" id="website-popup" role="dialog" aria-modal="true" aria-label="WEBSITE 팝업" aria-hidden="true">
         <div class="popup__panel">
-          <button class="popup__close" type="button" aria-label="WEBSITE 팝업 닫기">×</button>
-          <h2 id="website-popup-title">WEBSITE</h2>
-          <p>웹사이트 자료를 준비 중입니다.</p>
+          <button class="popup__close" type="button" aria-label="WEBSITE 팝업 닫기"><img src="assets/close.svg" alt="" /></button>
         </div>
       </div>
-      <div class="popup" id="process-popup" role="dialog" aria-modal="true" aria-labelledby="process-popup-title" aria-hidden="true">
+      <div class="popup" id="process-popup" role="dialog" aria-modal="true" aria-label="PROCESS 팝업" aria-hidden="true">
         <div class="popup__panel">
-          <button class="popup__close" type="button" aria-label="PROCESS 팝업 닫기">×</button>
-          <h2 id="process-popup-title">PROCESS</h2>
-          <p>작업 과정 자료를 준비 중입니다.</p>
+          <button class="popup__close" type="button" aria-label="PROCESS 팝업 닫기"><img src="assets/close.svg" alt="" /></button>
         </div>
       </div>
-      <div class="popup" id="pdf-popup" role="dialog" aria-modal="true" aria-labelledby="pdf-popup-title" aria-hidden="true">
+      <div class="popup" id="pdf-popup" role="dialog" aria-modal="true" aria-label="PDF 팝업" aria-hidden="true">
         <div class="popup__panel">
-          <button class="popup__close" type="button" aria-label="PDF 팝업 닫기">×</button>
-          <h2 id="pdf-popup-title">PDF</h2>
-          <p>PDF 자료를 준비 중입니다.</p>
+          <button class="popup__close" type="button" aria-label="PDF 팝업 닫기"><img src="assets/close.svg" alt="" /></button>
         </div>
       </div>
 
