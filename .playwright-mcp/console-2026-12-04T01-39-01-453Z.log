@@ -1,0 +1,13 @@
+[     312ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://www.alcre.co.kr/:1
+[    2607ms] [WARNING] WebGL: INVALID_VALUE: texSubImage2D: bad image data @ https://www.alcre.co.kr/_next/static/chunks/fb7d5399-68c733d999bc5b3b.js:186
+[    2608ms] [WARNING] WebGL: INVALID_VALUE: texSubImage2D: bad image data @ https://www.alcre.co.kr/_next/static/chunks/fb7d5399-68c733d999bc5b3b.js:186
+[    2608ms] [WARNING] WebGL: INVALID_VALUE: texSubImage2D: bad image data @ https://www.alcre.co.kr/_next/static/chunks/fb7d5399-68c733d999bc5b3b.js:186
+[    2612ms] [WARNING] [.WebGL-0x1d5c003cfc00] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable. @ https://www.alcre.co.kr/:1
+[    2612ms] [WARNING] [.WebGL-0x1d5c003cfc00] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable. @ https://www.alcre.co.kr/:1
+[    2613ms] [WARNING] [.WebGL-0x1d5c003cfc00] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable. @ https://www.alcre.co.kr/:1
+[    3118ms] [WARNING] WebGL: INVALID_VALUE: texSubImage2D: bad image data @ https://www.alcre.co.kr/_next/static/chunks/fb7d5399-68c733d999bc5b3b.js:186
+[    3121ms] [WARNING] [.WebGL-0x1d5c003cfc00] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable. @ https://www.alcre.co.kr/:1
+[    3467ms] [WARNING] WebGL: INVALID_VALUE: texSubImage2D: bad image data @ https://www.alcre.co.kr/_next/static/chunks/fb7d5399-68c733d999bc5b3b.js:186
+[    3474ms] [WARNING] [.WebGL-0x1d5c003cfc00] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable. @ https://www.alcre.co.kr/:1
+[    3596ms] [WARNING] WebGL: INVALID_VALUE: texSubImage2D: bad image data @ https://www.alcre.co.kr/_next/static/chunks/fb7d5399-68c733d999bc5b3b.js:186
+[    3603ms] [WARNING] [.WebGL-0x1d5c003cfc00] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable. @ https://www.alcre.co.kr/:1
