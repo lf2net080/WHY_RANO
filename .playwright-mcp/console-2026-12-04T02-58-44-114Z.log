@@ -1,0 +1,7 @@
+[    1627ms] [LOG] %c%s color: red; background: yellow; font-size: 24px; 경고! @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.ko.O8rxptFuwZg.es5.O/am=D_gRAgAAAACAIzwhAAAQAUDxHwBAgGANuKcFsAKEDAAAAAAAAAAAcB0AgFQJQA/d=1/excm=_b,_tp,accountchooserview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlFyyvo0Zg7Spd13lCtGDYol-tZMWg/dti=1/m=_b,_tp:629
+[    1627ms] [LOG] %c%s font-size: 18px; 이 콘솔을 사용하면 공격자가 Self-XSS라는 공격을 통해 내 신원을 도용하여 내 정보를 빼낼 수 있습니다.
+알지 못하는 코드를 입력하거나 붙여넣지 마세요. @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.ko.O8rxptFuwZg.es5.O/am=D_gRAgAAAACAIzwhAAAQAUDxHwBAgGANuKcFsAKEDAAAAAAAAAAAcB0AgFQJQA/d=1/excm=_b,_tp,accountchooserview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlFyyvo0Zg7Spd13lCtGDYol-tZMWg/dti=1/m=_b,_tp:629
+[    2207ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    2208ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    4365ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Faccounts.google.com%2F&dsh=S1661164554%3A1796353124833513&flowEntry=ServiceLogin&flowName=GlifWebSignIn&followup=https%3A%2F%2Faccounts.google.com%2F:1
+[    4684ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
